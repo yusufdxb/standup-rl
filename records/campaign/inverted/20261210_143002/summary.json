@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "note": "campaign inverted: owner places the robot upside down",
+    "fw": {
+      "label": "app0",
+      "version": "0.1.0+d3eb2bd",
+      "date": "Dec 10 2026 13:58:53"
+    },
+    "policy": {
+      "loaded": true,
+      "name": "ft4_s0_q8",
+      "version": 1,
+      "sha256": "1b0f70aa4b4c5f9690e902c69e5a4a0ed751166ab5701ba55f591f0d100e2fcf",
+      "contract_id": 2,
+      "dims": [
+        24,
+        64,
+        64,
+        2
+      ],
+      "hidden_act": 2,
+      "output_act": 0,
+      "control_hz": 50,
+      "params": 5890,
+      "bytes": 13744,
+      "created_unix": 1796489571,
+      "selftest_n": 64,
+      "selftest_max_err": 0,
+      "selftest_ok": true,
+      "validated": true,
+      "act_scale": [
+        1.5708,
+        1.5708
+      ],
+      "act_offset": [
+        0.0,
+        0.0
+      ]
+    },
+    "config": {
+      "imu_backend": "mpu6050",
+      "servo_backend": "pwm",
+      "i2c_sda": 6,
+      "i2c_scl": 7,
+      "imu_addr": 104,
+      "i2c_hz": 400000,
+      "pwm_hz": 50,
+      "servo_vsense_pin": -1,
+      "servo": [
+        {
+          "pin": 4,
+          "neutral_us": 1500,
+          "us_per_rad": 662,
+          "dir": 1,
+          "min_us": 500,
+          "max_us": 2500,
+          "calibrated": true,
+          "min_rad": -1.51,
+          "max_rad": 1.4,
+          "max_rate": 20,
+          "hold_rad": 0
+        },
+        {
+          "pin": 3,
+          "neutral_us": 1350,
+          "us_per_rad": 640,
+          "dir": 1,
+          "min_us": 500,
+          "max_us": 2500,
+          "calibrated": true,
+          "min_rad": -1.27,
+          "max_rad": 1.55,
+          "max_rate": 20,
+          "hold_rad": 0
+        }
+      ],
+      "calib_min_us": 1300,
+      "calib_max_us": 1700,
+      "calib_rate_us_s": 200,
+      "imu": {
+        "gyro_bias": [
+          -0.1194,
+          0.0003,
+          -0.0047
+        ],
+        "acc_bias": [
+          0.328,
+          -0.095,
+          2.086
+        ],
+        "axis_map": [
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "calibrated": true,
+        "source": "mpu6050"
+      },
+      "imu_timeout_ms": 50,
+      "imu_frozen_n": 50,
+      "control_hz": 50,
+      "deadline_miss_limit": 5,
+      "comm_timeout_ms": 1000,
+      "comm_loss_action": "disarm",
+      "tilt_limit_deg": 0,
+      "fault_response": "limp",
+      "selfright": {
+        "upright_deg": 15,
+        "still_rad_s": 0.5,
+        "standing_hold_s": 1,
+        "attempt_timeout_s": 6,
+        "max_attempts": 3,
+        "fall_confirm_s": 0.1,
+        "neutral_rate": 2
+      },
+      "hw_checklist_ack": true,
+      "record_kb": 64,
+      "telemetry_hz": 20,
+      "hostname": "standup"
+    },
+    "boots": 38,
+    "pre_roll": 0.019,
+    "pre_pitch": 0.0082,
+    "pre_acc": [
+      -0.0081,
+      0.0199,
+      1.0203
+    ],
+    "start_up": null,
+    "profile": {
+      "file": "robot/profiles/continuous.json",
+      "content": {
+        "_comment": "Continuous recovery: two-joint limits as two_joint.json. The supervisor stays in RUNNING; after the standing latch both joints return to q=0 at neutral_rate rad/s and hold, the policy resumes when tilt >= upright_deg for fall_confirm_s; F_SELFRIGHT after max_attempts consecutive attempts without standing. record_kb: on-board ring buffer.",
+        "servo": [
+          {
+            "min_rad": -1.51,
+            "max_rad": 1.4
+          },
+          {
+            "min_rad": -1.27,
+            "max_rad": 1.55
+          }
+        ],
+        "selfright": {
+          "max_attempts": 3,
+          "attempt_timeout_s": 6,
+          "fall_confirm_s": 0.1,
+          "neutral_rate": 2.0
+        },
+        "record_kb": 64
+      }
+    },
+    "t_host_start": 1796931002.99343,
+    "twin_record": "twin/records/twin_20261210_140001.jsonl",
+    "post_acc": [
+      -0.0086,
+      0.0199,
+      1.0225
+    ],
+    "post_roll": 0.0269,
+    "post_pitch": 0.0098,
+    "post_tilt_deg": 1.2,
+    "events": [
+      {
+        "t": 1.19,
+        "kind": "STOOD",
+        "attempt": 1,
+        "failures": 0
+      },
+      {
+        "t": 325.34,
+        "kind": "FALL",
+        "attempt": 2,
+        "failures": 0
+      },
+      {
+        "t": 327.28,
+        "kind": "STOOD",
+        "attempt": 2,
+        "failures": 0
+      },
+      {
+        "t": 329.17,
+        "kind": "FALL",
+        "attempt": 3,
+        "failures": 0
+      },
+      {
+        "t": 330.61,
+        "kind": "STOOD",
+        "attempt": 3,
+        "failures": 0
+      },
+      {
+        "t": 337.56,
+        "kind": "FALL",
+        "attempt": 4,
+        "failures": 0
+      },
+      {
+        "t": 339.15,
+        "kind": "STOOD",
+        "attempt": 4,
+        "failures": 0
+      },
+      {
+        "t": 344.71,
+        "kind": "FALL",
+        "attempt": 5,
+        "failures": 0
+      },
+      {
+        "t": 345.87,
+        "kind": "STOOD",
+        "attempt": 5,
+        "failures": 0
+      },
+      {
+        "t": 348.27,
+        "kind": "FALL",
+        "attempt": 6,
+        "failures": 0
+      },
+      {
+        "t": 349.85,
+        "kind": "STOOD",
+        "attempt": 6,
+        "failures": 0
+      },
+      {
+        "t": 351.99,
+        "kind": "FALL",
+        "attempt": 7,
+        "failures": 0
+      },
+      {
+        "t": 353.47,
+        "kind": "STOOD",
+        "attempt": 7,
+        "failures": 0
+      },
+      {
+        "t": 362.74,
+        "kind": "FALL",
+        "attempt": 8,
+        "failures": 0
+      },
+      {
+        "t": 364.51,
+        "kind": "STOOD",
+        "attempt": 8,
+        "failures": 0
+      },
+      {
+        "t": 367.39,
+        "kind": "FALL",
+        "attempt": 9,
+        "failures": 0
+      },
+      {
+        "t": 368.81,
+        "kind": "STOOD",
+        "attempt": 9,
+        "failures": 0
+      },
+      {
+        "t": 371.47,
+        "kind": "FALL",
+        "attempt": 10,
+        "failures": 0
+      },
+      {
+        "t": 372.89,
+        "kind": "STOOD",
+        "attempt": 10,
+        "failures": 0
+      },
+      {
+        "t": 381.6,
+        "kind": "FALL",
+        "attempt": 11,
+        "failures": 0
+      },
+      {
+        "t": 383.17,
+        "kind": "STOOD",
+        "attempt": 11,
+        "failures": 0
+      }
+    ],
+    "t_host_end": 1796931389.97343
+  },
+  "summary": {
+    "end_reason": "target reached: 10 falls, standing",
+    "frames": 7600,
+    "duration_s": 383.17,
+    "stood": true,
+    "first_standing_s": 1.17,
+    "attempts": 11,
+    "faults_after": "",
+    "state_after": "DISARMED",
+    "boots_before": 38,
+    "boots_after": 38,
+    "min_loop_hz": 50.0,
+    "overruns": [
+      1,
+      1
+    ],
+    "imu_err": [
+      0,
+      0
+    ],
+    "max_abs_roll_pitch_rad": 1.7237,
+    "firmware_log": "run_0000.bin",
+    "pre_roll": 0.019,
+    "pre_pitch": 0.008,
+    "peak_roll_rate_rad_s": 9.65,
+    "peak_roll_rad": 0.554,
+    "hold_s": 382.0,
+    "hold_max_tilt_deg": 98.8,
+    "hold_tilt_std_deg": 5.49,
+    "hold_dropouts": 10,
+    "onboard": {
+      "onboard_frames": 980,
+      "onboard_duration_s": 19.58,
+      "pre_roll_onboard": 0.331,
+      "peak_roll_rad": 0.331,
+      "peak_roll_rate_rad_s": 9.65,
+      "t_upright_s": 0.0,
+      "t_upright_settled_s": 18.26,
+      "fw_t_upright_s": 0.26,
+      "t_standing_latch_s": 1.02,
+      "final_roll_deg": 1.4,
+      "final_tilt_deg": 2.3,
+      "hold_onboard_s": 18.56,
+      "hold_max_tilt_deg": 106.9,
+      "hold_tilt_std_deg": 12.34,
+      "hold_left_upright": 9
+    }
+  }
+}

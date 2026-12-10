@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <title>standup-rl electronics schematic (validated pin assignment, firmware 0.1.0+d3eb2bd)</title>
+  <rect x="0" y="0" width="960" height="560" fill="#ffffff"/>
+  <!-- rails -->
+  <line x1="60" y1="70" x2="930" y2="70" stroke="#c0392b" stroke-width="3"/>
+  <text x="62" y="60" fill="#c0392b" font-weight="bold">5 V rail</text>
+  <line x1="60" y1="500" x2="930" y2="500" stroke="#222222" stroke-width="3"/>
+  <text x="62" y="525" fill="#222222" font-weight="bold">Ground rail</text>
+  <!-- USB-C breakout -->
+  <rect x="380" y="110" width="200" height="70" fill="#f7f7f7" stroke="#444" stroke-width="1.5" rx="6"/>
+  <text x="480" y="138" text-anchor="middle" font-weight="bold">USB-C power breakout</text>
+  <text x="480" y="160" text-anchor="middle" fill="#555" font-size="12">5 V 3 A supply, flexible USB-C cable</text>
+  <line x1="420" y1="110" x2="420" y2="70" stroke="#c0392b" stroke-width="2"/><text x="426" y="100" font-size="12" fill="#c0392b">VBUS</text>
+  <line x1="540" y1="180" x2="540" y2="500" stroke="#222" stroke-width="2"/><text x="546" y="200" font-size="12">GND</text>
+  <!-- ESP32-C3 -->
+  <rect x="90" y="200" width="220" height="220" fill="#f7f7f7" stroke="#444" stroke-width="1.5" rx="6"/>
+  <text x="200" y="228" text-anchor="middle" font-weight="bold">ESP32-C3 SuperMini</text>
+  <text x="200" y="246" text-anchor="middle" fill="#555" font-size="12">50 Hz policy, native USB</text>
+  <line x1="130" y1="200" x2="130" y2="70" stroke="#c0392b" stroke-width="2"/><text x="136" y="190" font-size="12">5V</text>
+  <line x1="170" y1="420" x2="170" y2="500" stroke="#222" stroke-width="2"/><text x="176" y="440" font-size="12">GND</text>
+  <text x="300" y="280" text-anchor="end" font-size="12">3V3</text>
+  <text x="300" y="310" text-anchor="end" font-size="12">IO6 (SDA)</text>
+  <text x="300" y="340" text-anchor="end" font-size="12">IO7 (SCL)</text>
+  <text x="300" y="370" text-anchor="end" font-size="12">IO4 (PWM)</text>
+  <text x="300" y="400" text-anchor="end" font-size="12">IO3 (PWM)</text>
+  <!-- MPU-6050 -->
+  <rect x="380" y="240" width="160" height="120" fill="#f7f7f7" stroke="#444" stroke-width="1.5" rx="6"/>
+  <text x="460" y="266" text-anchor="middle" font-weight="bold">MPU-6050</text>
+  <text x="470" y="350" text-anchor="middle" fill="#555" font-size="12">I2C 0x68, 400 kHz</text>
+  <polyline points="310,276 380,276" fill="none" stroke="#7f8c8d" stroke-width="2"/><text x="386" y="280" font-size="12">VCC</text>
+  <polyline points="310,306 380,306" fill="none" stroke="#16a085" stroke-width="2"/><text x="386" y="310" font-size="12">SDA</text>
+  <polyline points="310,336 380,336" fill="none" stroke="#16a085" stroke-width="2"/><text x="386" y="340" font-size="12">SCL</text>
+  <line x1="500" y1="360" x2="500" y2="500" stroke="#222" stroke-width="2"/><text x="506" y="380" font-size="12">GND</text>
+  <!-- servos -->
+  <rect x="660" y="200" width="200" height="90" fill="#f7f7f7" stroke="#444" stroke-width="1.5" rx="6"/>
+  <text x="760" y="228" text-anchor="middle" font-weight="bold">Lower servo (MG90S)</text>
+  <text x="760" y="246" text-anchor="middle" fill="#555" font-size="12">joint 1, servo[0]</text>
+  <rect x="660" y="330" width="200" height="90" fill="#f7f7f7" stroke="#444" stroke-width="1.5" rx="6"/>
+  <text x="760" y="358" text-anchor="middle" font-weight="bold">Upper servo (MG90S)</text>
+  <text x="760" y="376" text-anchor="middle" fill="#555" font-size="12">joint 2, servo[1]</text>
+  <polyline points="310,366 600,366 600,270 660,270" fill="none" stroke="#e67e22" stroke-width="2"/><text x="612" y="262" font-size="12">SIG</text>
+  <polyline points="310,396 620,396 620,400 660,400" fill="none" stroke="#e67e22" stroke-width="2"/><text x="626" y="392" font-size="12">SIG</text>
+  <line x1="800" y1="200" x2="800" y2="70" stroke="#c0392b" stroke-width="2"/><text x="806" y="190" font-size="12">5V</text>
+    <polyline points="860,360 885,360 885,70" fill="none" stroke="#c0392b" stroke-width="2"/><text x="864" y="354" font-size="12">5V</text>
+  <polyline points="840,290 840,305 925,305 925,500" fill="none" stroke="#222" stroke-width="2"/><text x="846" y="302" font-size="12">G</text>
+  <polyline points="840,420 840,500" fill="none" stroke="#222" stroke-width="2"/><text x="846" y="440" font-size="12">G</text>
+  <!-- legend -->
+  <text x="300" y="525" font-size="12" fill="#555">Red: 5 V, black: ground, grey: 3.3 V, teal: I2C, orange: PWM servo command.</text>
+  <text x="300" y="545" font-size="12" fill="#555">Pins match the validated configuration (releases/v1.0-continuous-recovery/robot_config_live.json).</text>
+</svg>

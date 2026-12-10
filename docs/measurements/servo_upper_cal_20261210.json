@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-10",
+  "joint": "j_upper (servo[1], GPIO3)",
+  "method": "CALIB staircase 500..2450 us around neutral 1350, pad pulse verified, angles from video aligned to the command log (owner, approx +-3..5 deg), viewed facing the upper horn, clockwise positive",
+  "neutral_search": {
+    "1500": "~16 deg CCW",
+    "1300": "~5.5 deg CW",
+    "1350": "upright within 1-2 deg"
+  },
+  "points_us_deg": [
+    [
+      500,
+      86
+    ],
+    [
+      550,
+      81
+    ],
+    [
+      650,
+      69
+    ],
+    [
+      750,
+      63
+    ],
+    [
+      850,
+      49
+    ],
+    [
+      1350,
+      0
+    ],
+    [
+      1850,
+      -38
+    ],
+    [
+      1950,
+      -47
+    ],
+    [
+      2050,
+      -55
+    ],
+    [
+      2150,
+      -64
+    ],
+    [
+      2250,
+      -74
+    ],
+    [
+      2350,
+      -85
+    ],
+    [
+      2450,
+      -93
+    ]
+  ],
+  "observations": "smooth, no contact or saturation seen; buzzing not verified",
+  "fit": {
+    "linear_neutral_1350": {
+      "us_per_deg": 11.17,
+      "us_per_rad": 640,
+      "max_err_deg": 9.9
+    },
+    "linear_free": {
+      "neutral_us": 1424,
+      "us_per_rad": 632,
+      "max_err_deg": 6.7
+    },
+    "outer_per_side": {
+      "ccw_us_per_deg": 10.77,
+      "ccw_zero_us": 1448,
+      "cw_us_per_deg": 9.79,
+      "cw_zero_us": 1341
+    }
+  },
+  "saved": {
+    "neutral_us": 1350,
+    "dir": 1,
+    "us_per_rad": 640,
+    "min_rad": -1.27,
+    "max_rad": 1.55,
+    "max_rate": 20,
+    "min_us": 500,
+    "max_us": 2500,
+    "calibrated": true
+  },
+  "limits_rationale": "q=-1.27 -> 537 us (real ~81 deg CW, 5 deg inside the 500 us pulse floor at 86), q=+1.55 -> 2342 us (real ~84 deg CCW, 9 deg inside 93 seen at 2450)",
+  "convention_note": "real arm sits on +Y of the middle link (CAD: -Y); in the CAD-equivalent (mirrored) frame the upper angle keeps its sign and +us gives +q, so dir=+1"
+}

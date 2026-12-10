@@ -1,0 +1,810 @@
+{
+  "meta": {
+    "note": "campaign falls: random-direction owner tip-overs",
+    "fw": {
+      "label": "app0",
+      "version": "0.1.0+d3eb2bd",
+      "date": "Dec 10 2026 13:58:53"
+    },
+    "policy": {
+      "loaded": true,
+      "name": "ft4_s0_q8",
+      "version": 1,
+      "sha256": "1b0f70aa4b4c5f9690e902c69e5a4a0ed751166ab5701ba55f591f0d100e2fcf",
+      "contract_id": 2,
+      "dims": [
+        24,
+        64,
+        64,
+        2
+      ],
+      "hidden_act": 2,
+      "output_act": 0,
+      "control_hz": 50,
+      "params": 5890,
+      "bytes": 13744,
+      "created_unix": 1796489571,
+      "selftest_n": 64,
+      "selftest_max_err": 0,
+      "selftest_ok": true,
+      "validated": true,
+      "act_scale": [
+        1.5708,
+        1.5708
+      ],
+      "act_offset": [
+        0.0,
+        0.0
+      ]
+    },
+    "config": {
+      "imu_backend": "mpu6050",
+      "servo_backend": "pwm",
+      "i2c_sda": 6,
+      "i2c_scl": 7,
+      "imu_addr": 104,
+      "i2c_hz": 400000,
+      "pwm_hz": 50,
+      "servo_vsense_pin": -1,
+      "servo": [
+        {
+          "pin": 4,
+          "neutral_us": 1500,
+          "us_per_rad": 662,
+          "dir": 1,
+          "min_us": 500,
+          "max_us": 2500,
+          "calibrated": true,
+          "min_rad": -1.51,
+          "max_rad": 1.4,
+          "max_rate": 20,
+          "hold_rad": 0
+        },
+        {
+          "pin": 3,
+          "neutral_us": 1350,
+          "us_per_rad": 640,
+          "dir": 1,
+          "min_us": 500,
+          "max_us": 2500,
+          "calibrated": true,
+          "min_rad": -1.27,
+          "max_rad": 1.55,
+          "max_rate": 20,
+          "hold_rad": 0
+        }
+      ],
+      "calib_min_us": 1300,
+      "calib_max_us": 1700,
+      "calib_rate_us_s": 200,
+      "imu": {
+        "gyro_bias": [
+          -0.1194,
+          0.0003,
+          -0.0047
+        ],
+        "acc_bias": [
+          0.328,
+          -0.095,
+          2.086
+        ],
+        "axis_map": [
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "calibrated": true,
+        "source": "mpu6050"
+      },
+      "imu_timeout_ms": 50,
+      "imu_frozen_n": 50,
+      "control_hz": 50,
+      "deadline_miss_limit": 5,
+      "comm_timeout_ms": 1000,
+      "comm_loss_action": "disarm",
+      "tilt_limit_deg": 0,
+      "fault_response": "limp",
+      "selfright": {
+        "upright_deg": 15,
+        "still_rad_s": 0.5,
+        "standing_hold_s": 1,
+        "attempt_timeout_s": 6,
+        "max_attempts": 3,
+        "fall_confirm_s": 0.1,
+        "neutral_rate": 2
+      },
+      "hw_checklist_ack": true,
+      "record_kb": 64,
+      "telemetry_hz": 20,
+      "hostname": "standup"
+    },
+    "boots": 35,
+    "pre_roll": 0.0151,
+    "pre_pitch": 0.007,
+    "pre_acc": [
+      -0.0079,
+      0.0139,
+      1.0175
+    ],
+    "start_up": null,
+    "profile": {
+      "file": "robot/profiles/continuous.json",
+      "content": {
+        "_comment": "Continuous recovery: two-joint limits as two_joint.json. The supervisor stays in RUNNING; after the standing latch both joints return to q=0 at neutral_rate rad/s and hold, the policy resumes when tilt >= upright_deg for fall_confirm_s; F_SELFRIGHT after max_attempts consecutive attempts without standing. record_kb: on-board ring buffer.",
+        "servo": [
+          {
+            "min_rad": -1.51,
+            "max_rad": 1.4
+          },
+          {
+            "min_rad": -1.27,
+            "max_rad": 1.55
+          }
+        ],
+        "selfright": {
+          "max_attempts": 3,
+          "attempt_timeout_s": 6,
+          "fall_confirm_s": 0.1,
+          "neutral_rate": 2.0
+        },
+        "record_kb": 64
+      }
+    },
+    "t_host_start": 1796930395.631525,
+    "twin_record": "twin/records/twin_20261210_140001.jsonl",
+    "post_acc": [
+      -0.008,
+      0.0162,
+      1.0178
+    ],
+    "post_roll": 0.0153,
+    "post_pitch": 0.0068,
+    "post_tilt_deg": 1.0,
+    "events": [
+      {
+        "t": 1.41,
+        "kind": "STOOD",
+        "attempt": 1,
+        "failures": 0
+      },
+      {
+        "t": 3.14,
+        "kind": "FALL",
+        "attempt": 2,
+        "failures": 0
+      },
+      {
+        "t": 4.37,
+        "kind": "STOOD",
+        "attempt": 2,
+        "failures": 0
+      },
+      {
+        "t": 5.77,
+        "kind": "FALL",
+        "attempt": 3,
+        "failures": 0
+      },
+      {
+        "t": 7.32,
+        "kind": "STOOD",
+        "attempt": 3,
+        "failures": 0
+      },
+      {
+        "t": 8.77,
+        "kind": "FALL",
+        "attempt": 4,
+        "failures": 0
+      },
+      {
+        "t": 10.12,
+        "kind": "STOOD",
+        "attempt": 4,
+        "failures": 0
+      },
+      {
+        "t": 11.53,
+        "kind": "FALL",
+        "attempt": 5,
+        "failures": 0
+      },
+      {
+        "t": 14.68,
+        "kind": "STOOD",
+        "attempt": 5,
+        "failures": 0
+      },
+      {
+        "t": 16.03,
+        "kind": "FALL",
+        "attempt": 6,
+        "failures": 0
+      },
+      {
+        "t": 22.06,
+        "kind": "TIMEOUT",
+        "attempt": 7,
+        "failures": 1
+      },
+      {
+        "t": 23.29,
+        "kind": "STOOD",
+        "attempt": 7,
+        "failures": 0
+      },
+      {
+        "t": 24.86,
+        "kind": "FALL",
+        "attempt": 8,
+        "failures": 0
+      },
+      {
+        "t": 30.88,
+        "kind": "TIMEOUT",
+        "attempt": 9,
+        "failures": 1
+      },
+      {
+        "t": 34.29,
+        "kind": "STOOD",
+        "attempt": 9,
+        "failures": 0
+      },
+      {
+        "t": 35.86,
+        "kind": "FALL",
+        "attempt": 10,
+        "failures": 0
+      },
+      {
+        "t": 41.91,
+        "kind": "TIMEOUT",
+        "attempt": 11,
+        "failures": 1
+      },
+      {
+        "t": 45.86,
+        "kind": "STOOD",
+        "attempt": 11,
+        "failures": 0
+      },
+      {
+        "t": 47.41,
+        "kind": "FALL",
+        "attempt": 12,
+        "failures": 0
+      },
+      {
+        "t": 52.57,
+        "kind": "STOOD",
+        "attempt": 12,
+        "failures": 0
+      },
+      {
+        "t": 53.87,
+        "kind": "FALL",
+        "attempt": 13,
+        "failures": 0
+      },
+      {
+        "t": 59.83,
+        "kind": "TIMEOUT",
+        "attempt": 14,
+        "failures": 1
+      },
+      {
+        "t": 62.16,
+        "kind": "STOOD",
+        "attempt": 14,
+        "failures": 0
+      },
+      {
+        "t": 63.95,
+        "kind": "FALL",
+        "attempt": 15,
+        "failures": 0
+      },
+      {
+        "t": 66.31,
+        "kind": "STOOD",
+        "attempt": 15,
+        "failures": 0
+      },
+      {
+        "t": 67.71,
+        "kind": "FALL",
+        "attempt": 16,
+        "failures": 0
+      },
+      {
+        "t": 72.29,
+        "kind": "STOOD",
+        "attempt": 16,
+        "failures": 0
+      },
+      {
+        "t": 73.74,
+        "kind": "FALL",
+        "attempt": 17,
+        "failures": 0
+      },
+      {
+        "t": 79.76,
+        "kind": "TIMEOUT",
+        "attempt": 18,
+        "failures": 1
+      },
+      {
+        "t": 81.92,
+        "kind": "STOOD",
+        "attempt": 18,
+        "failures": 0
+      },
+      {
+        "t": 83.59,
+        "kind": "FALL",
+        "attempt": 19,
+        "failures": 0
+      },
+      {
+        "t": 85.09,
+        "kind": "STOOD",
+        "attempt": 19,
+        "failures": 0
+      },
+      {
+        "t": 86.49,
+        "kind": "FALL",
+        "attempt": 20,
+        "failures": 0
+      },
+      {
+        "t": 92.44,
+        "kind": "TIMEOUT",
+        "attempt": 21,
+        "failures": 1
+      },
+      {
+        "t": 93.79,
+        "kind": "STOOD",
+        "attempt": 21,
+        "failures": 0
+      },
+      {
+        "t": 97.32,
+        "kind": "FALL",
+        "attempt": 22,
+        "failures": 0
+      },
+      {
+        "t": 103.36,
+        "kind": "TIMEOUT",
+        "attempt": 23,
+        "failures": 1
+      },
+      {
+        "t": 104.44,
+        "kind": "STOOD",
+        "attempt": 23,
+        "failures": 0
+      },
+      {
+        "t": 109.35,
+        "kind": "FALL",
+        "attempt": 24,
+        "failures": 0
+      },
+      {
+        "t": 111.74,
+        "kind": "STOOD",
+        "attempt": 24,
+        "failures": 0
+      },
+      {
+        "t": 113.09,
+        "kind": "FALL",
+        "attempt": 25,
+        "failures": 0
+      },
+      {
+        "t": 119.1,
+        "kind": "TIMEOUT",
+        "attempt": 26,
+        "failures": 1
+      },
+      {
+        "t": 120.18,
+        "kind": "STOOD",
+        "attempt": 26,
+        "failures": 0
+      },
+      {
+        "t": 126.48,
+        "kind": "FALL",
+        "attempt": 27,
+        "failures": 0
+      },
+      {
+        "t": 128.41,
+        "kind": "STOOD",
+        "attempt": 27,
+        "failures": 0
+      },
+      {
+        "t": 132.13,
+        "kind": "FALL",
+        "attempt": 28,
+        "failures": 0
+      },
+      {
+        "t": 134.17,
+        "kind": "STOOD",
+        "attempt": 28,
+        "failures": 0
+      },
+      {
+        "t": 135.99,
+        "kind": "FALL",
+        "attempt": 29,
+        "failures": 0
+      },
+      {
+        "t": 137.47,
+        "kind": "STOOD",
+        "attempt": 29,
+        "failures": 0
+      },
+      {
+        "t": 140.08,
+        "kind": "FALL",
+        "attempt": 30,
+        "failures": 0
+      },
+      {
+        "t": 142.08,
+        "kind": "STOOD",
+        "attempt": 30,
+        "failures": 0
+      },
+      {
+        "t": 143.47,
+        "kind": "FALL",
+        "attempt": 31,
+        "failures": 0
+      },
+      {
+        "t": 146.36,
+        "kind": "STOOD",
+        "attempt": 31,
+        "failures": 0
+      },
+      {
+        "t": 149.63,
+        "kind": "FALL",
+        "attempt": 32,
+        "failures": 0
+      },
+      {
+        "t": 151.46,
+        "kind": "STOOD",
+        "attempt": 32,
+        "failures": 0
+      },
+      {
+        "t": 152.52,
+        "kind": "FALL",
+        "attempt": 33,
+        "failures": 0
+      },
+      {
+        "t": 154.08,
+        "kind": "STOOD",
+        "attempt": 33,
+        "failures": 0
+      },
+      {
+        "t": 155.84,
+        "kind": "FALL",
+        "attempt": 34,
+        "failures": 0
+      },
+      {
+        "t": 159.58,
+        "kind": "STOOD",
+        "attempt": 34,
+        "failures": 0
+      },
+      {
+        "t": 161.01,
+        "kind": "FALL",
+        "attempt": 35,
+        "failures": 0
+      },
+      {
+        "t": 162.73,
+        "kind": "STOOD",
+        "attempt": 35,
+        "failures": 0
+      },
+      {
+        "t": 164.59,
+        "kind": "FALL",
+        "attempt": 36,
+        "failures": 0
+      },
+      {
+        "t": 166.14,
+        "kind": "STOOD",
+        "attempt": 36,
+        "failures": 0
+      },
+      {
+        "t": 167.75,
+        "kind": "FALL",
+        "attempt": 37,
+        "failures": 0
+      },
+      {
+        "t": 169.47,
+        "kind": "STOOD",
+        "attempt": 37,
+        "failures": 0
+      },
+      {
+        "t": 171.78,
+        "kind": "FALL",
+        "attempt": 38,
+        "failures": 0
+      },
+      {
+        "t": 174.15,
+        "kind": "STOOD",
+        "attempt": 38,
+        "failures": 0
+      },
+      {
+        "t": 178.23,
+        "kind": "FALL",
+        "attempt": 39,
+        "failures": 0
+      },
+      {
+        "t": 181.97,
+        "kind": "STOOD",
+        "attempt": 39,
+        "failures": 0
+      },
+      {
+        "t": 183.8,
+        "kind": "FALL",
+        "attempt": 40,
+        "failures": 0
+      },
+      {
+        "t": 188.97,
+        "kind": "STOOD",
+        "attempt": 40,
+        "failures": 0
+      },
+      {
+        "t": 190.97,
+        "kind": "FALL",
+        "attempt": 41,
+        "failures": 0
+      },
+      {
+        "t": 194.55,
+        "kind": "STOOD",
+        "attempt": 41,
+        "failures": 0
+      },
+      {
+        "t": 195.85,
+        "kind": "FALL",
+        "attempt": 42,
+        "failures": 0
+      },
+      {
+        "t": 197.41,
+        "kind": "STOOD",
+        "attempt": 42,
+        "failures": 0
+      },
+      {
+        "t": 199.6,
+        "kind": "FALL",
+        "attempt": 43,
+        "failures": 0
+      },
+      {
+        "t": 202.5,
+        "kind": "STOOD",
+        "attempt": 43,
+        "failures": 0
+      },
+      {
+        "t": 203.93,
+        "kind": "FALL",
+        "attempt": 44,
+        "failures": 0
+      },
+      {
+        "t": 205.36,
+        "kind": "STOOD",
+        "attempt": 44,
+        "failures": 0
+      },
+      {
+        "t": 206.53,
+        "kind": "FALL",
+        "attempt": 45,
+        "failures": 0
+      },
+      {
+        "t": 208.29,
+        "kind": "STOOD",
+        "attempt": 45,
+        "failures": 0
+      },
+      {
+        "t": 210.25,
+        "kind": "FALL",
+        "attempt": 46,
+        "failures": 0
+      },
+      {
+        "t": 211.85,
+        "kind": "STOOD",
+        "attempt": 46,
+        "failures": 0
+      },
+      {
+        "t": 213.09,
+        "kind": "FALL",
+        "attempt": 47,
+        "failures": 0
+      },
+      {
+        "t": 214.94,
+        "kind": "STOOD",
+        "attempt": 47,
+        "failures": 0
+      },
+      {
+        "t": 216.52,
+        "kind": "FALL",
+        "attempt": 48,
+        "failures": 0
+      },
+      {
+        "t": 218.93,
+        "kind": "STOOD",
+        "attempt": 48,
+        "failures": 0
+      },
+      {
+        "t": 220.23,
+        "kind": "FALL",
+        "attempt": 49,
+        "failures": 0
+      },
+      {
+        "t": 225.38,
+        "kind": "STOOD",
+        "attempt": 49,
+        "failures": 0
+      },
+      {
+        "t": 226.49,
+        "kind": "FALL",
+        "attempt": 50,
+        "failures": 0
+      },
+      {
+        "t": 228.06,
+        "kind": "STOOD",
+        "attempt": 50,
+        "failures": 0
+      },
+      {
+        "t": 231.18,
+        "kind": "FALL",
+        "attempt": 51,
+        "failures": 0
+      },
+      {
+        "t": 237.09,
+        "kind": "TIMEOUT",
+        "attempt": 52,
+        "failures": 1
+      },
+      {
+        "t": 238.12,
+        "kind": "STOOD",
+        "attempt": 52,
+        "failures": 0
+      },
+      {
+        "t": 240.1,
+        "kind": "FALL",
+        "attempt": 53,
+        "failures": 0
+      },
+      {
+        "t": 243.5,
+        "kind": "STOOD",
+        "attempt": 53,
+        "failures": 0
+      },
+      {
+        "t": 245.61,
+        "kind": "FALL",
+        "attempt": 54,
+        "failures": 0
+      },
+      {
+        "t": 247.33,
+        "kind": "STOOD",
+        "attempt": 54,
+        "failures": 0
+      },
+      {
+        "t": 249.93,
+        "kind": "FALL",
+        "attempt": 55,
+        "failures": 0
+      },
+      {
+        "t": 251.37,
+        "kind": "STOOD",
+        "attempt": 55,
+        "failures": 0
+      },
+      {
+        "t": 255.67,
+        "kind": "FALL",
+        "attempt": 56,
+        "failures": 0
+      }
+    ],
+    "t_host_end": 1796930705.090341
+  },
+  "summary": {
+    "end_reason": "stopped (stop file)",
+    "frames": 5110,
+    "duration_s": 257.24,
+    "stood": true,
+    "first_standing_s": 1.38,
+    "attempts": 56,
+    "faults_after": "",
+    "state_after": "DISARMED",
+    "boots_before": 35,
+    "boots_after": 36,
+    "min_loop_hz": 50.0,
+    "overruns": [
+      2,
+      2
+    ],
+    "imu_err": [
+      0,
+      0
+    ],
+    "max_abs_roll_pitch_rad": 2.9399,
+    "firmware_log": null,
+    "pre_roll": 0.015,
+    "pre_pitch": 0.007,
+    "peak_roll_rate_rad_s": 10.91,
+    "peak_roll_rad": 1.158,
+    "hold_s": 255.85,
+    "hold_max_tilt_deg": 170.1,
+    "hold_tilt_std_deg": 32.94,
+    "hold_dropouts": 46
+  }
+}

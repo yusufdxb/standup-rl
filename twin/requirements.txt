@@ -1,0 +1,6 @@
+mujoco==4.1.0
+numpy
+aiohttp>=3.11
+trimesh
+scipy
+playwright

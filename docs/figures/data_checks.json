@@ -1,0 +1,868 @@
+{
+ "checks": [
+  {
+   "kind": "unindexed",
+   "label": "20261210_135240",
+   "msg": "trial dir not in any index and no 'trial N' note: not plotted"
+  },
+  {
+   "kind": "metric_mismatch",
+   "label": "U1",
+   "msg": "t_upright_s: recomputed 0.32 vs index top-level 0.4"
+  },
+  {
+   "kind": "lagged_metric_in_index",
+   "label": "U1",
+   "msg": "index t_upright_s 0.4 equals the firmware-filter value; gravity-vector value 0.32"
+  },
+  {
+   "kind": "metric_mismatch",
+   "label": "U2",
+   "msg": "t_upright_s: recomputed 0.36 vs index top-level 4.24"
+  },
+  {
+   "kind": "lagged_metric_in_index",
+   "label": "U2",
+   "msg": "index t_upright_s 4.24 equals the firmware-filter value; gravity-vector value 0.36"
+  },
+  {
+   "kind": "metric_mismatch",
+   "label": "F1",
+   "msg": "t_upright_s: recomputed 0.34 vs index top-level 0.38"
+  },
+  {
+   "kind": "lagged_metric_in_index",
+   "label": "F1",
+   "msg": "index t_upright_s 0.38 equals the firmware-filter value; gravity-vector value 0.34"
+  },
+  {
+   "kind": "no_onboard_log",
+   "label": "F4",
+   "msg": "no decodable run_*.bin; index/summary values used where available"
+  }
+ ],
+ "info": {
+  "fig1": {
+   "J": {
+    "rep": "J1",
+    "n": 5,
+    "t_upright": [
+     0.4,
+     0.38,
+     0.38,
+     0.4,
+     0.4
+    ],
+    "t_latch": [
+     1.56,
+     1.6,
+     1.58,
+     1.58,
+     1.6
+    ]
+   },
+   "L": {
+    "rep": "L3b",
+    "n": 5,
+    "t_upright": [
+     1.02,
+     0.96,
+     1.06,
+     0.94,
+     0.92
+    ],
+    "t_latch": [
+     2.42,
+     2.18,
+     2.36,
+     2.08,
+     2.36
+    ]
+   },
+   "D": {
+    "rep": "D3",
+    "n": 5,
+    "t_upright": [
+     0.46,
+     0.44,
+     0.46,
+     0.48,
+     0.48
+    ],
+    "t_latch": [
+     1.66,
+     1.64,
+     1.62,
+     1.72,
+     1.66
+    ]
+   }
+  },
+  "fig2": [
+   {
+    "cond": "Early trials (T)",
+    "stood": 1,
+    "valid": 4,
+    "discarded": [],
+    "note": "",
+    "sustained": null
+   },
+   {
+    "cond": "Cable hand-supported (S)",
+    "stood": 2,
+    "valid": 2,
+    "discarded": [],
+    "note": "",
+    "sustained": null
+   },
+   {
+    "cond": "Stiff cable unsupported (U)",
+    "stood": 1,
+    "valid": 2,
+    "discarded": [],
+    "note": "",
+    "sustained": null
+   },
+   {
+    "cond": "Flexible cable, lower-only (F)",
+    "stood": 5,
+    "valid": 5,
+    "discarded": [],
+    "note": "",
+    "sustained": null
+   },
+   {
+    "cond": "Side-on, two-joint (J)",
+    "stood": 5,
+    "valid": 5,
+    "discarded": [],
+    "note": "",
+    "sustained": null
+   },
+   {
+    "cond": "Lower horn up, ungated (H)",
+    "stood": 1,
+    "valid": 2,
+    "discarded": [],
+    "note": "",
+    "sustained": null
+   },
+   {
+    "cond": "Lower horn up (L)",
+    "stood": 5,
+    "valid": 5,
+    "discarded": [
+     "L2",
+     "L3"
+    ],
+    "note": "",
+    "sustained": null
+   },
+   {
+    "cond": "Lower horn down (D)",
+    "stood": 5,
+    "valid": 5,
+    "discarded": [],
+    "note": "",
+    "sustained": null
+   },
+   {
+    "cond": "Continuous C2 (per fall)",
+    "stood": 15,
+    "valid": 15,
+    "discarded": [],
+    "note": "",
+    "sustained": null
+   },
+   {
+    "cond": "Falls block (per fall)",
+    "stood": 49,
+    "valid": 50,
+    "discarded": [],
+    "note": "1 interrupted by power reset",
+    "sustained": null
+   },
+   {
+    "cond": "Hand-placed inverted attempts",
+    "stood": 10,
+    "valid": 10,
+    "discarded": [],
+    "note": "2 landed inverted",
+    "sustained": null
+   },
+   {
+    "cond": "Non-neutral joint starts",
+    "stood": 6,
+    "valid": 6,
+    "discarded": [],
+    "note": "2 excluded, 2 not run",
+    "sustained": 2
+   },
+   {
+    "probes": [
+     "HP1",
+     "DP1",
+     "UP1"
+    ]
+   }
+  ],
+  "fig3": [
+   {
+    "label": "T1",
+    "stood": false,
+    "peak_roll_rate": 4.75,
+    "source": "onboard",
+    "t_upright": null,
+    "t_latch": null
+   },
+   {
+    "label": "T2",
+    "stood": false,
+    "peak_roll_rate": 4.69,
+    "source": "onboard",
+    "t_upright": null,
+    "t_latch": null
+   },
+   {
+    "label": "T3",
+    "stood": false,
+    "peak_roll_rate": 5.32,
+    "source": "onboard",
+    "t_upright": null,
+    "t_latch": null
+   },
+   {
+    "label": "T4",
+    "stood": true,
+    "peak_roll_rate": 5.71,
+    "source": "onboard",
+    "t_upright": 0.64,
+    "t_latch": 1.84
+   },
+   {
+    "label": "S1",
+    "stood": true,
+    "peak_roll_rate": 5.52,
+    "source": "onboard",
+    "t_upright": 1.86,
+    "t_latch": 3.0
+   },
+   {
+    "label": "S2",
+    "stood": true,
+    "peak_roll_rate": 5.8,
+    "source": "onboard",
+    "t_upright": 1.12,
+    "t_latch": 3.2
+   },
+   {
+    "label": "U1",
+    "stood": true,
+    "peak_roll_rate": 5.84,
+    "source": "onboard",
+    "t_upright": 0.32,
+    "t_latch": 1.46
+   },
+   {
+    "label": "U2",
+    "stood": false,
+    "peak_roll_rate": 5.83,
+    "source": "onboard",
+    "t_upright": 0.36,
+    "t_latch": null
+   },
+   {
+    "label": "F1",
+    "stood": true,
+    "peak_roll_rate": 7.03,
+    "source": "onboard",
+    "t_upright": 0.34,
+    "t_latch": 1.6
+   },
+   {
+    "label": "F2",
+    "stood": true,
+    "peak_roll_rate": 6.9,
+    "source": "onboard",
+    "t_upright": 0.36,
+    "t_latch": 1.62
+   },
+   {
+    "label": "F3",
+    "stood": true,
+    "peak_roll_rate": 6.51,
+    "source": "onboard",
+    "t_upright": 0.36,
+    "t_latch": 1.72
+   },
+   {
+    "label": "F4",
+    "stood": true,
+    "peak_roll_rate": 6.68,
+    "source": "telemetry (no on-board log)",
+    "t_upright": null,
+    "t_latch": null
+   },
+   {
+    "label": "F5",
+    "stood": true,
+    "peak_roll_rate": 6.93,
+    "source": "onboard",
+    "t_upright": 0.36,
+    "t_latch": 1.6
+   }
+  ],
+  "fig3_stall": {
+   "label": "U2",
+   "median_tilt_0p6_3p6s": 24.4,
+   "run_s": 5.96,
+   "faults": "SELFRIGHT"
+  },
+  "fig4": {
+   "label": "C2",
+   "duration_s": 300.0,
+   "falls": 15,
+   "recovered": 15,
+   "attempts": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "t_upright": [
+    0.54,
+    0.46,
+    0.76,
+    0.3,
+    0.6,
+    2.5,
+    0.3,
+    0.44,
+    0.5,
+    0.54,
+    1.32,
+    0.46,
+    0.34,
+    0.44,
+    1.32
+   ],
+   "t_latch": [
+    1.72,
+    1.56,
+    2.0,
+    1.42,
+    1.76,
+    3.76,
+    1.46,
+    1.46,
+    1.56,
+    1.86,
+    2.68,
+    1.46,
+    1.44,
+    1.66,
+    2.66
+   ],
+   "last_fall_t": 67.5,
+   "final_stand_s": 229.86,
+   "excursions": [
+    {
+     "t": 26.14,
+     "dur_s": 0.04,
+     "max_tilt": 20.6
+    },
+    {
+     "t": 38.1,
+     "dur_s": 0.06,
+     "max_tilt": 22.1
+    }
+   ]
+  },
+  "fig5": {
+   "n": 15,
+   "azimuth_deg": [
+    5.0,
+    -22.0,
+    164.0,
+    -89.0,
+    83.0,
+    -155.0,
+    17.0,
+    -89.0,
+    -81.0,
+    27.0,
+    -170.0,
+    18.0,
+    -91.0,
+    27.0,
+    -177.0
+   ],
+   "start_tilt": [
+    44.4,
+    56.6,
+    38.2,
+    79.3,
+    46.3,
+    70.3,
+    120.2,
+    53.8,
+    44.2,
+    68.3,
+    63.1,
+    48.7,
+    54.1,
+    29.6,
+    55.5
+   ],
+   "r_tilt_tupright": 0.03
+  },
+  "fig6": {
+   "source": "records/sim_checks_20261210/sweep_q0.log",
+   "long_source": "sweep_fail18.log",
+   "sp1": {
+    "stood_6s": 59,
+    "stood_18s": 69,
+    "total": 70
+   },
+   "sp0.5": {
+    "stood_6s": 59,
+    "stood_18s": 70,
+    "total": 70
+   },
+   "sim_vs_real": [
+    {
+     "pose": "J",
+     "real_first_still_upright": [
+      0.56,
+      0.58,
+      0.56,
+      0.56,
+      0.6
+     ],
+     "sim": {
+      "x1": "7.5 (18 s rerun)",
+      "x0.5": "1.84 (6 s run)"
+     }
+    },
+    {
+     "pose": "L",
+     "real_first_still_upright": [
+      1.12,
+      1.08,
+      1.1,
+      1.06,
+      1.08
+     ],
+     "sim": {
+      "x1": "10.58 (18 s rerun)",
+      "x0.5": "1.0 (6 s run)"
+     }
+    },
+    {
+     "pose": "D",
+     "real_first_still_upright": [
+      0.64,
+      0.58,
+      0.62,
+      0.7,
+      0.64
+     ],
+     "sim": {
+      "x1": "0.94 (6 s run)",
+      "x0.5": "3.6 (6 s run)"
+     }
+    }
+   ],
+   "neutral": {
+    "runs": 42,
+    "falls": 0,
+    "max_tilt_after_latch_deg": 0.69
+   }
+  },
+  "fig7": {
+   "label": "L4",
+   "t_upright": 1.06,
+   "fw_t_upright": 2.76,
+   "lag_s": 1.7,
+   "lag_all_valid_L": [
+    [
+     "L1",
+     1.48
+    ],
+    [
+     "L3b",
+     1.8
+    ],
+    [
+     "L4",
+     1.7
+    ],
+    [
+     "L5",
+     1.5
+    ],
+    [
+     "L6",
+     1.78
+    ]
+   ]
+  },
+  "fig8_classes": {
+   "side -Y up": {
+    "first": 10,
+    "second": 1,
+    "not_stood": 0
+   },
+   "inverted": {
+    "first": 16,
+    "second": 6,
+    "not_stood": 1
+   },
+   "lower horn up (-X up)": {
+    "first": 6,
+    "second": 3,
+    "not_stood": 0
+   },
+   "lower horn down (+X up)": {
+    "first": 5,
+    "second": 0,
+    "not_stood": 0
+   },
+   "side +Y up": {
+    "first": 2,
+    "second": 0,
+    "not_stood": 0
+   }
+  },
+  "fig8": {
+   "C2 session": {
+    "n": 15,
+    "t_latch": [
+     1.72,
+     1.56,
+     2.0,
+     1.42,
+     1.76,
+     3.76,
+     1.46,
+     1.46,
+     1.56,
+     1.86,
+     2.68,
+     1.46,
+     1.44,
+     1.66,
+     2.66
+    ],
+    "attempts": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "Falls block": {
+    "n": 50,
+    "t_latch": [
+     1.32,
+     1.46,
+     1.36,
+     3.18,
+     7.28,
+     9.44,
+     10.02,
+     5.22,
+     8.34,
+     2.46,
+     4.52,
+     8.18,
+     1.5,
+     7.34,
+     7.12,
+     2.3,
+     7.06,
+     1.86,
+     2.02,
+     1.46,
+     1.96,
+     2.92,
+     1.76,
+     1.5,
+     3.66,
+     1.7,
+     1.5,
+     1.86,
+     2.36,
+     3.78,
+     5.18,
+     3.64,
+     1.56,
+     2.92,
+     1.42,
+     1.7,
+     1.62,
+     1.76,
+     2.46,
+     5.06,
+     1.56,
+     7.02,
+     3.42,
+     1.72,
+     1.46,
+     null,
+     2.22,
+     7.62,
+     1.5,
+     1.66
+    ],
+    "attempts": [
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     1,
+     2,
+     1,
+     1,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1
+    ]
+   },
+   "Hand-placed inverted block": {
+    "n": 10,
+    "t_latch": [
+     1.88,
+     1.42,
+     1.56,
+     1.16,
+     1.52,
+     1.44,
+     1.76,
+     1.46,
+     1.42,
+     1.56
+    ],
+    "attempts": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "campaign_checks": [
+   {
+    "check": "falls block stood/falls",
+    "records": [
+     49,
+     50
+    ],
+    "campaign_results_md": [
+     49,
+     50
+    ],
+    "ok": true
+   },
+   {
+    "check": "falls block first/second attempt",
+    "records": [
+     39,
+     10
+    ],
+    "campaign_results_md": [
+     39,
+     10
+    ],
+    "ok": true
+   },
+   {
+    "check": "falls block inverted landings",
+    "records": 23,
+    "campaign_results_md": 23,
+    "ok": true
+   },
+   {
+    "check": "falls block median time to upright (s)",
+    "records": 0.8,
+    "campaign_results_md": 0.8,
+    "ok": true
+   },
+   {
+    "check": "falls block max time to upright (s)",
+    "records": 7.3,
+    "campaign_results_md": 7.3,
+    "ok": true
+   },
+   {
+    "check": "falls block median time to latch (s)",
+    "records": 2.3,
+    "campaign_results_md": 2.3,
+    "ok": true
+   },
+   {
+    "check": "falls block 90th pct (nearest rank) time to latch (s)",
+    "records": 7.62,
+    "campaign_results_md": 7.6,
+    "ok": true
+   },
+   {
+    "check": "falls block max time to latch (s)",
+    "records": 10.02,
+    "campaign_results_md": 10.0,
+    "ok": true
+   },
+   {
+    "check": "falls block max peak tilt (deg)",
+    "records": 172,
+    "campaign_results_md": 172,
+    "ok": true
+   },
+   {
+    "check": "inverted block stood/attempts",
+    "records": [
+     10,
+     10
+    ],
+    "campaign_results_md": [
+     10,
+     10
+    ],
+    "ok": true
+   },
+   {
+    "check": "inverted block first attempt",
+    "records": 10,
+    "campaign_results_md": 10,
+    "ok": true
+   },
+   {
+    "check": "inverted block landed inverted",
+    "records": 2,
+    "campaign_results_md": 2,
+    "ok": true
+   },
+   {
+    "check": "inverted block median/max time to upright (s)",
+    "records": [
+     0.36,
+     0.76
+    ],
+    "campaign_results_md": [
+     0.36,
+     0.76
+    ],
+    "ok": true
+   },
+   {
+    "check": "inverted block median/max time to latch (s)",
+    "records": [
+     1.49,
+     1.88
+    ],
+    "campaign_results_md": [
+     1.49,
+     1.88
+    ],
+    "ok": true
+   },
+   {
+    "check": "joints valid starts stood",
+    "records": [
+     6,
+     6
+    ],
+    "campaign_results_md": [
+     6,
+     6
+    ],
+    "ok": true
+   },
+   {
+    "check": "joints excluded / not run",
+    "records": [
+     2,
+     2
+    ],
+    "campaign_results_md": [
+     2,
+     2
+    ],
+    "ok": true
+   },
+   {
+    "check": "joints sustained (5 s hold) among valid",
+    "records": 2,
+    "campaign_results_md": 2,
+    "ok": true
+   }
+  ]
+ }
+}

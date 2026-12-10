@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-10",
+  "finding": "The upper servo + arm assembly is mirrored relative to the CAD: facing the lower horn with the robot upright, the arm and upper horn are on the LEFT and the upper servo case on the right (CAD: arm on the right, -Y). Owner-confirmed by photo.",
+  "evidence": [
+    "upper horn up -> sensor +X up (1.01 g)",
+    "lower horn up -> sensor +Y up (0.88 g, tilted)",
+    "upright -> sensor +Z up",
+    "(lower horn dir) x (upper horn dir) = down on the robot, up in the CAD: improper, cannot be a sensor rotation"
+  ],
+  "decision": "Software mirror, no reassembly, no retraining: the real robot is treated as the y-reflection of the CAD robot (chassis COM y -0.12 mm, small products of inertia; middle-link and arm y-offsets come from the mirrored servo/arm). The firmware maps the IMU into the CAD-equivalent frame with an improper axis_map (det -1); gyro maps as det(M)*M (pseudovector), acc as M. Joint signs: lower flips, upper keeps sign.",
+  "config": {
+    "imu.axis_map": [
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "servo[0].dir": 1,
+    "servo[1].dir": 1,
+    "servo[1].limits_rad": [
+      -1.27,
+      1.55
+    ]
+  },
+  "real_body_frame_to_sensor": "X_real = -sensor_y (lower horn on -X), Y_real = sensor_x (arm on +Y), Z = sensor_z (proper, det +1)",
+  "residual_risk": "printed-part asymmetries are not mirrored (small); the digital twin renders the CAD-equivalent robot, i.e. the mirror image of the real one",
+  "verified": "gyro output = -M*(raw-bias) on the robot (corr -1.00 on all axes); native unit test test_imu_improper_axis_map_reflects_gyro_as_pseudovector"
+}

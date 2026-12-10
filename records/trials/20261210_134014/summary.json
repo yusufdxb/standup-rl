@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "note": "series UP1, profile two_joint, upside down, post-arm probe",
+    "fw": {
+      "label": "app0",
+      "version": "0.1.0+2e37921",
+      "date": "Dec 10 2026 12:14:16"
+    },
+    "policy": {
+      "loaded": true,
+      "name": "ft4_s0_q8",
+      "version": 1,
+      "sha256": "1b0f70aa4b4c5f9690e902c69e5a4a0ed751166ab5701ba55f591f0d100e2fcf",
+      "contract_id": 2,
+      "dims": [
+        24,
+        64,
+        64,
+        2
+      ],
+      "hidden_act": 2,
+      "output_act": 0,
+      "control_hz": 50,
+      "params": 5890,
+      "bytes": 13744,
+      "created_unix": 1796489571,
+      "selftest_n": 64,
+      "selftest_max_err": 0,
+      "selftest_ok": true,
+      "validated": true,
+      "act_scale": [
+        1.5708,
+        1.5708
+      ],
+      "act_offset": [
+        0.0,
+        0.0
+      ]
+    },
+    "config": {
+      "imu_backend": "mpu6050",
+      "servo_backend": "pwm",
+      "i2c_sda": 6,
+      "i2c_scl": 7,
+      "imu_addr": 104,
+      "i2c_hz": 400000,
+      "pwm_hz": 50,
+      "servo_vsense_pin": -1,
+      "servo": [
+        {
+          "pin": 4,
+          "neutral_us": 1500,
+          "us_per_rad": 662,
+          "dir": 1,
+          "min_us": 500,
+          "max_us": 2500,
+          "calibrated": true,
+          "min_rad": -1.51,
+          "max_rad": 1.4,
+          "max_rate": 20,
+          "hold_rad": 0
+        },
+        {
+          "pin": 3,
+          "neutral_us": 1350,
+          "us_per_rad": 640,
+          "dir": 1,
+          "min_us": 500,
+          "max_us": 2500,
+          "calibrated": true,
+          "min_rad": -1.27,
+          "max_rad": 1.55,
+          "max_rate": 20,
+          "hold_rad": 0
+        }
+      ],
+      "calib_min_us": 1300,
+      "calib_max_us": 1700,
+      "calib_rate_us_s": 200,
+      "imu": {
+        "gyro_bias": [
+          -0.1194,
+          0.0003,
+          -0.0047
+        ],
+        "acc_bias": [
+          0.328,
+          -0.095,
+          2.086
+        ],
+        "axis_map": [
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "calibrated": true,
+        "source": "mpu6050"
+      },
+      "imu_timeout_ms": 50,
+      "imu_frozen_n": 50,
+      "control_hz": 50,
+      "deadline_miss_limit": 5,
+      "comm_timeout_ms": 1000,
+      "comm_loss_action": "disarm",
+      "tilt_limit_deg": 0,
+      "fault_response": "limp",
+      "selfright": {
+        "upright_deg": 15,
+        "still_rad_s": 0.5,
+        "standing_hold_s": 1,
+        "attempt_timeout_s": 6,
+        "max_attempts": 1
+      },
+      "hw_checklist_ack": true,
+      "record_kb": 64,
+      "telemetry_hz": 20,
+      "hostname": "standup"
+    },
+    "boots": 33,
+    "pre_roll": 2.6186,
+    "pre_pitch": 0.5154,
+    "pre_acc": [
+      -0.4985,
+      0.4383,
+      -0.7674
+    ],
+    "start_up": "0,0,-1",
+    "profile": {
+      "file": "robot/profiles/two_joint.json",
+      "content": {
+        "_note": "Full two-joint policy with both calibrated travel ranges (upper -1.27..+1.55 from the 2026-12-10 calibration).",
+        "servo": [
+          {
+            "min_rad": -1.51,
+            "max_rad": 1.4
+          },
+          {
+            "min_rad": -1.27,
+            "max_rad": 1.55
+          }
+        ],
+        "selfright": {
+          "max_attempts": 1,
+          "attempt_timeout_s": 6
+        }
+      }
+    },
+    "t_host_start": 1796928014.337224,
+    "twin_record": "twin/records/twin_20261210_122046.jsonl",
+    "post_acc": [
+      -0.858,
+      -0.0309,
+      -0.5182
+    ],
+    "post_roll": -0.0693,
+    "post_pitch": 0.6763,
+    "post_tilt_deg": 121.1,
+    "post_angle_from_target_deg": 58.9,
+    "t_host_end": 1796928017.646793
+  },
+  "summary": {
+    "end_reason": "probe only: post-arm orientation recorded",
+    "frames": 0,
+    "duration_s": 0,
+    "stood": false,
+    "first_standing_s": null,
+    "attempts": 0,
+    "faults_after": "",
+    "state_after": "DISARMED",
+    "boots_before": 33,
+    "boots_after": 33,
+    "min_loop_hz": null,
+    "overruns": null,
+    "imu_err": null,
+    "max_abs_roll_pitch_rad": null,
+    "firmware_log": "run_0001.bin",
+    "pre_roll": 2.619,
+    "pre_pitch": 0.515,
+    "peak_roll_rate_rad_s": 0,
+    "peak_roll_rad": -9,
+    "onboard": {
+      "onboard_frames": 0
+    }
+  }
+}

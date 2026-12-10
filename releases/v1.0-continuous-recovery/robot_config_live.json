@@ -1,0 +1,87 @@
+{
+    "imu_backend": "mpu6050",
+    "servo_backend": "pwm",
+    "i2c_sda": 6,
+    "i2c_scl": 7,
+    "imu_addr": 104,
+    "i2c_hz": 400000,
+    "pwm_hz": 50,
+    "servo_vsense_pin": -1,
+    "servo": [
+        {
+            "pin": 4,
+            "neutral_us": 1500,
+            "us_per_rad": 662,
+            "dir": 1,
+            "min_us": 500,
+            "max_us": 2500,
+            "calibrated": true,
+            "min_rad": -1.51,
+            "max_rad": 1.4,
+            "max_rate": 20,
+            "hold_rad": 0
+        },
+        {
+            "pin": 3,
+            "neutral_us": 1350,
+            "us_per_rad": 640,
+            "dir": 1,
+            "min_us": 500,
+            "max_us": 2500,
+            "calibrated": true,
+            "min_rad": -1.27,
+            "max_rad": 1.55,
+            "max_rate": 20,
+            "hold_rad": 0
+        }
+    ],
+    "calib_min_us": 1300,
+    "calib_max_us": 1700,
+    "calib_rate_us_s": 200,
+    "imu": {
+        "gyro_bias": [
+            -0.1194,
+            0.0003,
+            -0.0047
+        ],
+        "acc_bias": [
+            0.328,
+            -0.095,
+            2.086
+        ],
+        "axis_map": [
+            0,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            1
+        ],
+        "calibrated": true,
+        "source": "mpu6050"
+    },
+    "imu_timeout_ms": 50,
+    "imu_frozen_n": 50,
+    "control_hz": 50,
+    "deadline_miss_limit": 5,
+    "comm_timeout_ms": 1000,
+    "comm_loss_action": "disarm",
+    "tilt_limit_deg": 0,
+    "fault_response": "limp",
+    "selfright": {
+        "upright_deg": 15,
+        "still_rad_s": 0.5,
+        "standing_hold_s": 1,
+        "attempt_timeout_s": 6,
+        "max_attempts": 3,
+        "fall_confirm_s": 0.1,
+        "neutral_rate": 2
+    },
+    "hw_checklist_ack": true,
+    "record_kb": 64,
+    "telemetry_hz": 20,
+    "hostname": "standup"
+}

@@ -1,0 +1,477 @@
+RUN robot/scripts/trial.py --host standup.local --out-root records/campaign/inverted --stop-file records/campaign/STOP --continuous --profile robot/profiles/continuous.json --max-s 900 --note campaign inverted: owner places the robot upside down --stop-after-falls 10
+profile continuous.json applied and verified
+post-arm body up [-0.008, 0.019, 1.0] (tilt 1.2 deg)
+RUNNING (policy ft4_s0_q8), max 900 s
+    0.1s roll=+0.03 pitch=+0.01 q_cmd=[0.4, 0.4] attempt=1 fails=0
+    1.1s roll=+0.03 pitch=+0.01 q_cmd=[1.4, 1.55] attempt=1 fails=0
+  EVENT {'t': 1.19, 'kind': 'STOOD', 'attempt': 1, 'failures': 0}
+  STANDING at 1.19 s (attempt 1)
+    2.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+    3.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+    4.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+    5.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+    6.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+    7.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+    8.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+    9.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   10.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   11.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   12.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   13.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   14.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   15.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   16.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   17.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   18.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   19.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   20.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   21.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   22.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   23.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   24.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   25.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   26.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   27.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   28.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   29.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   30.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   31.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   32.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   33.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   34.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   35.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   37.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   38.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   39.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   40.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   41.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   42.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   43.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   44.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   45.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   46.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   47.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   48.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   49.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   50.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   51.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   52.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   53.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   54.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   55.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   56.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   57.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   58.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   59.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   60.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   61.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   62.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   63.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   64.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   65.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   66.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   67.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   68.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   69.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   70.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   71.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   72.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   73.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   74.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   75.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   76.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   77.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   78.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   79.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   80.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   81.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   82.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   83.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   85.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   86.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   87.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   88.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   89.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   90.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   91.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   92.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   93.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   94.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   95.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   96.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   97.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   98.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+   99.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  100.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  101.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  102.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  103.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  104.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  105.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  106.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  107.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  108.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  109.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  110.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  111.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  112.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  113.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  114.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  115.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  116.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  117.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  118.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  119.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  120.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  121.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  122.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  123.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  124.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  125.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  126.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  127.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  129.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  130.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  131.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  132.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  133.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  134.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  135.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  136.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  137.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  138.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  139.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  140.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  141.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  142.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  143.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  144.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  145.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  146.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  147.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  148.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  149.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  150.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  151.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  152.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  153.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  154.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  155.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  156.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  157.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  158.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  159.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  160.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  161.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  162.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  163.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  164.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  165.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  166.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  167.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  168.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  169.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  170.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  171.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  172.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  173.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  175.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  176.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  177.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  178.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  179.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  180.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  181.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  182.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  183.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  184.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  185.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  186.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  187.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  188.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  189.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  190.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  191.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  192.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  193.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  194.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  195.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  196.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  197.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  198.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  199.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  200.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  201.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  202.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  203.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  204.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  205.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  206.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  207.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  208.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  209.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  210.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  211.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  212.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  213.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  215.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  216.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  217.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  218.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  219.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  220.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  221.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  222.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  223.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  224.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  225.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  226.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  227.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  228.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  229.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  230.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  231.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  232.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  233.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  234.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  235.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  236.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  237.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  238.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  239.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  240.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  241.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  242.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  243.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  244.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  245.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  246.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  247.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  248.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  249.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  250.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  251.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  252.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  253.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  254.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  255.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  256.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  257.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  258.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  260.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  261.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  262.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  263.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  264.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  265.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  266.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  267.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  268.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  269.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  270.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  271.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  272.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  273.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  274.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  275.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  276.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  277.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  278.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  279.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  280.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  281.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  282.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  283.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  284.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  285.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  286.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  287.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  288.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  289.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  290.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  291.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  292.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  293.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  294.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  295.6s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  296.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  297.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  298.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  299.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  300.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  301.7s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  302.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  303.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  304.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  305.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  306.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  307.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  308.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  309.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  310.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  311.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  312.9s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  314.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  315.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  316.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  317.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  318.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  319.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  320.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  321.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  322.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  323.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  324.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  325.2s roll=+0.06 pitch=+0.12 q_cmd=[0.0, 0.0] attempt=1 fails=0
+  EVENT {'t': 325.34, 'kind': 'FALL', 'attempt': 2, 'failures': 0}
+  326.2s roll=-0.03 pitch=-0.01 q_cmd=[1.4, -0.45] attempt=2 fails=0
+  327.2s roll=+0.00 pitch=+0.00 q_cmd=[1.4, -1.27] attempt=2 fails=0
+  EVENT {'t': 327.28, 'kind': 'STOOD', 'attempt': 2, 'failures': 0}
+  STANDING at 327.28 s (attempt 2)
+  328.3s roll=+0.01 pitch=+0.00 q_cmd=[0.0, 0.0] attempt=2 fails=0
+  EVENT {'t': 329.17, 'kind': 'FALL', 'attempt': 3, 'failures': 0}
+  329.3s roll=-0.25 pitch=-1.10 q_cmd=[1.2, -1.27] attempt=3 fails=0
+  330.3s roll=-0.01 pitch=+0.03 q_cmd=[1.4, 1.55] attempt=3 fails=0
+  EVENT {'t': 330.61, 'kind': 'STOOD', 'attempt': 3, 'failures': 0}
+  STANDING at 330.61 s (attempt 3)
+  331.3s roll=+0.01 pitch=+0.02 q_cmd=[0.0, 0.15] attempt=3 fails=0
+  332.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=3 fails=0
+  333.3s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=3 fails=0
+  334.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=3 fails=0
+  335.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=3 fails=0
+  336.4s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=3 fails=0
+  337.4s roll=-0.30 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=3 fails=0
+  EVENT {'t': 337.56, 'kind': 'FALL', 'attempt': 4, 'failures': 0}
+  338.4s roll=+0.01 pitch=-0.16 q_cmd=[-1.51, 1.55] attempt=4 fails=0
+  EVENT {'t': 339.15, 'kind': 'STOOD', 'attempt': 4, 'failures': 0}
+  STANDING at 339.15 s (attempt 4)
+  339.4s roll=-0.01 pitch=-0.06 q_cmd=[-0.87, 0.91] attempt=4 fails=0
+  340.4s roll=+0.01 pitch=-0.02 q_cmd=[0.0, 0.0] attempt=4 fails=0
+  341.4s roll=+0.01 pitch=-0.00 q_cmd=[0.0, 0.0] attempt=4 fails=0
+  342.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=4 fails=0
+  343.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=4 fails=0
+  344.5s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=4 fails=0
+  EVENT {'t': 344.71, 'kind': 'FALL', 'attempt': 5, 'failures': 0}
+  345.5s roll=+0.00 pitch=+0.04 q_cmd=[-1.51, 1.55] attempt=5 fails=0
+  EVENT {'t': 345.87, 'kind': 'STOOD', 'attempt': 5, 'failures': 0}
+  STANDING at 345.87 s (attempt 5)
+  346.6s roll=+0.01 pitch=+0.02 q_cmd=[-0.11, 0.15] attempt=5 fails=0
+  347.6s roll=+0.01 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=5 fails=0
+  EVENT {'t': 348.27, 'kind': 'FALL', 'attempt': 6, 'failures': 0}
+  348.6s roll=-0.22 pitch=-0.57 q_cmd=[-1.51, 1.55] attempt=6 fails=0
+  349.6s roll=+0.06 pitch=-0.19 q_cmd=[-1.51, 1.55] attempt=6 fails=0
+  EVENT {'t': 349.85, 'kind': 'STOOD', 'attempt': 6, 'failures': 0}
+  STANDING at 349.85 s (attempt 6)
+  350.7s roll=+0.03 pitch=-0.06 q_cmd=[0.0, 0.0] attempt=6 fails=0
+  351.7s roll=+0.03 pitch=-0.02 q_cmd=[0.0, 0.0] attempt=6 fails=0
+  EVENT {'t': 351.99, 'kind': 'FALL', 'attempt': 7, 'failures': 0}
+  352.7s roll=-0.14 pitch=+0.02 q_cmd=[1.4, 1.55] attempt=7 fails=0
+  EVENT {'t': 353.47, 'kind': 'STOOD', 'attempt': 7, 'failures': 0}
+  STANDING at 353.47 s (attempt 7)
+  353.7s roll=-0.04 pitch=+0.01 q_cmd=[0.96, 1.11] attempt=7 fails=0
+  354.7s roll=-0.00 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=7 fails=0
+  355.7s roll=+0.01 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=7 fails=0
+  356.7s roll=+0.00 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=7 fails=0
+  357.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=7 fails=0
+  358.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=7 fails=0
+  359.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=7 fails=0
+  360.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=7 fails=0
+  361.8s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=7 fails=0
+  EVENT {'t': 362.74, 'kind': 'FALL', 'attempt': 8, 'failures': 0}
+  362.8s roll=+0.21 pitch=+1.19 q_cmd=[1.4, 1.55] attempt=8 fails=0
+  363.9s roll=+0.28 pitch=-0.03 q_cmd=[1.4, -1.27] attempt=8 fails=0
+  EVENT {'t': 364.51, 'kind': 'STOOD', 'attempt': 8, 'failures': 0}
+  STANDING at 364.51 s (attempt 8)
+  364.9s roll=+0.11 pitch=-0.01 q_cmd=[0.6, -0.47] attempt=8 fails=0
+  365.9s roll=+0.05 pitch=+0.00 q_cmd=[0.0, 0.0] attempt=8 fails=0
+  367.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=8 fails=0
+  EVENT {'t': 367.39, 'kind': 'FALL', 'attempt': 9, 'failures': 0}
+  368.0s roll=+0.16 pitch=-0.04 q_cmd=[-1.51, 1.55] attempt=9 fails=0
+  EVENT {'t': 368.81, 'kind': 'STOOD', 'attempt': 9, 'failures': 0}
+  STANDING at 368.81 s (attempt 9)
+  369.0s roll=+0.06 pitch=-0.01 q_cmd=[-1.19, 1.23] attempt=9 fails=0
+  370.0s roll=+0.03 pitch=+0.00 q_cmd=[0.0, 0.0] attempt=9 fails=0
+  371.0s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=9 fails=0
+  EVENT {'t': 371.47, 'kind': 'FALL', 'attempt': 10, 'failures': 0}
+  372.0s roll=-0.18 pitch=+0.16 q_cmd=[1.4, 1.55] attempt=10 fails=0
+  EVENT {'t': 372.89, 'kind': 'STOOD', 'attempt': 10, 'failures': 0}
+  STANDING at 372.89 s (attempt 10)
+  373.0s roll=-0.05 pitch=+0.06 q_cmd=[1.04, 1.19] attempt=10 fails=0
+  374.1s roll=-0.00 pitch=+0.03 q_cmd=[0.0, 0.0] attempt=10 fails=0
+  375.1s roll=+0.01 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=10 fails=0
+  376.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=10 fails=0
+  377.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=10 fails=0
+  378.1s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=10 fails=0
+  379.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=10 fails=0
+  380.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=10 fails=0
+  381.2s roll=+0.02 pitch=+0.01 q_cmd=[0.0, 0.0] attempt=10 fails=0
+  EVENT {'t': 381.6, 'kind': 'FALL', 'attempt': 11, 'failures': 0}
+  382.3s roll=+0.05 pitch=-0.22 q_cmd=[-1.51, 1.55] attempt=11 fails=0
+  EVENT {'t': 383.17, 'kind': 'STOOD', 'attempt': 11, 'failures': 0}
+  STANDING at 383.17 s (attempt 11)
+END: target reached: 10 falls, standing; DISARMED
+on-board log run_0000.bin archived (65536 B, verified) and deleted on the robot
+{
+ "end_reason": "target reached: 10 falls, standing",
+ "frames": 7600,
+ "duration_s": 383.17,
+ "stood": true,
+ "first_standing_s": 1.17,
+ "attempts": 11,
+ "faults_after": "",
+ "state_after": "DISARMED",
+ "boots_before": 38,
+ "boots_after": 38,
+ "min_loop_hz": 50.0,
+ "overruns": [
+  1,
+  1
+ ],
+ "imu_err": [
+  0,
+  0
+ ],
+ "max_abs_roll_pitch_rad": 1.7237,
+ "firmware_log": "run_0000.bin",
+ "pre_roll": 0.019,
+ "pre_pitch": 0.008,
+ "peak_roll_rate_rad_s": 9.65,
+ "peak_roll_rad": 0.554,
+ "hold_s": 382.0,
+ "hold_max_tilt_deg": 98.8,
+ "hold_tilt_std_deg": 5.49,
+ "hold_dropouts": 10,
+ "onboard": {
+  "onboard_frames": 980,
+  "onboard_duration_s": 19.58,
+  "pre_roll_onboard": 0.331,
+  "peak_roll_rad": 0.331,
+  "peak_roll_rate_rad_s": 9.65,
+  "t_upright_s": 0.0,
+  "t_upright_settled_s": 18.26,
+  "fw_t_upright_s": 0.26,
+  "t_standing_latch_s": 1.02,
+  "final_roll_deg": 1.4,
+  "final_tilt_deg": 2.3,
+  "hold_onboard_s": 18.56,
+  "hold_max_tilt_deg": 106.9,
+  "hold_tilt_std_deg": 12.34,
+  "hold_left_upright": 9
+ }
+}
+record: records/campaign/inverted/20261210_143002
+session 383.2 s, falls 10, recovered 10
+ initial t=   0.0 up=[-0.011, 0.019, 1.0] tilt=  1.3 q0=[0.4, 0.4] att=1 up_in=0.16 latch_in=1.16 peak=6.5 stand_max_tilt=11.5 neutral_in=0.76 return_tilt=5.0 held=323.26 stood
+ fall    t= 325.3 up=[-0.524, 0.217, 0.824] tilt= 34.5 q0=[0.0, 0.0] att=1 up_in=0.46 latch_in=1.88 peak=132.6 stand_max_tilt=7.7 neutral_in=0.7 return_tilt=5.6 held=1.06 stood
+ fall    t= 329.1 up=[0.637, 0.103, 0.764] tilt= 40.2 q0=[0.0, 0.0] att=1 up_in=0.5 latch_in=1.42 peak=140.9 stand_max_tilt=14.1 neutral_in=0.8 return_tilt=5.5 held=6.08 stood
+ fall    t= 337.5 up=[-0.053, -0.886, 0.461] tilt= 62.5 q0=[0.0, 0.0] att=1 up_in=0.36 latch_in=1.56 peak=84.4 stand_max_tilt=18.4 neutral_in=0.76 return_tilt=5.1 held=4.66 stood
+ fall    t= 344.7 up=[0.013, -0.176, 0.984] tilt= 10.2 q0=[0.0, 0.0] att=1 up_in=0.14 latch_in=1.16 peak=25.6 stand_max_tilt=7.2 neutral_in=0.76 return_tilt=3.7 held=1.56 stood
+ fall    t= 348.3 up=[0.306, -0.76, 0.574] tilt= 55.0 q0=[0.0, 0.0] att=1 up_in=0.36 latch_in=1.52 peak=98.9 stand_max_tilt=8.3 neutral_in=0.8 return_tilt=4.2 held=1.26 stood
+ fall    t= 352.0 up=[0.843, 0.061, 0.534] tilt= 57.7 q0=[0.0, 0.0] att=1 up_in=0.34 latch_in=1.44 peak=69.8 stand_max_tilt=9.3 neutral_in=0.76 return_tilt=9.3 held=8.4 stood
+ fall    t= 362.7 up=[-0.697, 0.232, 0.679] tilt= 47.2 q0=[0.0, 0.0] att=1 up_in=0.76 latch_in=1.76 peak=80.9 stand_max_tilt=13.2 neutral_in=0.7 return_tilt=3.7 held=2.06 stood
+ fall    t= 367.3 up=[0.402, -0.536, 0.743] tilt= 42.0 q0=[0.0, 0.0] att=1 up_in=0.36 latch_in=1.46 peak=60.0 stand_max_tilt=9.2 neutral_in=0.8 return_tilt=5.6 held=1.72 stood
+ fall    t= 371.5 up=[0.526, -0.031, 0.85] tilt= 31.8 q0=[0.0, 0.0] att=1 up_in=0.26 latch_in=1.42 peak=75.3 stand_max_tilt=10.5 neutral_in=0.76 return_tilt=4.6 held=7.82 stood
+ fall    t= 381.6 up=[0.143, -0.495, 0.857] tilt= 31.0 q0=[0.0, 0.0] att=1 up_in=0.36 latch_in=1.56 peak=76.8 stand_max_tilt=1.3 neutral_in=None return_tilt=None held=None stood
+ standing tilt excursions >= 15.0 deg not counted as falls: [{'t': 344.48, 'dur_s': 0.04, 'max_tilt': 18.4}]
+RECORD {"block": "inverted", "dir": "records/campaign/inverted/20261210_143002", "end": "target reached: 10 falls, standing", "faults": "", "duration_s": 383.2, "falls": 10, "recovered": 10, "first_attempt": 10, "unrecovered": [], "classes": ["inverted", "inverted", "side -Y up", "side -Y up", "side -Y up", "lower horn down (+X up)", "lower horn up (-X up)", "side -Y up", "lower horn down (+X up)", "side -Y up"], "block_cumulative_falls": 10, "t_host": "2026-12-10 14:36:30"}
+BLOCK inverted: 10 falls this session, 10 in the block so far

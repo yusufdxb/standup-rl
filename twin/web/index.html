@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Standup C3 R3d Digital Twin</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --bg:#f3f4f6; --panel:#ffffff; --line:#e5e7eb; --ink:#111827; --mute:#6b7280; --twin:#2563eb; --sim:#ea580c;
+          --ok:#16a34a; --warn:#d97706; --bad:#dc2626; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--ink);
+               font:13px/1.35 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; }
+  #app { display:grid; grid-template-rows:48px 1fr; grid-template-columns:1fr 440px; height:100vh; }
+  header { grid-column:1/3; display:flex; align-items:center; gap:16px; padding:0 18px; background:var(--panel);
+           border-bottom:1px solid var(--line); }
+  header h1 { font-size:15px; font-weight:600; margin:0; letter-spacing:.2px; }
+  header .sub { color:var(--mute); }
+  .pill { padding:3px 10px; border-radius:999px; font-weight:600; font-size:12px; color:#fff; background:var(--mute); }
+  .pill.LIVE { background:var(--ok); } .pill.LOST, .pill.DISCONNECTED { background:var(--bad); }
+  .pill.CONNECTING, .pill.RECONNECTING, .pill.CONNECTED { background:var(--warn); }
+  .pill.REPLAY { background:#7c3aed; } .pill.REPLAY_END { background:#6b7280; }
+  .grow { flex:1; }
+  #view { position:relative; overflow:hidden;
+          background:radial-gradient(ellipse at 50% 35%, #ffffff 0%, #eef0f3 55%, #dfe3e8 100%); }
+  #view canvas { position:absolute; inset:0; display:block; }
+  .pane-label { position:absolute; top:14px; font-size:12px; color:var(--mute); pointer-events:none; }
+  .pane-label b { display:block; font-size:13px; color:var(--ink); letter-spacing:.3px; }
+  .pane-label .tw { color:var(--twin); } .pane-label .sm { color:var(--sim); }
+  #divider { position:absolute; top:0; bottom:0; left:50%; width:1px; background:rgba(0,0,0,.08); }
+  #banner { position:absolute; left:0; width:50%; top:50%; transform:translateY(-50%); text-align:center; display:none;
+            pointer-events:none; }
+  #banner span { background:rgba(220,38,38,.92); color:#fff; font-weight:600; padding:8px 16px; border-radius:6px; }
+  .readout { position:absolute; bottom:14px; font:12px/1.4 ui-monospace, "SF Mono", Menlo, monospace; color:#374151;
+             background:rgba(255,255,255,.75); padding:6px 9px; border-radius:6px; pointer-events:none;
+             white-space:pre; }
+  #controls { position:absolute; right:14px; top:12px; display:flex; gap:6px; }
+  button { font:12px -apple-system, sans-serif; border:1px solid var(--line); background:#fff; border-radius:6px;
+           padding:5px 10px; cursor:pointer; color:var(--ink); }
+  button:hover { background:#f9fafb; }
+  aside { background:var(--panel); border-left:1px solid var(--line); overflow-y:auto; padding:12px 14px 20px; }
+  .tiles { display:grid; grid-template-columns:repeat(4, 1fr); gap:6px; margin-bottom:10px; }
+  .tile { border:1px solid var(--line); border-radius:6px; padding:5px 7px; min-width:0; }
+  .tile .k { color:var(--mute); font-size:10.5px; text-transform:uppercase; letter-spacing:.4px; white-space:nowrap; }
+  .tile .v { font:600 13px ui-monospace, "SF Mono", Menlo, monospace; white-space:nowrap; overflow:hidden;
+             text-overflow:ellipsis; }
+  .v.bad { color:var(--bad); } .v.ok { color:var(--ok); }
+  .chart { margin-top:8px; }
+  .chart .title { display:flex; align-items:baseline; gap:6px; font-weight:600; font-size:12px; }
+  .tag { font-size:9.5px; font-weight:700; letter-spacing:.5px; padding:1px 5px; border-radius:3px; color:#fff; }
+  .tag.M { background:#0f766e; } .tag.E { background:#2563eb; } .tag.C { background:#9333ea; } .tag.S { background:#ea580c; }
+  .tag.L { background:#6b7280; }
+  .chart canvas { width:100%; height:92px; display:block; }
+  .note { color:var(--mute); font-size:11px; margin-top:10px; }
+  #player { position:absolute; left:0; right:0; bottom:0; height:44px; display:none; align-items:center; gap:10px;
+            padding:0 14px; background:rgba(255,255,255,.86); border-top:1px solid var(--line); }
+  #player input[type=range] { flex:1; }
+  #player .time { font:600 13px ui-monospace, "SF Mono", Menlo, monospace; min-width:150px; text-align:right; }
+  #caption { position:absolute; top:100px; left:0; right:0; text-align:center; pointer-events:none; display:none;
+             font-weight:700; font-size:20px; letter-spacing:.4px; }
+  #caption span { padding:5px 14px; border-radius:8px; color:#fff; }
+  .trial .readout { bottom:58px; }
+  .trial .chart canvas { height:104px; }
+  .export #controls, .export #player button, .export #player select { display:none; }
+  .export #app { grid-template-columns:1fr 600px; }
+  .export .chart canvas { height:150px; }
+  .export .chart .title { font-size:14px; }
+</style>
+<script type="importmap">{ "imports": { "three": "/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>Standup C3 R3d</h1><span class="sub">Digital twin, read-only</span>
+    <span id="pill" class="pill">STARTING</span><span id="conninfo" class="sub"></span>
+    <span class="grow"></span><span id="rec" class="sub"></span>
+  </header>
+  <div id="view">
+    <div id="divider"></div>
+    <div class="pane-label" style="left:16px"><b class="tw">TWIN</b>tilt: MEASURED gravity (acc) fused with gyro on the host<br>heading unobservable, held at 0; joints COMMANDED</div>
+    <div class="pane-label" style="left:calc(50% + 16px)" id="simlabel"><b class="sm">SIM</b>MuJoCo physics driven by the q_cmd stream</div>
+    <div id="caption"><span id="captiontext"></span></div>
+    <div id="player"><button id="play">Pause</button>
+      <select id="speed"><option>0.25</option><option>0.5</option><option selected>1</option><option>2</option><option>5</option><option>10</option><option>20</option></select>
+      <select id="jump"><option value="">jump to event</option></select>
+      <input id="scrub" type="range" min="0" max="1" step="0.01" value="0"><span class="time" id="ptime"></span></div>
+    <div id="controls"><button id="resync" title="Reset the sim to the twin pose (local only)">Resync sim</button>
+      <button id="resetview">Reset view</button></div>
+    <div id="banner"><span id="bannertext">TELEMETRY LOST</span></div>
+    <div class="readout" id="ro_twin" style="left:16px"></div>
+    <div class="readout" id="ro_sim" style="left:calc(50% + 16px)"></div>
+  </div>
+  <aside>
+    <div class="tiles" id="tiles"></div>
+    <div id="charts"></div>
+    <div class="note" id="note">MEASURED: IMU acc, gyro. TWIN tilt: host filter on MEASURED acc + gyro (0.1 s time constant).
+      ESTIMATED: firmware complementary-filter roll/pitch (about 1 s time constant, lags after fast motion). COMMANDED: q_cmd,
+      policy action. No joint feedback exists on the robot; joint poses are commands, not measurements.
+      Time axis: robot t_ms mapped to the host clock (min-delay offset), display delayed for interpolation.</div>
+  </aside>
+</div>
+<script type="module">
+import * as THREE from "three";
+import { STLLoader } from "/vendor/STLLoader.js";
+import { OrbitControls } from "/vendor/OrbitControls.js";
+import { RoomEnvironment } from "/vendor/RoomEnvironment.js";
+
+const D = 180 / Math.PI;
+const meta = await (await fetch("/api/meta")).json();
+const QS = new URLSearchParams(location.search);
+const EXPORT = QS.has("export");
+const TRIAL = meta.source === "trial" ? await (await fetch("/api/trial")).json() : null;
+if (TRIAL) document.body.classList.add("trial");
+if (EXPORT) document.body.classList.add("export");
+
+// ------------------------------------------------------------------ 3D
+const view = document.getElementById("view");
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(window.devicePixelRatio);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.0;
+renderer.setScissorTest(true);
+view.prepend(renderer.domElement);
+const envTex = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(renderer), 0.04).texture;
+
+function makeScene() {
+  const s = new THREE.Scene();
+  s.environment = envTex;
+  s.add(new THREE.HemisphereLight(0xffffff, 0xd0d4da, 0.5));
+  const key = new THREE.DirectionalLight(0xffffff, 1.6);
+  key.position.set(0.35, -0.45, 0.9);
+  key.castShadow = true;
+  key.shadow.mapSize.set(2048, 2048);
+  Object.assign(key.shadow.camera, { left: -0.3, right: 0.3, top: 0.3, bottom: -0.3, near: 0.05, far: 3 });
+  key.shadow.radius = 4;
+  key.shadow.bias = -0.0004;
+  s.add(key); s.add(key.target);
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(6, 6), new THREE.ShadowMaterial({ opacity: 0.16 }));
+  ground.receiveShadow = true;
+  s.add(ground);
+  const grid = new THREE.GridHelper(2, 80, 0xb8bec7, 0xd5d9df);
+  grid.rotation.x = Math.PI / 2;
+  grid.material.transparent = true; grid.material.opacity = 0.55;
+  s.add(grid);
+  return { scene: s, key };
+}
+function makeCamera() {
+  const c = new THREE.PerspectiveCamera(32, 1, 0.005, 20);
+  c.up.set(0, 0, 1);
+  return c;
+}
+const panes = [makeScene(), makeScene()];
+const cams = [makeCamera(), makeCamera()];
+const HOME = new THREE.Vector3(0.48, -0.58, 0.32);
+cams[0].position.copy(HOME);
+const controls = new OrbitControls(cams[0], renderer.domElement);
+controls.target.set(0, 0, 0.05);
+controls.enableDamping = true;
+controls.update();
+
+const loader = new STLLoader();
+const meshCache = {};
+function loadMesh(name) {
+  if (!meshCache[name]) meshCache[name] = new Promise(r => loader.load(`/meshes/${name}.stl`, g => { g.computeVertexNormals(); r(g); }));
+  return meshCache[name];
+}
+const meshPromises = [];
+function makeRobot(scene, tint) {
+  const bodies = [0, 1, 2].map(() => { const g = new THREE.Group(); scene.add(g); g.visible = false; return g; });
+  for (const gm of meta.geoms) {
+    meshPromises.push(loadMesh(gm.mesh).then(geo => {
+      const [r, g, b, a] = gm.rgba;
+      const col = new THREE.Color(r, g, b).lerp(new THREE.Color(tint), 0.12);
+      const mat = new THREE.MeshStandardMaterial({ color: col, roughness: 0.5, metalness: 0.05, envMapIntensity: 0.8,
+                                                   transparent: a < 1, opacity: a });
+      const m = new THREE.Mesh(geo, mat);
+      m.castShadow = true; m.receiveShadow = true;
+      bodies[gm.body].add(m);
+    }));
+  }
+  return bodies;
+}
+const robots = [makeRobot(panes[0].scene, 0x2563eb), makeRobot(panes[1].scene, 0xea580c)];
+
+// ------------------------------------------------------------------ data
+const snaps = [];
+let ws = null;
+if (!TRIAL) {
+  ws = new WebSocket(`ws://${location.host}/ws`);
+  ws.onmessage = ev => { const s = JSON.parse(ev.data); snaps.push(s); if (snaps.length > 240) snaps.shift(); onSnap(s); };
+  ws.onclose = () => { setPill("UI DISCONNECTED", "LOST"); };
+} else document.getElementById("resync").style.display = "none";
+document.getElementById("resync").onclick = () => ws && ws.readyState === 1 && ws.send("resync");
+document.getElementById("resetview").onclick = () => { cams[0].position.copy(HOME); controls.target.set(0, 0, 0.05); };
+
+const tmpA = new THREE.Quaternion(), tmpB = new THREE.Quaternion();
+function applyPose(bodies, b0, b1, u) {
+  for (let i = 0; i < 3; i++) {
+    const p = b0[i], q = b1 ? b1[i] : b0[i];
+    bodies[i].visible = true;
+    bodies[i].position.set(p[0] + (q[0] - p[0]) * u, p[1] + (q[1] - p[1]) * u, p[2] + (q[2] - p[2]) * u);
+    tmpA.set(p[4], p[5], p[6], p[3]); tmpB.set(q[4], q[5], q[6], q[3]);
+    bodies[i].quaternion.slerpQuaternions(tmpA, tmpB, u);
+  }
+}
+
+// Render loop: independent of telemetry arrival. Interpolates between backend snapshots on the host clock.
+const RENDER_LAG = 0.05;
+const followTarget = [new THREE.Vector3(0, 0, 0.05), new THREE.Vector3(0, 0, 0.05)];
+function frame() {
+  requestAnimationFrame(frame);
+  if (TRIAL) { if (!EXPORT && window.trialTick) window.trialTick(); return; }
+  const tNow = Date.now() / 1000 - RENDER_LAG;
+  let a = null, b = null;
+  for (let i = snaps.length - 1; i >= 0; i--) { if (snaps[i].now <= tNow) { a = snaps[i]; b = snaps[i + 1] || null; break; } }
+  if (!a && snaps.length) a = snaps[0];
+  if (a) {
+    const u = b ? Math.min(1, Math.max(0, (tNow - a.now) / (b.now - a.now))) : 0;
+    for (const [k, idx] of [["twin", 0], ["sim", 1]]) {
+      if (a[k] && a[k].bodies) applyPose(robots[idx], a[k].bodies, b && b[k] ? b[k].bodies : null, u);
+    }
+    if (a.sim && a.sim.bodies) {
+      const c = robots[1][0].position;
+      followTarget[1].lerp(new THREE.Vector3(c.x, c.y, 0.05), 0.08);
+    }
+  }
+  render3d();
+}
+function render3d() {
+  controls.update();
+  const w = view.clientWidth, h = view.clientHeight, hw = Math.floor(w / 2);
+  if (renderer.domElement.width !== Math.floor(w * renderer.getPixelRatio())) renderer.setSize(w, h, false);
+  renderer.domElement.style.width = w + "px"; renderer.domElement.style.height = h + "px";
+  const off = cams[0].position.clone().sub(controls.target);
+  cams[1].position.copy(followTarget[1]).add(off); cams[1].lookAt(followTarget[1]);
+  for (let i = 0; i < 2; i++) {
+    const { key } = panes[i];
+    const t = i === 0 ? controls.target : followTarget[1];
+    key.target.position.set(t.x, t.y, 0); key.position.set(t.x + 0.35, t.y - 0.45, 0.9);
+    cams[i].aspect = hw / h; cams[i].updateProjectionMatrix();
+    renderer.setViewport(i * hw, 0, hw, h); renderer.setScissor(i * hw, 0, hw, h);
+    renderer.render(panes[i].scene, cams[i]);
+  }
+}
+requestAnimationFrame(frame);
+
+// ------------------------------------------------------------------ panels
+const TILES = TRIAL ? [["t", "Time s"], ["state", "State"], ["standing", "Standing"], ["attempt", "Attempt"],
+  ["falls", "Falls"], ["src", "Source"], ["tilt", "Tilt deg"], ["gyro", "Gyro deg/s"]] : [["state", "State"], ["mode", "Mode"], ["faults", "Faults"], ["imu", "IMU"], ["loop", "Loop Hz"],
+  ["rate", "Frames/s"], ["jit", "Jitter ms"], ["delay", "Delay ms"], ["age", "Frame age"], ["comm", "Comm age"],
+  ["drops", "Frame gaps"], ["pwm", "PWM"], ["heap", "Heap kB"], ["rssi", "RSSI dBm"], ["inf", "Infer us"], ["pol", "Policy"]];
+const tilesEl = document.getElementById("tiles"), T = {};
+for (const [k, label] of TILES) {
+  const d = document.createElement("div"); d.className = "tile";
+  d.innerHTML = `<div class="k">${label}</div><div class="v">-</div>`;
+  tilesEl.appendChild(d); T[k] = d.querySelector(".v");
+}
+function tile(k, v, cls) { T[k].textContent = v ?? "-"; T[k].className = "v" + (cls ? " " + cls : ""); }
+
+class Chart {
+  constructor(title, tags, unit, series, minSpan) {
+    const el = document.createElement("div"); el.className = "chart";
+    el.innerHTML = `<div class="title">${title} ${tags.map(([c, t]) => `<span class="tag ${c}">${t}</span>`).join("")}<span class="grow"></span></div><canvas></canvas>`;
+    document.getElementById("charts").appendChild(el);
+    this.cv = el.querySelector("canvas"); this.series = series; this.unit = unit; this.minSpan = minSpan;
+    this.data = series.map(() => []); this.win = 10;
+  }
+  push(t, vals) {
+    vals.forEach((v, i) => { const a = this.data[i]; if (v != null && isFinite(v)) a.push([t, v]); while (a.length && a[0][0] < t - this.win - 1) a.shift(); });
+    this.t = t;
+  }
+  draw() {
+    const cv = this.cv, dpr = window.devicePixelRatio || 1, W = cv.clientWidth, H = cv.clientHeight;
+    if (cv.width !== W * dpr) { cv.width = W * dpr; cv.height = H * dpr; }
+    const g = cv.getContext("2d"); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+    if (this.t == null) return;
+    let lo = Infinity, hi = -Infinity;
+    for (const a of this.data) for (const [, v] of a) { lo = Math.min(lo, v); hi = Math.max(hi, v); }
+    if (!isFinite(lo)) { lo = -1; hi = 1; }
+    const mid = (lo + hi) / 2, span = Math.max(this.minSpan, (hi - lo) * 1.15);
+    lo = mid - span / 2; hi = mid + span / 2;
+    const L = 40, R = W - 4, x = t => L + (R - L) * (1 - (this.t - t) / this.win), y = v => 4 + (H - 18) * (1 - (v - lo) / (hi - lo));
+    g.strokeStyle = "#eef0f3"; g.lineWidth = 1; g.fillStyle = "#9ca3af"; g.font = "10px ui-monospace, Menlo, monospace";
+    for (let k = 0; k <= 4; k++) { const v = lo + (hi - lo) * k / 4, yy = y(v); g.beginPath(); g.moveTo(L, yy); g.lineTo(R, yy); g.stroke(); g.fillText(v.toFixed(Math.abs(hi - lo) < 5 ? 2 : 0), 2, yy + 3); }
+    if (lo < 0 && hi > 0) { g.strokeStyle = "#d1d5db"; g.beginPath(); g.moveTo(L, y(0)); g.lineTo(R, y(0)); g.stroke(); }
+    let lx = L + 2;
+    this.series.forEach((s, i) => {
+      const a = this.data[i]; g.strokeStyle = s.color; g.lineWidth = 1.5; g.setLineDash(s.dash ? [4, 3] : []);
+      g.beginPath(); a.forEach(([t, v], j) => j ? g.lineTo(x(t), y(v)) : g.moveTo(x(t), y(v))); g.stroke(); g.setLineDash([]);
+      const last = a.length ? a[a.length - 1][1] : null, txt = `${s.name} ${last == null ? "-" : last.toFixed(s.dp ?? 1)}`;
+      g.fillStyle = s.color; g.font = "10.5px -apple-system, sans-serif"; g.fillText(txt, lx, H - 3); lx += g.measureText(txt).width + 12;
+    });
+  }
+}
+const BL = "#2563eb", OR = "#ea580c", GR = "#0f766e", PU = "#9333ea", GY = "#6b7280";
+const charts = TRIAL ? {} : {
+  tilt: new Chart("Tilt from upright, deg", [["M", "ACC+GYRO"], ["E", "ESTIMATED"], ["S", "SIM"]], "deg",
+    [{ name: "twin", color: BL }, { name: "firmware est", color: GY, dash: 1 }, { name: "sim true", color: OR }], 10),
+  gyro: new Chart("Angular velocity, deg/s", [["M", "MEASURED"]], "deg/s",
+    [{ name: "x", color: "#dc2626", dp: 0 }, { name: "y", color: "#16a34a", dp: 0 }, { name: "z", color: BL, dp: 0 }], 20),
+  q: new Chart("Joint commands, deg", [["C", "COMMANDED"], ["S", "SIM"]], "deg",
+    [{ name: "j_lower cmd", color: PU }, { name: "j_upper cmd", color: BL }, { name: "sim lower", color: PU, dash: 1 }, { name: "sim upper", color: BL, dash: 1 }], 10),
+  act: new Chart("RL actions, normalized", [["C", "COMMANDED"]], "",
+    [{ name: "a0", color: PU, dp: 2 }, { name: "a1", color: BL, dp: 2 }], 0.5),
+  loop: new Chart("Control loop, Hz", [["M", "MEASURED"]], "Hz", [{ name: "loop_hz", color: GR, dp: 2 }], 1),
+  link: new Chart("Link delay above minimum, ms", [["L", "LINK"]], "ms", [{ name: "delay", color: GY, dp: 0 }, { name: "frame age", color: "#dc2626", dp: 0 }], 20),
+};
+setInterval(() => Object.values(charts).forEach(c => c.draw()), 50);
+
+function setPill(text, cls) { const p = document.getElementById("pill"); p.textContent = text; p.className = "pill " + cls; }
+const fmt = (v, d = 1) => v == null || !isFinite(v) ? "-" : (+v).toFixed(d);
+const ro = (id, s) => document.getElementById(id).textContent = s;
+document.getElementById("rec").textContent = meta.record ? "recording " + meta.record.split("/").pop() : (meta.source === "replay" ? "" : "not recording");
+
+function onSnap(s) {
+  const c = s.conn, st = s.stats, f = s.tele, tw = s.twin, sm = s.sim;
+  let state = c.state;
+  if (c.source === "live" && c.socket && st.age_ms != null && st.age_ms > 500) state = "LOST";
+  setPill(state === "LOST" ? `LOST ${(st.age_ms / 1000).toFixed(1)} s` : state, state);
+  document.getElementById("conninfo").textContent = `${c.host}  ${c.detail || ""}  reconnects ${c.reconnects}`;
+  const lost = !["LIVE", "REPLAY"].includes(state);
+  document.getElementById("banner").style.display = lost && tw ? "block" : "none";
+  document.getElementById("bannertext").textContent = state === "REPLAY_END" ? "END OF RECORDING, holding last frame" : `TELEMETRY ${state}, holding last frame`;
+  tile("rate", fmt(st.rate, 1)); tile("jit", fmt(st.jitter_ms, 1)); tile("delay", fmt(st.delay_ms, 0));
+  tile("age", st.age_ms == null ? "-" : fmt(st.age_ms, 0) + " ms", st.age_ms > 500 ? "bad" : "");
+  tile("drops", st.drops, st.drops ? "bad" : "");
+  if (f) {
+    tile("state", f.state); tile("mode", f.mode); tile("faults", f.faults || "none", f.faults ? "bad" : "ok");
+    tile("imu", f.imu_ok ? "ok" : f.imu_reason, f.imu_ok ? "ok" : "bad"); tile("loop", fmt(f.loop_hz, 2));
+    tile("comm", f.comm_age == null ? "-" : f.comm_age + " ms"); tile("pwm", f.pwm_on ? "ON" : "off", f.pwm_on ? "bad" : "");
+    tile("heap", fmt(f.heap / 1024, 0)); tile("rssi", f.rssi); tile("inf", fmt(f.inf_us, 0)); tile("pol", f.pol_name);
+  }
+  if (tw) {
+    ro("ro_twin", `tilt ${fmt(tw.tilt)}  acc+gyro   (firmware est ${fmt(tw.tilt_fw)})\nq_cmd ${fmt(tw.q[0] * D)} ${fmt(tw.q[1] * D)}  COMMANDED`);
+    charts.tilt.push(s.t, [tw.tilt, tw.tilt_fw, sm ? Math.acos(Math.max(-1, Math.min(1, Math.cos(sm.roll) * Math.cos(sm.pitch)))) * D : null]);
+    charts.q.push(s.t, [tw.q[0] * D, tw.q[1] * D, sm ? sm.q[0] * D : null, sm ? sm.q[1] * D : null]);
+  }
+  if (f) {
+    charts.gyro.push(s.t, (f.gyro || [null, null, null]).map(v => v == null ? null : v * D));
+    charts.act.push(s.t, f.act || [null, null]);
+    charts.loop.push(s.t, [f.loop_hz]);
+  }
+  charts.link.push(s.t, [st.delay_ms, st.age_ms]);
+  if (sm) ro("ro_sim", `roll ${fmt(sm.roll * D)}  pitch ${fmt(sm.pitch * D)}  yaw ${fmt(sm.yaw * D)}  SIM\nq ${fmt(sm.q[0] * D)} ${fmt(sm.q[1] * D)}${sm.recorded ? "  (recorded)" : ""}`);
+}
+
+// ------------------------------------------------------------------ trial replay (records/trials/<stamp>)
+if (TRIAL) {
+  const G = TRIAL.grid, R = TRIAL.raw, HZ = TRIAL.grid_hz, DUR = TRIAL.duration;
+  const EV_COL = { fall: "#dc2626", stood: "#16a34a", attempt: "#d97706", state: "#6b7280" };
+  const ST_COL = { DISARMED: "#d1d5db", ARMED_HOLD: "#fcd34d", RUNNING: "#93c5fd" };
+  const WIN = +(QS.get("win") || 10);
+  const nFalls = TRIAL.events.filter(e => e.kind === "fall").length;
+  const cover = TRIAL.log_cover.map(([a, b]) => `${a.toFixed(1)}-${b.toFixed(1)} s`).join(", ") || "none";
+  setPill("TRIAL REPLAY", "REPLAY");
+  document.getElementById("conninfo").textContent = `${TRIAL.label ? TRIAL.label + "  " : ""}${TRIAL.name}  ${DUR.toFixed(1)} s` +
+    `  on-board 50 Hz log: ${cover}; host telemetry ~17 Hz elsewhere`;
+  document.getElementById("simlabel").innerHTML = '<b class="sm">SIM</b>MuJoCo physics driven by q_cmd, re-initialized from the twin<br>at each policy hand-off (RUNNING start, each FALL); mirrors the twin otherwise';
+  document.getElementById("note").textContent = "Replay of a recorded trial (no robot connection). TWIN tilt: host filter on MEASURED acc + gyro. " +
+    "acc tilt: raw gravity-vector tilt. firmware est: on-board roll/pitch filter (about 1 s lag). Joints are COMMANDED (no joint feedback). " +
+    "Supervisor fields come from host telemetry and are held between host frames.";
+  const lb = i => { let lo = 0, hi = i.length; return t => { lo = 0; hi = i.length; while (lo < hi) { const m = (lo + hi) >> 1; if (i[m] < t) lo = m + 1; else hi = m; } return lo; }; };
+  const rawIdx = lb(R.t);
+  const evAt = (t, kinds) => { let e = null; for (const x of TRIAL.events) { if (x.t > t) break; if (!kinds || kinds.includes(x.kind)) e = x; } return e; };
+
+  class TChart {
+    constructor(title, tags, series, minSpan, opt = {}) {
+      const el = document.createElement("div"); el.className = "chart";
+      el.innerHTML = `<div class="title">${title} ${tags.map(([c, t]) => `<span class="tag ${c}">${t}</span>`).join("")}</div><canvas></canvas>`;
+      document.getElementById("charts").appendChild(el);
+      this.cv = el.querySelector("canvas"); this.series = series; this.minSpan = minSpan; this.opt = opt;
+    }
+    draw(t) {
+      const cv = this.cv, dpr = window.devicePixelRatio || 1, W = cv.clientWidth, H = cv.clientHeight;
+      if (cv.width !== W * dpr) { cv.width = W * dpr; cv.height = H * dpr; }
+      const g = cv.getContext("2d"); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+      const full = this.opt.full, t0 = full ? 0 : t - 0.75 * WIN, t1 = full ? DUR : t + 0.25 * WIN;
+      const L = 40, Rr = W - 4, x = tt => L + (Rr - L) * (tt - t0) / (t1 - t0);
+      if (this.opt.lane) return this.lane(g, W, H, t, t0, t1, x, L, Rr);
+      let lo = this.opt.lo ?? Infinity, hi = this.opt.hi ?? -Infinity;
+      const rng = this.series.map(s => { const a = lb(s.t)(t0), b = Math.min(s.t.length, lb(s.t)(t1) + 1); return [Math.max(0, a - 1), b]; });
+      if (this.opt.lo == null) this.series.forEach((s, k) => { for (let i = rng[k][0]; i < rng[k][1]; i++) { const v = s.v(i); if (v != null) { lo = Math.min(lo, v); hi = Math.max(hi, v); } } });
+      if (!isFinite(lo)) { lo = 0; hi = 1; }
+      if (this.opt.lo == null) { const mid = (lo + hi) / 2, span = Math.max(this.minSpan, (hi - lo) * 1.1); lo = mid - span / 2; hi = mid + span / 2; }
+      const y = v => 4 + (H - 18) * (1 - (v - lo) / (hi - lo));
+      g.strokeStyle = "#eef0f3"; g.lineWidth = 1; g.fillStyle = "#9ca3af"; g.font = "10px ui-monospace, Menlo, monospace";
+      for (let k = 0; k <= 4; k++) { const v = lo + (hi - lo) * k / 4, yy = y(v); g.beginPath(); g.moveTo(L, yy); g.lineTo(Rr, yy); g.stroke(); g.fillText(v.toFixed(0), 2, yy + 3); }
+      this.markers(g, H, t0, t1, x);
+      let lx = L + 2;
+      this.series.forEach((s, k) => {
+        g.strokeStyle = s.color; g.lineWidth = s.w || 1.5; g.setLineDash(s.dash ? [4, 3] : []); g.beginPath();
+        let pen = false;
+        const step = Math.max(1, Math.floor((rng[k][1] - rng[k][0]) / (2 * (Rr - L))));
+        for (let i = rng[k][0]; i < rng[k][1]; i += step) { const v = s.v(i); if (v == null) { pen = false; continue; } pen ? g.lineTo(x(s.t[i]), y(v)) : g.moveTo(x(s.t[i]), y(v)); pen = true; }
+        g.stroke(); g.setLineDash([]);
+        const j = Math.max(0, lb(s.t)(t + 1e-9) - 1), cur = s.v(j), txt = `${s.name} ${cur == null ? "-" : cur.toFixed(s.dp ?? 1)}`;
+        g.fillStyle = s.color; g.font = "10.5px -apple-system, sans-serif"; g.fillText(txt, lx, H - 3); lx += g.measureText(txt).width + 12;
+      });
+      this.cursor(g, H, x(t));
+    }
+    markers(g, H, t0, t1, x) {
+      g.font = "9.5px -apple-system, sans-serif";
+      let lastX = -1e9, row = 0;
+      for (const e of TRIAL.events) {
+        if (e.t < t0 || e.t > t1 || (this.opt.full && e.kind === "attempt")) continue;
+        if (this.opt.full && e.kind === "state") continue;
+        g.strokeStyle = EV_COL[e.kind]; g.globalAlpha = 0.7; g.lineWidth = 1; g.beginPath(); g.moveTo(x(e.t), 2); g.lineTo(x(e.t), H - 14); g.stroke(); g.globalAlpha = 1;
+        if (!this.opt.full && !this.opt.nolabel) {
+          row = x(e.t) - lastX < 70 ? (row + 1) % 3 : 0; lastX = x(e.t);
+          g.fillStyle = EV_COL[e.kind]; g.fillText(e.text, x(e.t) + 2, 11 + 10 * row);
+        }
+      }
+      for (const [a, b] of TRIAL.log_cover) { if (b < t0 || a > t1) continue; g.fillStyle = "rgba(15,118,110,.07)"; g.fillRect(x(Math.max(a, t0)), 0, x(Math.min(b, t1)) - x(Math.max(a, t0)), H - 14); }
+    }
+    cursor(g, H, cx) { g.strokeStyle = "#111827"; g.lineWidth = 1.5; g.beginPath(); g.moveTo(cx, 0); g.lineTo(cx, H - 14); g.stroke(); }
+    lane(g, W, H, t, t0, t1, x, L, Rr) {
+      const i0 = Math.max(0, rawIdx(t0) - 1), i1 = Math.min(R.t.length, rawIdx(t1) + 1);
+      for (let i = i0; i < i1; i++) {
+        const a = Math.max(t0, R.t[i]), b = Math.min(t1, i + 1 < R.t.length ? R.t[i + 1] : DUR);
+        g.fillStyle = ST_COL[R.state[i]] || "#e5e7eb"; g.fillRect(x(a), 4, x(b) - x(a) + 0.5, 16);
+        if (R.standing[i]) { g.fillStyle = "#16a34a"; g.fillRect(x(a), 24, x(b) - x(a) + 0.5, 10); }
+      }
+      g.fillStyle = "#374151"; g.font = "10px -apple-system, sans-serif";
+      g.fillText("state", 2, 15); g.fillText("stand", 2, 33); g.fillText("attempt", 2, 49);
+      let last = null;
+      for (let i = i0; i < i1; i++) { const a = R.attempt[i]; if (a !== last && R.t[i] >= t0) { g.fillText(String(a ?? "-"), x(Math.max(t0, R.t[i])) + 2, 49); last = a; } }
+      this.markers(g, H, t0, t1, x);
+      const j = Math.max(0, rawIdx(t + 1e-9) - 1);
+      g.font = "10.5px -apple-system, sans-serif"; let lx = L + 2;
+      for (const [k, c] of Object.entries(ST_COL)) { g.fillStyle = c; g.fillRect(lx, H - 11, 9, 9); g.fillStyle = "#374151"; g.fillText(k, lx + 12, H - 3); lx += g.measureText(k).width + 26; }
+      g.fillStyle = "#16a34a"; g.fillRect(lx, H - 11, 9, 9); g.fillStyle = "#374151"; g.fillText(`standing  now: ${R.state[j]}`, lx + 12, H - 3);
+      this.cursor(g, H, x(t));
+    }
+  }
+  const BL = "#2563eb", OR = "#ea580c", GR = "#0f766e", PU = "#9333ea", GY = "#6b7280";
+  const rawS = (name, color, f, o = {}) => ({ name, color, t: R.t, v: f, ...o });
+  const gridS = (name, color, f, o = {}) => ({ name, color, t: G.t, v: f, ...o });
+  const tc = [
+    new TChart("Session overview: tilt from upright, deg", [["M", "ACC+GYRO"]], [gridS("twin", BL, i => G.tilt[i], { w: 1 })], 10, { full: true, lo: 0, hi: 180 }),
+    new TChart("Tilt from upright, deg", [["M", "ACC+GYRO"], ["M", "ACC"], ["E", "ESTIMATED"], ["S", "SIM"]], [
+      gridS("twin", BL, i => G.tilt[i], { w: 2 }), rawS("acc", GR, i => R.tilt_acc[i], { w: 1 }),
+      rawS("firmware est", GY, i => R.tilt_fw[i], { dash: 1 }), gridS("sim", OR, i => G.sim_mode[i] ? G.sim_tilt[i] : null)], 20, { lo: 0, hi: 180 }),
+    new TChart("Angular rate |gyro|, deg/s", [["M", "MEASURED"]], [rawS("|gyro|", "#dc2626", i => R.gyro[i], { dp: 0 })], 30),
+    new TChart("Joint commands, deg", [["C", "COMMANDED"], ["S", "SIM"]], [
+      rawS("lower cmd", PU, i => R.q[i][0]), rawS("upper cmd", BL, i => R.q[i][1]),
+      gridS("sim lower", PU, i => G.sim_mode[i] ? G.sim_q[i][0] : null, { dash: 1 }), gridS("sim upper", BL, i => G.sim_mode[i] ? G.sim_q[i][1] : null, { dash: 1 })], 20),
+    new TChart("Supervisor", [["L", "HOST TELEMETRY"]], [], 1, { lane: true }),
+  ];
+  tc[4].cv.style.height = "70px";
+
+  // player
+  let playT = +(QS.get("t") || 0), playing = !EXPORT, speed = +(QS.get("speed") || 1), lastWall = null;
+  const scrub = document.getElementById("scrub"), playBtn = document.getElementById("play"), spSel = document.getElementById("speed"), jump = document.getElementById("jump");
+  document.getElementById("player").style.display = "flex";
+  scrub.max = DUR; spSel.value = String(speed);
+  for (const e of TRIAL.events) if (e.kind !== "attempt") { const o = document.createElement("option"); o.value = e.t; o.textContent = `${e.t.toFixed(1)} s  ${e.text}`; jump.appendChild(o); }
+  scrub.oninput = () => { playT = +scrub.value; };
+  playBtn.onclick = () => { playing = !playing; playBtn.textContent = playing ? "Pause" : "Play"; if (playing && playT >= DUR) playT = 0; };
+  spSel.onchange = () => { speed = +spSel.value; };
+  jump.onchange = () => { if (jump.value !== "") playT = Math.max(0, +jump.value - 2); jump.value = ""; };
+
+  function poseAt(t) {
+    const f = Math.min(Math.max(t, 0) * HZ, G.t.length - 1), i = Math.floor(f), j = Math.min(i + 1, G.t.length - 1), u = f - i;
+    applyPose(robots[0], G.twin[i], G.twin[j], u);
+    applyPose(robots[1], G.sim[i], G.sim[j], u);
+    const c = robots[1][0].position;
+    followTarget[1].set(c.x, c.y, 0.05);
+    return i;
+  }
+  let lastPanel = 0;
+  function panels(t, force) {
+    const now = performance.now();
+    if (!force && now - lastPanel < 50) return;
+    lastPanel = now;
+    const gi = Math.min(Math.round(t * HZ), G.t.length - 1), ri = Math.max(0, rawIdx(t + 1e-9) - 1);
+    tc.forEach(c => c.draw(t));
+    const fallsSoFar = TRIAL.events.filter(e => e.kind === "fall" && e.t <= t).length;
+    tile("t", fmt(t, 2)); tile("state", R.state[ri]); tile("standing", R.standing[ri] ? "yes" : "no", R.standing[ri] ? "ok" : "");
+    tile("attempt", R.attempt[ri]); tile("falls", `${fallsSoFar} / ${nFalls}`); tile("src", R.src[ri] ? "log 50 Hz" : "host");
+    tile("tilt", fmt(G.tilt[gi], 1)); tile("gyro", fmt(R.gyro[ri], 0));
+    ro("ro_twin", `tilt ${fmt(G.tilt[gi])} deg  acc+gyro   (firmware est ${fmt(R.tilt_fw[ri])})\nq_cmd ${fmt(R.q[ri][0])} ${fmt(R.q[ri][1])} deg  COMMANDED`);
+    ro("ro_sim", G.sim_mode[gi] ? `tilt ${fmt(G.sim_tilt[gi])} deg  SIM physics\nq ${fmt(G.sim_q[gi][0])} ${fmt(G.sim_q[gi][1])} deg` : "SIM idle: mirrors the twin (not RUNNING)");
+    document.getElementById("ptime").textContent = `${t.toFixed(2)} / ${DUR.toFixed(1)} s  x${speed}`;
+    if (document.activeElement !== scrub) scrub.value = t;
+    const e = evAt(t, ["fall", "stood", "state"]), cap = document.getElementById("caption");
+    if (e && t - e.t < 2.0) {
+      const extra = e.kind === "fall" ? ` of ${nFalls}` : "";
+      cap.style.display = "block"; document.getElementById("captiontext").textContent = e.text + extra;
+      document.getElementById("captiontext").style.background = EV_COL[e.kind];
+    } else cap.style.display = "none";
+  }
+  window.trialTick = function () {
+    const w = performance.now() / 1000;
+    if (playing && lastWall != null) playT = Math.min(DUR, playT + (w - lastWall) * speed);
+    if (playT >= DUR && playing) { playing = false; playBtn.textContent = "Play"; }
+    lastWall = w;
+    poseAt(playT); panels(playT, false); render3d();
+  };
+  // headless export: deterministic frame at trial time t
+  window.renderAt = function (t, sp) { if (sp) speed = sp; playT = t; poseAt(t); panels(t, true); render3d(); return true; };
+  window.trialInfo = { duration: DUR, events: TRIAL.events, log_cover: TRIAL.log_cover, label: TRIAL.label, name: TRIAL.name };
+  Promise.all(meshPromises).then(() => { window.twinReady = true; });
+}
+</script>
+</body>
+</html>

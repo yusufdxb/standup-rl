@@ -1,0 +1,41 @@
+{
+  "episode_steps": 400,
+  "logged_shadow_ticks": 400,
+  "first_idx": 0,
+  "last_idx": 399,
+  "duplicate_idx": 0,
+  "contiguous_from_0": true,
+  "missing_idx": 0,
+  "compared_steps": 400,
+  "max_abs_imu_input_diff": 0.0,
+  "max_abs_obs_diff": 2.9206275939941406e-06,
+  "max_abs_act_diff": 2.86102294921875e-06,
+  "max_abs_q_cmd_diff": 4.5299530029296875e-06,
+  "first_act_diff_above_1e4": null,
+  "infer_us": {
+    "mean": 1964.15,
+    "max": 1991,
+    "p99": 1984.0
+  },
+  "exec_us": {
+    "mean": 3109.68,
+    "max": 4347
+  },
+  "ticks_exec_over_period": 0,
+  "faults_during": 0,
+  "upload": {
+    "ok": true,
+    "msg": "replay 400 samples",
+    "samples": 400
+  },
+  "log": "run_0010.bin",
+  "replay_done": true,
+  "final_state": "DISARMED",
+  "final_faults": "",
+  "shadow_nominal": true,
+  "deadline_overruns_during": 0,
+  "warnings": [
+    "active policy ft4_s0_q8 sha256 1b0f70aa: must be the recording's policy"
+  ]
+}
+PASS

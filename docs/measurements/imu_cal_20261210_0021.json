@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-10 00:21",
+ "fw": "0.1.0+b73b46b",
+ "method": "imu_calib.py stillness capture (100 samples/pose @50 Hz), poses parsed from tool log; process stopped before writing its own capture",
+ "poses_acc_raw_mps2": {
+  "upright": [
+   0.19,
+   -0.014,
+   12.067
+  ],
+  "side_sensor_x_up": [
+   10.209,
+   -0.372,
+   2.036
+  ],
+  "side_sensor_y_up": [
+   0.662,
+   9.651,
+   1.941
+  ],
+  "upside_down_tilted": [
+   -3.409,
+   2.671,
+   -6.775
+  ]
+ },
+ "poses_gyro_raw": [
+  [
+   -0.1184,
+   0.0008,
+   -0.0049
+  ],
+  [
+   -0.1188,
+   -0.0009,
+   -0.005
+  ],
+  [
+   -0.1205,
+   0.0009,
+   -0.0034
+  ],
+  [
+   -0.1197,
+   0.0003,
+   -0.0055
+  ]
+ ],
+ "fit": {
+  "acc_bias": [
+   0.328,
+   -0.095,
+   2.086
+  ],
+  "rms_g": 0.0144,
+  "corrected_g": [
+   1.018,
+   1.008,
+   0.9945,
+   1.0203
+  ],
+  "diag_bias_zscale": [
+   0.4048,
+   -0.152,
+   2.0203,
+   1.0248
+  ]
+ },
+ "axis_map": "identity ASSUMED (sim: IMU aligned with chassis); X/Y sign unverified, pending servo reaction test",
+ "config_before": {
+  "gyro_bias": [
+   0,
+   0,
+   0
+  ],
+  "acc_bias": [
+   0,
+   0,
+   0
+  ],
+  "axis_map": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "calibrated": false,
+  "source": ""
+ }
+}

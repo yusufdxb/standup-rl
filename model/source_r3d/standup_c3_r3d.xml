@@ -1,0 +1,46 @@
+<mujoco model="standup_c3_r3d_cad">
+  <!-- CAD reference pose. Passive hinges. Ground contact only. See README.md. -->
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" />
+  <option timestep="0.001" integrator="implicitfast" />
+  <default>
+    <default class="printed">
+      <geom type="mesh" contype="2" conaffinity="1" friction="0.6 0.005 0.0001" group="0" />
+    </default>
+    <default class="hardware">
+      <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.34 0.39 0.45 1" />
+    </default>
+  </default>
+  <asset>
+    <mesh name="body_r3" file="body_r3.stl" />
+    <mesh name="lid_r3" file="lid_r3.stl" />
+    <mesh name="chassis_hardware" file="chassis_hardware.stl" />
+    <mesh name="mid_link_r3d" file="mid_link_r3d.stl" />
+    <mesh name="mid_link_hardware" file="mid_link_hardware.stl" />
+    <mesh name="arm_r3" file="arm_r3.stl" />
+    <mesh name="arm_hardware" file="arm_hardware.stl" />
+  </asset>
+  <worldbody>
+    <light pos="0.2 -0.3 0.45" dir="-0.2 0.3 -0.45" />
+    <camera name="assembly_view" mode="fixed" pos="0.27 -0.34 0.24" xyaxes="0.783 0.622 0 -0.216 0.272 0.938" />
+    <geom name="floor" type="plane" size="0.35 0.35 0.02" contype="1" conaffinity="2" friction="0.6 0.005 0.0001" rgba="0.23 0.26 0.30 1" />
+    <body name="chassis" pos="0 0 0.001">
+      <inertial pos="-0.0002543802165 -0.0001961899011 0.01705530955" mass="0.04566924708" fullinertia="2.240314598e-05 3.3720724e-05 3.853767017e-05 8.574653851e-08 1.609261934e-07 -2.7947364e-08" />
+      <freejoint name="root" />
+      <geom class="printed" rgba="0.86 0.89 0.92 1" name="body_r3" mesh="body_r3" />
+      <geom class="printed" rgba="0.86 0.89 0.92 1" name="lid_r3" mesh="lid_r3" />
+      <geom class="hardware" name="chassis_hardware" mesh="chassis_hardware" />
+      <body name="mid_link" pos="-0.0192 0 0.0541">
+        <inertial pos="0.005760457493 -3.285583698e-05 0.02083023589" mass="0.006500180475" fullinertia="2.057812653e-06 2.648872821e-06 8.081298727e-07 -4.835080707e-09 -7.91375265e-07 -3.579040544e-09" />
+        <joint name="chassis_to_mid" type="hinge" axis="1 0 0" limited="false" damping="0.001" />
+        <geom class="printed" rgba="0.31 0.37 0.43 1" name="mid_link_r3d" mesh="mid_link_r3d" />
+        <geom class="hardware" name="mid_link_hardware" mesh="mid_link_hardware" />
+        <body name="arm" pos="0.0174 -0.0174 0.045">
+          <inertial pos="7.644729502e-10 -0.002900023558 0.03998289231" mass="0.0117812179" fullinertia="1.035770522e-05 1.062372113e-05 3.42302822e-07 -1.17403829e-17 5.963298736e-16 8.489341173e-08" />
+          <joint name="mid_to_arm" type="hinge" axis="0 1 0" limited="false" damping="0.001" />
+          <geom class="printed" rgba="0.31 0.37 0.43 1" name="arm_r3" mesh="arm_r3" />
+          <geom class="hardware" name="arm_hardware" mesh="arm_hardware" />
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

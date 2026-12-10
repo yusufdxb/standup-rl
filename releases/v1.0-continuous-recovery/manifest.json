@@ -1,0 +1,161 @@
+{
+ "release": "v1.0-continuous-recovery",
+ "date": "2026-12-10",
+ "summary": "First successful continuous autonomous recovery: armed once, 15/15 owner tip-overs recovered on the first attempt (session C2).",
+ "source": {
+  "hardware_commissioning": "1f58f3601f4a51a459c94429d3e50a1871ec94ca",
+  "digital_twin": "ba08da6f69fc0f37121a0df352f858a15397db7f",
+  "firmware_source_commit": "d3eb2bd09dbd296f40ba8da88c855c293d8d376f",
+  "firmware_unchanged_since": "d3eb2bd (git diff d3eb2bd..HEAD -- firmware is empty)"
+ },
+ "firmware": {
+  "version": "0.1.0+d3eb2bd",
+  "build_date": "Dec 10 2026 13:58:53",
+  "file": "firmware_0.1.0+d3eb2bd.bin",
+  "sha256": "a8e770ed632f024f560ecea85f12ace5b99f4d80baac626220061be0e7260ebd",
+  "board": "ESP32-C3",
+  "toolchain": "PlatformIO env c3"
+ },
+ "policy": {
+  "name": "ft4_s0_q8",
+  "file": "ft4_s0_q8.spol",
+  "sha256": "1b0f70aa4b4c5f9690e902c69e5a4a0ed751166ab5701ba55f591f0d100e2fcf",
+  "validated_on_robot": true,
+  "torch_checkpoint": "export/ft4_s0/actor_only.pt",
+  "torch_checkpoint_sha256": "b820dc4e3153eb1fcffc7f30c7c7030d2a88edd276f0e327b1fa6c6dbb2e6b8f",
+  "retrained": false
+ },
+ "robot_config": {
+  "file": "robot_config_live.json",
+  "sha256": "b60f3290a6b362cbd82b287a6d91a8e969e6e555526803b0d5e5cc6983887faf",
+  "servo": [
+   {
+    "pin": 4,
+    "neutral_us": 1500,
+    "us_per_rad": 662,
+    "dir": 1,
+    "min_us": 500,
+    "max_us": 2500,
+    "calibrated": true,
+    "min_rad": -1.51,
+    "max_rad": 1.4,
+    "max_rate": 20,
+    "hold_rad": 0
+   },
+   {
+    "pin": 3,
+    "neutral_us": 1350,
+    "us_per_rad": 640,
+    "dir": 1,
+    "min_us": 500,
+    "max_us": 2500,
+    "calibrated": true,
+    "min_rad": -1.27,
+    "max_rad": 1.55,
+    "max_rate": 20,
+    "hold_rad": 0
+   }
+  ],
+  "imu": {
+   "gyro_bias": [
+    -0.1194,
+    0.0003,
+    -0.0047
+   ],
+   "acc_bias": [
+    0.328,
+    -0.095,
+    2.086
+   ],
+   "axis_map": [
+    0,
+    -1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "calibrated": true,
+   "source": "mpu6050"
+  },
+  "selfright": {
+   "upright_deg": 15,
+   "still_rad_s": 0.5,
+   "standing_hold_s": 1,
+   "attempt_timeout_s": 6,
+   "max_attempts": 3,
+   "fall_confirm_s": 0.1,
+   "neutral_rate": 2
+  },
+  "comm_timeout_ms": 1000,
+  "comm_loss_action": "disarm",
+  "fault_response": "limp",
+  "profiles": {
+   "robot/profiles/continuous.json": "ad7156606b02dc177314f8c7dfe659a2b35fb8a2dac06f3e099d7a78318d121a",
+   "robot/profiles/lower_only_baseline.json": "f224e653a72edee8d060df14a2cf098ac4858af5966dc2272b1f85b977b32256",
+   "robot/profiles/two_joint.json": "23b16e94d34179db3f1e684852442648b3d02b88a6c08ccc9e8cfcad1935b01d"
+  }
+ },
+ "calibration_records": {
+  "docs/measurements/assembly_mirror_20261210.json": "f10241e82e2d08edd0e04fb25c520198e10b037e78dc11f08ffe763319a035ab",
+  "docs/measurements/bench_usb_nowifi.json": "6b871d64551b3fba1b166bcf0ad4cbe0bae99321d4df2b34162720a46fa56434",
+  "docs/measurements/imu_cal_20261210_0021.json": "28b287406a6d07c998596800cbd58e1f24a243566b2ee30ca09671d4fe3397ed",
+  "docs/measurements/servo_cal_pins_backup.json": "412a14dbe8149a7490d562918b01b89209615c2313b433ec03937256c4a40290",
+  "docs/measurements/servo_lower_cal_20261210.json": "8e82127bad90c5e6cfb79f917fa8626a019065f417912cef1582dc3a8d007e71",
+  "docs/measurements/servo_upper_cal_20261210.json": "e64b6c250087d3bc6199d793d9d873e3279f09d97b3e6f2a8c8493bd01f366fb",
+  "docs/measurements/soak_shadow_f32_30min.json": "a1f15aa96ac630d053a2b925a69e5f689640046d2ea76eeb178a445f741b2662",
+  "docs/measurements/soak_shadow_ft4_q8_10min.json": "76037df65f3c68236e6aa58db53513b8045e8aaa62c3f55211a5a55cf46830fc",
+  "docs/measurements/stress_100hz_q8_comm3s.json": "bbd2478501bd35db825c9963f6dfd5db11ebe10530b4f5534fc363f588e608a0",
+  "docs/measurements/stress_90s.json": "70ce2ef79afe34b827d890e546a152b3616aa793311afa16f082e3e9d570cd39"
+ },
+ "cad": {
+  "revision": "Standup C3 R3d (R3 body/lid/arm, R3d middle link), model/source_r3d",
+  "assembly_note": "Physical assembly is the y-mirror of the CAD (docs/measurements/assembly_mirror_20261210.json); handled in software (IMU axis map), no reassembly.",
+  "files": {
+   "model/source_r3d/README.md": "4d97f363f3d3e4a18ecb3fc86dba387904608ba4809f3d4c172b5bbcb36ba263",
+   "model/source_r3d/meshes/arm_hardware.stl": "9df07964d566dc1dd031526794a06ada70b9363a572bf26c641b2cd69792aea6",
+   "model/source_r3d/meshes/arm_r3.stl": "c07c96439236bb0c25b655999ab6b652df0ce2fefd0b5e6cc10ca88c1f899372",
+   "model/source_r3d/meshes/body_r3.stl": "4e6facc54f0346473b6ab38516cc283916d13561bd0ee3e111cd7130510e2846",
+   "model/source_r3d/meshes/chassis_hardware.stl": "9cce71221b5e6fde0ccd6b39616d2d03a3b4229616d879baaa165ce446f485fe",
+   "model/source_r3d/meshes/lid_r3.stl": "2e9cf6a099306b1628af7dde4d8648d3d1e741cd0e7510ef89b9bbb218d45eda",
+   "model/source_r3d/meshes/mid_link_hardware.stl": "324b7735cce6597b8805775f64c229f3bdaa7c55ad7ae14e169df3508238bf19",
+   "model/source_r3d/meshes/mid_link_r3d.stl": "882106f4217ae2ae8a32c9608acfca04fef3cbee90c2631949a2a6194e65387f",
+   "model/source_r3d/standup_c3_r3d.xml": "60a11d2d54f47abdcf7d28f49b2dfe5696f3468288c671099dc74a449d313047"
+  }
+ },
+ "sim_model": {
+  "note": "training/eval model, frozen 2026-12-05; scratch/model_rl is the same XML with relocated mesh paths",
+  "files": {
+   "baseline/frozen_20261205/model_rl/mass_properties.json": "6b20cd58cdb920115c5a1cb6134d0173c79ff4d2fd77639f81860203f115c30a",
+   "baseline/frozen_20261205/model_rl/standup_c3_r3d_analysis.xml": "4a752feb7ffea320afa179aa3414401160719bc023939e5d9320768e5eabe847",
+   "baseline/frozen_20261205/model_rl/standup_c3_r3d_rl.xml": "9613ac01842e7df839f47c6fc313f5766eb372611f53bf7d179283babc032870",
+   "baseline/frozen_20261205/model_rl/standup_c3_r3d_train.xml": "90ec5237565eb4cef2ce10bb5a803b5655bcb05130c42352abe4c3e7c6a42c0b"
+  }
+ },
+ "digital_twin": {
+  "branch": "digital-twin",
+  "commit": "ba08da6f69fc0f37121a0df352f858a15397db7f",
+  "path": "twin/",
+  "recordings_archive": "archive/twin_records_20261210.tar.gz (local, not in git; sha256 in archive/*.sha256)",
+  "recordings_archive_sha256": "a54235f9cfb1ae20fcba6a9f8502c1d3a2429fff72e9d2e6114b563a518dd3d1"
+ },
+ "records": {
+  "index": "records.sha256",
+  "n_files": 139,
+  "root": "records/"
+ },
+ "tests": {
+  "firmware_native": "34/34 passed (pio test -e native)",
+  "robot_pytest": "20/20 passed (robot/tests)",
+  "hil": "skipped: robot/hil reconfigures the robot into mock mode and reboots it; not run to preserve the live configuration"
+ },
+ "results": {
+  "continuous_C2": "15/15 falls recovered, all first attempt; upright 0.30-2.50 s, standing latch 1.42-3.76 s; neutral return 0.66-0.82 s; 0 false detections; 0 faults (records/trials/20261210_140128)",
+  "fixed_pose": "two-joint 5/5 side-on (J1-J5), 5/5 lower-horn-up (post-arm gated), 5/5 lower-horn-down; lower-only 5/5 (F1-F5)",
+  "series": "records/trials/series.jsonl, records/trials/cable_series.jsonl"
+ },
+ "sim_checks": "scratch/sim_checks_20261210 (sweeps: initial joints x orientation, neutral-return rates) using scratch/repro_trial1.py"
+}

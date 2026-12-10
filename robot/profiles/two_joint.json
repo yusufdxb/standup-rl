@@ -1,0 +1,5 @@
+{
+  "_note": "Full two-joint policy with both calibrated travel ranges (upper -1.27..+1.55 from the 2026-12-10 calibration).",
+  "servo": [{"min_rad": -1.51, "max_rad": 1.40}, {"min_rad": -1.27, "max_rad": 1.55}],
+  "selfright": {"max_attempts": 1, "attempt_timeout_s": 6}
+}

@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-10",
+  "joint": "j_lower (servo[0], GPIO4), sim +q = clockwise viewed facing the lower horn",
+  "method": "CALIB staircase 500..2500 us, pad pulse verified by /api/diag/pwm (within 2 us), angles estimated from video frames aligned to the command log (owner, approx +-3..5 deg)",
+  "points_us_deg": [
+    [
+      500,
+      94
+    ],
+    [
+      600,
+      85
+    ],
+    [
+      700,
+      75
+    ],
+    [
+      800,
+      64
+    ],
+    [
+      900,
+      53
+    ],
+    [
+      1000,
+      43
+    ],
+    [
+      1500,
+      0
+    ],
+    [
+      2000,
+      -36
+    ],
+    [
+      2100,
+      -43
+    ],
+    [
+      2200,
+      -53
+    ],
+    [
+      2300,
+      -62
+    ],
+    [
+      2400,
+      -73
+    ],
+    [
+      2500,
+      -85
+    ]
+  ],
+  "observations": "smooth over the full range, consistent return to upright, no contact or saturation seen; buzzing not verified",
+  "fit": {
+    "linear_neutral_1500": {
+      "us_per_deg": 11.55,
+      "us_per_rad": 662,
+      "max_err_deg": 8.9
+    },
+    "linear_free": {
+      "neutral_us": 1555,
+      "us_per_rad": 666,
+      "max_err_deg": 4.8
+    },
+    "outer_per_side": {
+      "ccw_us_per_deg": 10.17,
+      "ccw_zero_us": 1653,
+      "cw_us_per_deg": 9.67,
+      "cw_zero_us": 1417
+    },
+    "note": "low-gain band of about +-120 us around centre; firmware map is single-slope linear"
+  },
+  "saved": {
+    "neutral_us": 1500,
+    "dir": 1,
+    "us_per_rad": 662,
+    "min_rad": -1.51,
+    "max_rad": 1.4,
+    "max_rate": 20,
+    "min_us": 500,
+    "max_us": 2500,
+    "calibrated": true
+  },
+  "limits_rationale": "+-1.40 rad -> 573..2427 us; real reach about -76 (CCW) / +87 (CW) deg, >= 7 deg inside the observed extremes",
+  "policy_gap": "policy act range +-90 deg; reachable about -76/+87 deg; commands beyond +-80 deg clamp",
+  "convention_note": "points are clockwise-positive viewed facing the lower horn. The robot is the y-mirror of the CAD (see assembly_mirror_20261210.json): in the CAD-equivalent frame the policy uses, q_lower = -(physical angle about the real +X), so dir = +1 (was -1 before the mirror was found).",
+  "limit_change_after_trial1": "min_rad -1.40 -> -1.51 (500 us = measured -94 deg, smooth, no contact; the old -1.40 = 573 us was physically ~-87 deg). Sim sweep (scratch/repro_trial1.py, nominal servo): physical lower reach -87 deg fails like trial 1, >= -88.8 deg stands in ~0.5 s; half-speed servos stand in 2-5.6 s. attempt_timeout_s 6, max_attempts 1."
+}

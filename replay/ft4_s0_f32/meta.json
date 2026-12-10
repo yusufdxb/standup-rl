@@ -1,0 +1,15 @@
+{
+ "ckpt": "checkpoints/ft4_s0/selected.pt",
+ "ckpt_sha256": "c7658cb70aaba33a787cf712af0329b28313724eb2fd2e9f77ca3fadf65da63f",
+ "actor": "f32",
+ "ranges": "robust_no_push",
+ "steps": 999,
+ "control_hz": 50,
+ "success_at_end": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "semantics": "start target 0, travel +-90 deg, no slew limit, prev_cmd = processed target"
+}

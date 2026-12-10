@@ -1,0 +1,12154 @@
+{
+"reference_pose": [],
+"sweep_lower": [
+{
+"deg": -180,
+"worst_mm": {
+"chassis-mid_link": -10.31,
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -178,
+"worst_mm": {
+"chassis-mid_link": -10.53,
+"arm-chassis": -6.81
+}
+},
+{
+"deg": -176,
+"worst_mm": {
+"chassis-mid_link": -10.64,
+"arm-chassis": -4.99
+}
+},
+{
+"deg": -174,
+"worst_mm": {
+"chassis-mid_link": -10.74,
+"arm-chassis": -5.3
+}
+},
+{
+"deg": -172,
+"worst_mm": {
+"chassis-mid_link": -10.76,
+"arm-chassis": -4.25
+}
+},
+{
+"deg": -170,
+"worst_mm": {
+"chassis-mid_link": -10.76,
+"arm-chassis": -3.22
+}
+},
+{
+"deg": -168,
+"worst_mm": {
+"chassis-mid_link": -10.74,
+"arm-chassis": -2.22
+}
+},
+{
+"deg": -166,
+"worst_mm": {
+"chassis-mid_link": -10.64,
+"arm-chassis": -1.25
+}
+},
+{
+"deg": -164,
+"worst_mm": {
+"chassis-mid_link": -10.54,
+"arm-chassis": -0.32
+}
+},
+{
+"deg": -162,
+"worst_mm": {
+"chassis-mid_link": -10.18,
+"arm-chassis": 0.59
+}
+},
+{
+"deg": -160,
+"worst_mm": {
+"chassis-mid_link": -8.93,
+"arm-chassis": 1.47
+}
+},
+{
+"deg": -158,
+"worst_mm": {
+"chassis-mid_link": -6.95,
+"arm-chassis": 2.31
+}
+},
+{
+"deg": -156,
+"worst_mm": {
+"chassis-mid_link": -7.47
+}
+},
+{
+"deg": -154,
+"worst_mm": {
+"chassis-mid_link": -8.93
+}
+},
+{
+"deg": -152,
+"worst_mm": {
+"chassis-mid_link": -10.37
+}
+},
+{
+"deg": -150,
+"worst_mm": {
+"chassis-mid_link": -11.76
+}
+},
+{
+"deg": -148,
+"worst_mm": {
+"chassis-mid_link": -13.11
+}
+},
+{
+"deg": -146,
+"worst_mm": {
+"chassis-mid_link": -14.42
+}
+},
+{
+"deg": -144,
+"worst_mm": {
+"chassis-mid_link": -15.69
+}
+},
+{
+"deg": -142,
+"worst_mm": {
+"chassis-mid_link": -16.91
+}
+},
+{
+"deg": -140,
+"worst_mm": {
+"chassis-mid_link": -17.21
+}
+},
+{
+"deg": -138,
+"worst_mm": {
+"chassis-mid_link": -16.11
+}
+},
+{
+"deg": -136,
+"worst_mm": {
+"chassis-mid_link": -14.82
+}
+},
+{
+"deg": -134,
+"worst_mm": {
+"chassis-mid_link": -13.54
+}
+},
+{
+"deg": -132,
+"worst_mm": {
+"chassis-mid_link": -12.25
+}
+},
+{
+"deg": -130,
+"worst_mm": {
+"chassis-mid_link": -10.97
+}
+},
+{
+"deg": -128,
+"worst_mm": {
+"chassis-mid_link": -9.69
+}
+},
+{
+"deg": -126,
+"worst_mm": {
+"chassis-mid_link": -8.42
+}
+},
+{
+"deg": -124,
+"worst_mm": {
+"chassis-mid_link": -8.15
+}
+},
+{
+"deg": -122,
+"worst_mm": {
+"chassis-mid_link": -7.88
+}
+},
+{
+"deg": -120,
+"worst_mm": {
+"chassis-mid_link": -7.07
+}
+},
+{
+"deg": -118,
+"worst_mm": {
+"chassis-mid_link": -5.88
+}
+},
+{
+"deg": -116,
+"worst_mm": {
+"chassis-mid_link": -4.71
+}
+},
+{
+"deg": -114,
+"worst_mm": {
+"chassis-mid_link": -3.54
+}
+},
+{
+"deg": -112,
+"worst_mm": {
+"chassis-mid_link": -2.39
+}
+},
+{
+"deg": -110,
+"worst_mm": {
+"chassis-mid_link": -1.25
+}
+},
+{
+"deg": -108,
+"worst_mm": {
+"chassis-mid_link": -0.12
+}
+},
+{
+"deg": -106,
+"worst_mm": {
+"chassis-mid_link": 0.98
+}
+},
+{
+"deg": -104,
+"worst_mm": {
+"chassis-mid_link": 2.07
+}
+},
+{
+"deg": -102,
+"worst_mm": {}
+},
+{
+"deg": -100,
+"worst_mm": {}
+},
+{
+"deg": -98,
+"worst_mm": {}
+},
+{
+"deg": -96,
+"worst_mm": {}
+},
+{
+"deg": -94,
+"worst_mm": {}
+},
+{
+"deg": -92,
+"worst_mm": {}
+},
+{
+"deg": -90,
+"worst_mm": {}
+},
+{
+"deg": -88,
+"worst_mm": {}
+},
+{
+"deg": -86,
+"worst_mm": {}
+},
+{
+"deg": -84,
+"worst_mm": {}
+},
+{
+"deg": -82,
+"worst_mm": {}
+},
+{
+"deg": -80,
+"worst_mm": {}
+},
+{
+"deg": -78,
+"worst_mm": {}
+},
+{
+"deg": -76,
+"worst_mm": {}
+},
+{
+"deg": -74,
+"worst_mm": {}
+},
+{
+"deg": -72,
+"worst_mm": {}
+},
+{
+"deg": -70,
+"worst_mm": {}
+},
+{
+"deg": -68,
+"worst_mm": {}
+},
+{
+"deg": -66,
+"worst_mm": {}
+},
+{
+"deg": -64,
+"worst_mm": {}
+},
+{
+"deg": -62,
+"worst_mm": {}
+},
+{
+"deg": -60,
+"worst_mm": {}
+},
+{
+"deg": -58,
+"worst_mm": {}
+},
+{
+"deg": -56,
+"worst_mm": {}
+},
+{
+"deg": -54,
+"worst_mm": {}
+},
+{
+"deg": -52,
+"worst_mm": {}
+},
+{
+"deg": -50,
+"worst_mm": {}
+},
+{
+"deg": -48,
+"worst_mm": {}
+},
+{
+"deg": -46,
+"worst_mm": {}
+},
+{
+"deg": -44,
+"worst_mm": {}
+},
+{
+"deg": -42,
+"worst_mm": {}
+},
+{
+"deg": -40,
+"worst_mm": {}
+},
+{
+"deg": -38,
+"worst_mm": {}
+},
+{
+"deg": -36,
+"worst_mm": {}
+},
+{
+"deg": -34,
+"worst_mm": {}
+},
+{
+"deg": -32,
+"worst_mm": {}
+},
+{
+"deg": -30,
+"worst_mm": {}
+},
+{
+"deg": -28,
+"worst_mm": {}
+},
+{
+"deg": -26,
+"worst_mm": {}
+},
+{
+"deg": -24,
+"worst_mm": {}
+},
+{
+"deg": -22,
+"worst_mm": {}
+},
+{
+"deg": -20,
+"worst_mm": {}
+},
+{
+"deg": -18,
+"worst_mm": {}
+},
+{
+"deg": -16,
+"worst_mm": {}
+},
+{
+"deg": -14,
+"worst_mm": {}
+},
+{
+"deg": -12,
+"worst_mm": {}
+},
+{
+"deg": -10,
+"worst_mm": {}
+},
+{
+"deg": -8,
+"worst_mm": {}
+},
+{
+"deg": -6,
+"worst_mm": {}
+},
+{
+"deg": -4,
+"worst_mm": {}
+},
+{
+"deg": -2,
+"worst_mm": {}
+},
+{
+"deg": 0,
+"worst_mm": {}
+},
+{
+"deg": 2,
+"worst_mm": {}
+},
+{
+"deg": 4,
+"worst_mm": {}
+},
+{
+"deg": 6,
+"worst_mm": {}
+},
+{
+"deg": 8,
+"worst_mm": {}
+},
+{
+"deg": 10,
+"worst_mm": {}
+},
+{
+"deg": 12,
+"worst_mm": {}
+},
+{
+"deg": 14,
+"worst_mm": {}
+},
+{
+"deg": 16,
+"worst_mm": {}
+},
+{
+"deg": 18,
+"worst_mm": {}
+},
+{
+"deg": 20,
+"worst_mm": {}
+},
+{
+"deg": 22,
+"worst_mm": {}
+},
+{
+"deg": 24,
+"worst_mm": {}
+},
+{
+"deg": 26,
+"worst_mm": {}
+},
+{
+"deg": 28,
+"worst_mm": {}
+},
+{
+"deg": 30,
+"worst_mm": {}
+},
+{
+"deg": 32,
+"worst_mm": {}
+},
+{
+"deg": 34,
+"worst_mm": {}
+},
+{
+"deg": 36,
+"worst_mm": {}
+},
+{
+"deg": 38,
+"worst_mm": {}
+},
+{
+"deg": 40,
+"worst_mm": {}
+},
+{
+"deg": 42,
+"worst_mm": {}
+},
+{
+"deg": 44,
+"worst_mm": {}
+},
+{
+"deg": 46,
+"worst_mm": {}
+},
+{
+"deg": 48,
+"worst_mm": {}
+},
+{
+"deg": 50,
+"worst_mm": {}
+},
+{
+"deg": 52,
+"worst_mm": {}
+},
+{
+"deg": 54,
+"worst_mm": {}
+},
+{
+"deg": 56,
+"worst_mm": {}
+},
+{
+"deg": 58,
+"worst_mm": {}
+},
+{
+"deg": 60,
+"worst_mm": {}
+},
+{
+"deg": 62,
+"worst_mm": {}
+},
+{
+"deg": 64,
+"worst_mm": {}
+},
+{
+"deg": 66,
+"worst_mm": {}
+},
+{
+"deg": 68,
+"worst_mm": {}
+},
+{
+"deg": 70,
+"worst_mm": {}
+},
+{
+"deg": 72,
+"worst_mm": {}
+},
+{
+"deg": 74,
+"worst_mm": {}
+},
+{
+"deg": 76,
+"worst_mm": {}
+},
+{
+"deg": 78,
+"worst_mm": {}
+},
+{
+"deg": 80,
+"worst_mm": {}
+},
+{
+"deg": 82,
+"worst_mm": {}
+},
+{
+"deg": 84,
+"worst_mm": {}
+},
+{
+"deg": 86,
+"worst_mm": {}
+},
+{
+"deg": 88,
+"worst_mm": {}
+},
+{
+"deg": 90,
+"worst_mm": {}
+},
+{
+"deg": 92,
+"worst_mm": {}
+},
+{
+"deg": 94,
+"worst_mm": {}
+},
+{
+"deg": 96,
+"worst_mm": {}
+},
+{
+"deg": 98,
+"worst_mm": {}
+},
+{
+"deg": 100,
+"worst_mm": {}
+},
+{
+"deg": 102,
+"worst_mm": {}
+},
+{
+"deg": 104,
+"worst_mm": {
+"arm-chassis": 0.24
+}
+},
+{
+"deg": 106,
+"worst_mm": {
+"arm-chassis": -0.8
+}
+},
+{
+"deg": 108,
+"worst_mm": {
+"arm-chassis": -1.86
+}
+},
+{
+"deg": 110,
+"worst_mm": {
+"arm-chassis": -2.95
+}
+},
+{
+"deg": 112,
+"worst_mm": {
+"arm-chassis": -4.07
+}
+},
+{
+"deg": 114,
+"worst_mm": {
+"chassis-mid_link": 2.26,
+"arm-chassis": -5.22
+}
+},
+{
+"deg": 116,
+"worst_mm": {
+"chassis-mid_link": 1.09,
+"arm-chassis": -6.39
+}
+},
+{
+"deg": 118,
+"worst_mm": {
+"chassis-mid_link": -0.08,
+"arm-chassis": -7.59
+}
+},
+{
+"deg": 120,
+"worst_mm": {
+"chassis-mid_link": -1.27,
+"arm-chassis": -8.8
+}
+},
+{
+"deg": 122,
+"worst_mm": {
+"chassis-mid_link": -2.47,
+"arm-chassis": -10.04
+}
+},
+{
+"deg": 124,
+"worst_mm": {
+"chassis-mid_link": -3.67,
+"arm-chassis": -11.3
+}
+},
+{
+"deg": 126,
+"worst_mm": {
+"chassis-mid_link": -4.88,
+"arm-chassis": -12.58
+}
+},
+{
+"deg": 128,
+"worst_mm": {
+"chassis-mid_link": -6.1,
+"arm-chassis": -11.34
+}
+},
+{
+"deg": 130,
+"worst_mm": {
+"chassis-mid_link": -7.31,
+"arm-chassis": -9.68
+}
+},
+{
+"deg": 132,
+"worst_mm": {
+"chassis-mid_link": -8.53,
+"arm-chassis": -7.98
+}
+},
+{
+"deg": 134,
+"worst_mm": {
+"chassis-mid_link": -8.83,
+"arm-chassis": -6.26
+}
+},
+{
+"deg": 136,
+"worst_mm": {
+"chassis-mid_link": -9.02,
+"arm-chassis": -4.89
+}
+},
+{
+"deg": 138,
+"worst_mm": {
+"chassis-mid_link": -10.31,
+"arm-chassis": -6.83
+}
+},
+{
+"deg": 140,
+"worst_mm": {
+"chassis-mid_link": -11.59,
+"arm-chassis": -8.78
+}
+},
+{
+"deg": 142,
+"worst_mm": {
+"chassis-mid_link": -12.87,
+"arm-chassis": -10.74
+}
+},
+{
+"deg": 144,
+"worst_mm": {
+"chassis-mid_link": -14.14,
+"arm-chassis": -12.72
+}
+},
+{
+"deg": 146,
+"worst_mm": {
+"chassis-mid_link": -15.41,
+"arm-chassis": -14.71
+}
+},
+{
+"deg": 148,
+"worst_mm": {
+"chassis-mid_link": -16.67,
+"arm-chassis": -16.71
+}
+},
+{
+"deg": 150,
+"worst_mm": {
+"chassis-mid_link": -17.91,
+"arm-chassis": -17.25
+}
+},
+{
+"deg": 152,
+"worst_mm": {
+"chassis-mid_link": -17.05,
+"arm-chassis": -17.24
+}
+},
+{
+"deg": 154,
+"worst_mm": {
+"chassis-mid_link": -15.7,
+"arm-chassis": -17.26
+}
+},
+{
+"deg": 156,
+"worst_mm": {
+"chassis-mid_link": -14.3,
+"arm-chassis": -17.33
+}
+},
+{
+"deg": 158,
+"worst_mm": {
+"chassis-mid_link": -12.86,
+"arm-chassis": -17.45
+}
+},
+{
+"deg": 160,
+"worst_mm": {
+"chassis-mid_link": -11.38,
+"arm-chassis": -17.61
+}
+},
+{
+"deg": 162,
+"worst_mm": {
+"chassis-mid_link": -9.87,
+"arm-chassis": -17.81
+}
+},
+{
+"deg": 164,
+"worst_mm": {
+"chassis-mid_link": -8.32,
+"arm-chassis": -18.06
+}
+},
+{
+"deg": 166,
+"worst_mm": {
+"chassis-mid_link": -6.86,
+"arm-chassis": -18.36
+}
+},
+{
+"deg": 168,
+"worst_mm": {
+"chassis-mid_link": -7.56,
+"arm-chassis": -18.69
+}
+},
+{
+"deg": 170,
+"worst_mm": {
+"chassis-mid_link": -8.19,
+"arm-chassis": -17.6
+}
+},
+{
+"deg": 172,
+"worst_mm": {
+"chassis-mid_link": -8.75,
+"arm-chassis": -15.88
+}
+},
+{
+"deg": 174,
+"worst_mm": {
+"chassis-mid_link": -9.24,
+"arm-chassis": -14.11
+}
+},
+{
+"deg": 176,
+"worst_mm": {
+"chassis-mid_link": -9.67,
+"arm-chassis": -12.31
+}
+},
+{
+"deg": 178,
+"worst_mm": {
+"chassis-mid_link": -10.02,
+"arm-chassis": -10.47
+}
+},
+{
+"deg": 180,
+"worst_mm": {
+"chassis-mid_link": -10.31,
+"arm-chassis": -8.6
+}
+}
+],
+"sweep_upper": [
+{
+"deg": -180,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -178,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -176,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -174,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -172,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -170,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -168,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -166,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -164,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -162,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -160,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -158,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -156,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -154,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": -152,
+"worst_mm": {
+"arm-chassis": -6.4
+}
+},
+{
+"deg": -150,
+"worst_mm": {
+"arm-chassis": -3.74
+}
+},
+{
+"deg": -148,
+"worst_mm": {
+"arm-chassis": -1.09
+}
+},
+{
+"deg": -146,
+"worst_mm": {}
+},
+{
+"deg": -144,
+"worst_mm": {}
+},
+{
+"deg": -142,
+"worst_mm": {}
+},
+{
+"deg": -140,
+"worst_mm": {}
+},
+{
+"deg": -138,
+"worst_mm": {}
+},
+{
+"deg": -136,
+"worst_mm": {}
+},
+{
+"deg": -134,
+"worst_mm": {}
+},
+{
+"deg": -132,
+"worst_mm": {}
+},
+{
+"deg": -130,
+"worst_mm": {}
+},
+{
+"deg": -128,
+"worst_mm": {}
+},
+{
+"deg": -126,
+"worst_mm": {}
+},
+{
+"deg": -124,
+"worst_mm": {}
+},
+{
+"deg": -122,
+"worst_mm": {}
+},
+{
+"deg": -120,
+"worst_mm": {}
+},
+{
+"deg": -118,
+"worst_mm": {}
+},
+{
+"deg": -116,
+"worst_mm": {}
+},
+{
+"deg": -114,
+"worst_mm": {}
+},
+{
+"deg": -112,
+"worst_mm": {}
+},
+{
+"deg": -110,
+"worst_mm": {}
+},
+{
+"deg": -108,
+"worst_mm": {}
+},
+{
+"deg": -106,
+"worst_mm": {}
+},
+{
+"deg": -104,
+"worst_mm": {}
+},
+{
+"deg": -102,
+"worst_mm": {}
+},
+{
+"deg": -100,
+"worst_mm": {}
+},
+{
+"deg": -98,
+"worst_mm": {}
+},
+{
+"deg": -96,
+"worst_mm": {}
+},
+{
+"deg": -94,
+"worst_mm": {}
+},
+{
+"deg": -92,
+"worst_mm": {}
+},
+{
+"deg": -90,
+"worst_mm": {}
+},
+{
+"deg": -88,
+"worst_mm": {}
+},
+{
+"deg": -86,
+"worst_mm": {}
+},
+{
+"deg": -84,
+"worst_mm": {}
+},
+{
+"deg": -82,
+"worst_mm": {}
+},
+{
+"deg": -80,
+"worst_mm": {}
+},
+{
+"deg": -78,
+"worst_mm": {}
+},
+{
+"deg": -76,
+"worst_mm": {}
+},
+{
+"deg": -74,
+"worst_mm": {}
+},
+{
+"deg": -72,
+"worst_mm": {}
+},
+{
+"deg": -70,
+"worst_mm": {}
+},
+{
+"deg": -68,
+"worst_mm": {}
+},
+{
+"deg": -66,
+"worst_mm": {}
+},
+{
+"deg": -64,
+"worst_mm": {}
+},
+{
+"deg": -62,
+"worst_mm": {}
+},
+{
+"deg": -60,
+"worst_mm": {}
+},
+{
+"deg": -58,
+"worst_mm": {}
+},
+{
+"deg": -56,
+"worst_mm": {}
+},
+{
+"deg": -54,
+"worst_mm": {}
+},
+{
+"deg": -52,
+"worst_mm": {}
+},
+{
+"deg": -50,
+"worst_mm": {}
+},
+{
+"deg": -48,
+"worst_mm": {}
+},
+{
+"deg": -46,
+"worst_mm": {}
+},
+{
+"deg": -44,
+"worst_mm": {}
+},
+{
+"deg": -42,
+"worst_mm": {}
+},
+{
+"deg": -40,
+"worst_mm": {}
+},
+{
+"deg": -38,
+"worst_mm": {}
+},
+{
+"deg": -36,
+"worst_mm": {}
+},
+{
+"deg": -34,
+"worst_mm": {}
+},
+{
+"deg": -32,
+"worst_mm": {}
+},
+{
+"deg": -30,
+"worst_mm": {}
+},
+{
+"deg": -28,
+"worst_mm": {}
+},
+{
+"deg": -26,
+"worst_mm": {}
+},
+{
+"deg": -24,
+"worst_mm": {}
+},
+{
+"deg": -22,
+"worst_mm": {}
+},
+{
+"deg": -20,
+"worst_mm": {}
+},
+{
+"deg": -18,
+"worst_mm": {}
+},
+{
+"deg": -16,
+"worst_mm": {}
+},
+{
+"deg": -14,
+"worst_mm": {}
+},
+{
+"deg": -12,
+"worst_mm": {}
+},
+{
+"deg": -10,
+"worst_mm": {}
+},
+{
+"deg": -8,
+"worst_mm": {}
+},
+{
+"deg": -6,
+"worst_mm": {}
+},
+{
+"deg": -4,
+"worst_mm": {}
+},
+{
+"deg": -2,
+"worst_mm": {}
+},
+{
+"deg": 0,
+"worst_mm": {}
+},
+{
+"deg": 2,
+"worst_mm": {}
+},
+{
+"deg": 4,
+"worst_mm": {}
+},
+{
+"deg": 6,
+"worst_mm": {}
+},
+{
+"deg": 8,
+"worst_mm": {}
+},
+{
+"deg": 10,
+"worst_mm": {}
+},
+{
+"deg": 12,
+"worst_mm": {}
+},
+{
+"deg": 14,
+"worst_mm": {}
+},
+{
+"deg": 16,
+"worst_mm": {}
+},
+{
+"deg": 18,
+"worst_mm": {}
+},
+{
+"deg": 20,
+"worst_mm": {}
+},
+{
+"deg": 22,
+"worst_mm": {}
+},
+{
+"deg": 24,
+"worst_mm": {}
+},
+{
+"deg": 26,
+"worst_mm": {}
+},
+{
+"deg": 28,
+"worst_mm": {}
+},
+{
+"deg": 30,
+"worst_mm": {}
+},
+{
+"deg": 32,
+"worst_mm": {}
+},
+{
+"deg": 34,
+"worst_mm": {}
+},
+{
+"deg": 36,
+"worst_mm": {}
+},
+{
+"deg": 38,
+"worst_mm": {}
+},
+{
+"deg": 40,
+"worst_mm": {}
+},
+{
+"deg": 42,
+"worst_mm": {}
+},
+{
+"deg": 44,
+"worst_mm": {}
+},
+{
+"deg": 46,
+"worst_mm": {}
+},
+{
+"deg": 48,
+"worst_mm": {}
+},
+{
+"deg": 50,
+"worst_mm": {}
+},
+{
+"deg": 52,
+"worst_mm": {}
+},
+{
+"deg": 54,
+"worst_mm": {}
+},
+{
+"deg": 56,
+"worst_mm": {}
+},
+{
+"deg": 58,
+"worst_mm": {}
+},
+{
+"deg": 60,
+"worst_mm": {}
+},
+{
+"deg": 62,
+"worst_mm": {}
+},
+{
+"deg": 64,
+"worst_mm": {}
+},
+{
+"deg": 66,
+"worst_mm": {}
+},
+{
+"deg": 68,
+"worst_mm": {}
+},
+{
+"deg": 70,
+"worst_mm": {}
+},
+{
+"deg": 72,
+"worst_mm": {}
+},
+{
+"deg": 74,
+"worst_mm": {}
+},
+{
+"deg": 76,
+"worst_mm": {}
+},
+{
+"deg": 78,
+"worst_mm": {}
+},
+{
+"deg": 80,
+"worst_mm": {}
+},
+{
+"deg": 82,
+"worst_mm": {}
+},
+{
+"deg": 84,
+"worst_mm": {}
+},
+{
+"deg": 86,
+"worst_mm": {}
+},
+{
+"deg": 88,
+"worst_mm": {}
+},
+{
+"deg": 90,
+"worst_mm": {}
+},
+{
+"deg": 92,
+"worst_mm": {}
+},
+{
+"deg": 94,
+"worst_mm": {}
+},
+{
+"deg": 96,
+"worst_mm": {}
+},
+{
+"deg": 98,
+"worst_mm": {}
+},
+{
+"deg": 100,
+"worst_mm": {}
+},
+{
+"deg": 102,
+"worst_mm": {}
+},
+{
+"deg": 104,
+"worst_mm": {}
+},
+{
+"deg": 106,
+"worst_mm": {}
+},
+{
+"deg": 108,
+"worst_mm": {}
+},
+{
+"deg": 110,
+"worst_mm": {}
+},
+{
+"deg": 112,
+"worst_mm": {}
+},
+{
+"deg": 114,
+"worst_mm": {}
+},
+{
+"deg": 116,
+"worst_mm": {}
+},
+{
+"deg": 118,
+"worst_mm": {}
+},
+{
+"deg": 120,
+"worst_mm": {}
+},
+{
+"deg": 122,
+"worst_mm": {}
+},
+{
+"deg": 124,
+"worst_mm": {}
+},
+{
+"deg": 126,
+"worst_mm": {}
+},
+{
+"deg": 128,
+"worst_mm": {}
+},
+{
+"deg": 130,
+"worst_mm": {}
+},
+{
+"deg": 132,
+"worst_mm": {}
+},
+{
+"deg": 134,
+"worst_mm": {}
+},
+{
+"deg": 136,
+"worst_mm": {}
+},
+{
+"deg": 138,
+"worst_mm": {}
+},
+{
+"deg": 140,
+"worst_mm": {}
+},
+{
+"deg": 142,
+"worst_mm": {}
+},
+{
+"deg": 144,
+"worst_mm": {
+"arm-chassis": 1.33
+}
+},
+{
+"deg": 146,
+"worst_mm": {
+"arm-chassis": -1.37
+}
+},
+{
+"deg": 148,
+"worst_mm": {
+"arm-chassis": -4.08
+}
+},
+{
+"deg": 150,
+"worst_mm": {
+"arm-chassis": -6.79
+}
+},
+{
+"deg": 152,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": 154,
+"worst_mm": {
+"arm-chassis": -7.69
+}
+},
+{
+"deg": 156,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": 158,
+"worst_mm": {
+"arm-chassis": -7.41
+}
+},
+{
+"deg": 160,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": 162,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": 164,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": 166,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": 168,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": 170,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": 172,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": 174,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": 176,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": 178,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+},
+{
+"deg": 180,
+"worst_mm": {
+"arm-chassis": -8.6
+}
+}
+],
+"free_range_lower_deg": [
+-108,
+104
+],
+"free_range_upper_deg": [
+-146,
+144
+],
+"grid": [
+{
+"lower": -180,
+"upper": -180,
+"n": 86,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -170,
+"n": 82,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -160,
+"n": 83,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -150,
+"n": 84,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -140,
+"n": 86,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -130,
+"n": 87,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -120,
+"n": 92,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -110,
+"n": 95,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -100,
+"n": 100,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -90,
+"n": 101,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -80,
+"n": 91,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -70,
+"n": 86,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -60,
+"n": 83,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -50,
+"n": 76,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -40,
+"n": 65,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -30,
+"n": 63,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -20,
+"n": 62,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": -10,
+"n": 62,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 0,
+"n": 62,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 10,
+"n": 62,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 20,
+"n": 62,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 30,
+"n": 63,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 40,
+"n": 66,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 50,
+"n": 72,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 60,
+"n": 77,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 70,
+"n": 74,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 80,
+"n": 72,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 90,
+"n": 76,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 100,
+"n": 72,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 110,
+"n": 74,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 120,
+"n": 84,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 130,
+"n": 82,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 140,
+"n": 80,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 150,
+"n": 79,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 160,
+"n": 85,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 170,
+"n": 84,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -180,
+"upper": 180,
+"n": 86,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -180,
+"n": 44,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -170,
+"n": 44,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -160,
+"n": 44,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -150,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -140,
+"n": 47,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -130,
+"n": 44,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -120,
+"n": 42,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -110,
+"n": 39,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -100,
+"n": 38,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -90,
+"n": 36,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -80,
+"n": 35,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -70,
+"n": 34,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -60,
+"n": 34,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -50,
+"n": 32,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -40,
+"n": 33,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -30,
+"n": 37,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -20,
+"n": 36,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": -10,
+"n": 37,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 0,
+"n": 37,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 10,
+"n": 36,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 20,
+"n": 37,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 30,
+"n": 36,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 40,
+"n": 35,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 50,
+"n": 35,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 60,
+"n": 35,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 70,
+"n": 36,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 80,
+"n": 37,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 90,
+"n": 42,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 100,
+"n": 51,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 110,
+"n": 51,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 120,
+"n": 46,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 130,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 140,
+"n": 47,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 150,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 160,
+"n": 44,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 170,
+"n": 44,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -170,
+"upper": 180,
+"n": 44,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -180,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -170,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -160,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -150,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -140,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -130,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -120,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -110,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -100,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -90,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -80,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -70,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -60,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -50,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -40,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -30,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -20,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": -10,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 0,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 10,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 20,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 30,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 40,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 50,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 60,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 70,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 80,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 90,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 100,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 110,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 120,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 130,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 140,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 150,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 160,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 170,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -160,
+"upper": 180,
+"n": 34,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -180,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -170,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -160,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -150,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -140,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -130,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -120,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -110,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -100,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -90,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -80,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -70,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -60,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -50,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -40,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -30,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -20,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": -10,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 0,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 10,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 20,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 30,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 40,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 50,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 60,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 70,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 80,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 90,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 100,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 110,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 120,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 130,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 140,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 150,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 160,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 170,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -150,
+"upper": 180,
+"n": 26,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -180,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -170,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -160,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -150,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -140,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -130,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -120,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -110,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -100,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -90,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -80,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -70,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -60,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -50,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -40,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -30,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -20,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": -10,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 0,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 10,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 20,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 30,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 40,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 50,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 60,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 70,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 80,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 90,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 100,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 110,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 120,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 130,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 140,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 150,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 160,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 170,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -140,
+"upper": 180,
+"n": 18,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -180,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -170,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -160,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -150,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -140,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -130,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -120,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -110,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -100,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -90,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -80,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -70,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -60,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -50,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -40,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -30,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -20,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": -10,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 0,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 10,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 20,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 30,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 40,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 50,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 60,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 70,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 80,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 90,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 100,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 110,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 120,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 130,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 140,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 150,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 160,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 170,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -130,
+"upper": 180,
+"n": 9,
+"pairs": [
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -180,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -170,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -160,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -150,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -140,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -130,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -120,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -110,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -100,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -90,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -80,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -70,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -60,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -50,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -40,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -30,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -20,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": -10,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 0,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 10,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 20,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 30,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 40,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 50,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 60,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 70,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 80,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 90,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 100,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 110,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 120,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 130,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 140,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 150,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 160,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 170,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -120,
+"upper": 180,
+"n": 3,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -180,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -170,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -160,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -150,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -140,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -130,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -120,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -110,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -100,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -90,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -80,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -70,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -60,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -50,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -40,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -30,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -20,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": -10,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 0,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 10,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 20,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 30,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 40,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 50,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 60,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 70,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 80,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 90,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 100,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 110,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 120,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 130,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 140,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 150,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 160,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 170,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -110,
+"upper": 180,
+"n": 2,
+"pairs": [
+"mid_link-chassis"
+]
+},
+{
+"lower": -100,
+"upper": -180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -100,
+"upper": 180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -90,
+"upper": 180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -80,
+"upper": 180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -70,
+"upper": 180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -60,
+"upper": 180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -50,
+"upper": 180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -40,
+"upper": 180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -30,
+"upper": 180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 150,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 160,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 170,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -20,
+"upper": 180,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": -180,
+"n": 24,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": -10,
+"upper": -170,
+"n": 24,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": -10,
+"upper": -160,
+"n": 18,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": -10,
+"upper": -150,
+"n": 1,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": -10,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": -10,
+"upper": 150,
+"n": 4,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": -10,
+"upper": 160,
+"n": 23,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": -10,
+"upper": 170,
+"n": 24,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": -10,
+"upper": 180,
+"n": 24,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 0,
+"upper": -180,
+"n": 35,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 0,
+"upper": -170,
+"n": 35,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 0,
+"upper": -160,
+"n": 36,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 0,
+"upper": -150,
+"n": 10,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 0,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 0,
+"upper": 150,
+"n": 23,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 0,
+"upper": 160,
+"n": 33,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 0,
+"upper": 170,
+"n": 38,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 0,
+"upper": 180,
+"n": 35,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 10,
+"upper": -180,
+"n": 19,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 10,
+"upper": -170,
+"n": 12,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 10,
+"upper": -160,
+"n": 22,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 10,
+"upper": -150,
+"n": 6,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 10,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 10,
+"upper": 150,
+"n": 19,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 10,
+"upper": 160,
+"n": 20,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 10,
+"upper": 170,
+"n": 12,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 10,
+"upper": 180,
+"n": 19,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 20,
+"upper": -180,
+"n": 26,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 20,
+"upper": -170,
+"n": 13,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 20,
+"upper": -160,
+"n": 16,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 20,
+"upper": -150,
+"n": 6,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 20,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 20,
+"upper": 150,
+"n": 14,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 20,
+"upper": 160,
+"n": 17,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 20,
+"upper": 170,
+"n": 19,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 20,
+"upper": 180,
+"n": 26,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 30,
+"upper": -180,
+"n": 29,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 30,
+"upper": -170,
+"n": 20,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 30,
+"upper": -160,
+"n": 14,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 30,
+"upper": -150,
+"n": 6,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 30,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 30,
+"upper": 150,
+"n": 14,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 30,
+"upper": 160,
+"n": 17,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 30,
+"upper": 170,
+"n": 23,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 30,
+"upper": 180,
+"n": 29,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 40,
+"upper": -180,
+"n": 44,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 40,
+"upper": -170,
+"n": 24,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 40,
+"upper": -160,
+"n": 23,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 40,
+"upper": -150,
+"n": 11,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 40,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 40,
+"upper": 140,
+"n": 1,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 40,
+"upper": 150,
+"n": 15,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 40,
+"upper": 160,
+"n": 25,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 40,
+"upper": 170,
+"n": 33,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 40,
+"upper": 180,
+"n": 44,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 50,
+"upper": -180,
+"n": 57,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 50,
+"upper": -170,
+"n": 36,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 50,
+"upper": -160,
+"n": 33,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 50,
+"upper": -150,
+"n": 17,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 50,
+"upper": -140,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 50,
+"upper": 140,
+"n": 2,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 50,
+"upper": 150,
+"n": 20,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 50,
+"upper": 160,
+"n": 28,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 50,
+"upper": 170,
+"n": 39,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 50,
+"upper": 180,
+"n": 57,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 60,
+"upper": -180,
+"n": 66,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 60,
+"upper": -170,
+"n": 42,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 60,
+"upper": -160,
+"n": 41,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 60,
+"upper": -150,
+"n": 20,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 60,
+"upper": -140,
+"n": 1,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 60,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 60,
+"upper": 140,
+"n": 3,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 60,
+"upper": 150,
+"n": 21,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 60,
+"upper": 160,
+"n": 40,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 60,
+"upper": 170,
+"n": 47,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 60,
+"upper": 180,
+"n": 66,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 70,
+"upper": -180,
+"n": 71,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 70,
+"upper": -170,
+"n": 46,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 70,
+"upper": -160,
+"n": 38,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 70,
+"upper": -150,
+"n": 17,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 70,
+"upper": -140,
+"n": 2,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 70,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 70,
+"upper": 140,
+"n": 4,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 70,
+"upper": 150,
+"n": 22,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 70,
+"upper": 160,
+"n": 35,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 70,
+"upper": 170,
+"n": 56,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 70,
+"upper": 180,
+"n": 71,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 80,
+"upper": -180,
+"n": 63,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 80,
+"upper": -170,
+"n": 33,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 80,
+"upper": -160,
+"n": 21,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 80,
+"upper": -150,
+"n": 10,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 80,
+"upper": -140,
+"n": 3,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 80,
+"upper": -130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": -120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 120,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 130,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 80,
+"upper": 140,
+"n": 2,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 80,
+"upper": 150,
+"n": 21,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 80,
+"upper": 160,
+"n": 33,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 80,
+"upper": 170,
+"n": 48,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 80,
+"upper": 180,
+"n": 63,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 90,
+"upper": -180,
+"n": 65,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 90,
+"upper": -170,
+"n": 27,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 90,
+"upper": -160,
+"n": 12,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 90,
+"upper": -150,
+"n": 12,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 90,
+"upper": -140,
+"n": 9,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 90,
+"upper": -130,
+"n": 4,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 90,
+"upper": -120,
+"n": 1,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 90,
+"upper": -110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": -100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": 100,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": 110,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 90,
+"upper": 120,
+"n": 5,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 90,
+"upper": 130,
+"n": 5,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 90,
+"upper": 140,
+"n": 6,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 90,
+"upper": 150,
+"n": 12,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 90,
+"upper": 160,
+"n": 20,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 90,
+"upper": 170,
+"n": 52,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 90,
+"upper": 180,
+"n": 65,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": -180,
+"n": 72,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": -170,
+"n": 43,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": -160,
+"n": 26,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": -150,
+"n": 23,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": -140,
+"n": 23,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": -130,
+"n": 16,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": -120,
+"n": 14,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": -110,
+"n": 10,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": -100,
+"n": 3,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": -90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": -80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": -70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": -60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": -50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": -40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": -30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": -20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": -10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": 0,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": 10,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": 20,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": 30,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": 40,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": 50,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": 60,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": 70,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": 80,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": 90,
+"n": 0,
+"pairs": []
+},
+{
+"lower": 100,
+"upper": 100,
+"n": 6,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": 110,
+"n": 18,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": 120,
+"n": 20,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": 130,
+"n": 17,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": 140,
+"n": 20,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": 150,
+"n": 25,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": 160,
+"n": 35,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": 170,
+"n": 52,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 100,
+"upper": 180,
+"n": 72,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -180,
+"n": 77,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -170,
+"n": 49,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -160,
+"n": 32,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -150,
+"n": 29,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -140,
+"n": 26,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -130,
+"n": 24,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -120,
+"n": 16,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -110,
+"n": 14,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -100,
+"n": 7,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -90,
+"n": 3,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -80,
+"n": 2,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -70,
+"n": 2,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -60,
+"n": 3,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -50,
+"n": 3,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -40,
+"n": 2,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -30,
+"n": 3,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -20,
+"n": 4,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": -10,
+"n": 5,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 0,
+"n": 7,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 10,
+"n": 6,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 20,
+"n": 5,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 30,
+"n": 3,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 40,
+"n": 4,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 50,
+"n": 5,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 60,
+"n": 5,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 70,
+"n": 4,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 80,
+"n": 4,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 90,
+"n": 3,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 100,
+"n": 8,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 110,
+"n": 15,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 120,
+"n": 20,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 130,
+"n": 25,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 140,
+"n": 28,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 150,
+"n": 31,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 160,
+"n": 40,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 170,
+"n": 58,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 110,
+"upper": 180,
+"n": 77,
+"pairs": [
+"chassis-arm"
+]
+},
+{
+"lower": 120,
+"upper": -180,
+"n": 72,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -170,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -160,
+"n": 39,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -150,
+"n": 38,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -140,
+"n": 35,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -130,
+"n": 31,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -120,
+"n": 18,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -110,
+"n": 14,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -100,
+"n": 13,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -90,
+"n": 7,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -80,
+"n": 8,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -70,
+"n": 6,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -60,
+"n": 6,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -50,
+"n": 7,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -40,
+"n": 7,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -30,
+"n": 7,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -20,
+"n": 7,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": -10,
+"n": 7,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 0,
+"n": 9,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 10,
+"n": 6,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 20,
+"n": 7,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 30,
+"n": 6,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 40,
+"n": 8,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 50,
+"n": 8,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 60,
+"n": 7,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 70,
+"n": 7,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 80,
+"n": 9,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 90,
+"n": 12,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 100,
+"n": 13,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 110,
+"n": 18,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 120,
+"n": 21,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 130,
+"n": 30,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 140,
+"n": 33,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 150,
+"n": 37,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 160,
+"n": 40,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 170,
+"n": 54,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 120,
+"upper": 180,
+"n": 72,
+"pairs": [
+"chassis-arm",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -180,
+"n": 69,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -170,
+"n": 51,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -160,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -150,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -140,
+"n": 46,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -130,
+"n": 42,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -120,
+"n": 31,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -110,
+"n": 30,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -100,
+"n": 32,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -90,
+"n": 31,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -80,
+"n": 30,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -70,
+"n": 27,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -60,
+"n": 27,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -50,
+"n": 26,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -40,
+"n": 26,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -30,
+"n": 21,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -20,
+"n": 21,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": -10,
+"n": 21,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 0,
+"n": 21,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 10,
+"n": 21,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 20,
+"n": 21,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 30,
+"n": 21,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 40,
+"n": 25,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 50,
+"n": 26,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 60,
+"n": 30,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 70,
+"n": 26,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 80,
+"n": 30,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 90,
+"n": 33,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 100,
+"n": 32,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 110,
+"n": 27,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 120,
+"n": 36,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 130,
+"n": 39,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 140,
+"n": 43,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 150,
+"n": 43,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 160,
+"n": 50,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 170,
+"n": 56,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 130,
+"upper": 180,
+"n": 69,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -180,
+"n": 68,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -170,
+"n": 53,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -160,
+"n": 51,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -150,
+"n": 49,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -140,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -130,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -120,
+"n": 39,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -110,
+"n": 40,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -100,
+"n": 40,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -90,
+"n": 49,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -80,
+"n": 41,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -70,
+"n": 40,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -60,
+"n": 37,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -50,
+"n": 33,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -40,
+"n": 32,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -30,
+"n": 32,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -20,
+"n": 32,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": -10,
+"n": 32,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 0,
+"n": 31,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 10,
+"n": 31,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 20,
+"n": 31,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 30,
+"n": 31,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 40,
+"n": 32,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 50,
+"n": 34,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 60,
+"n": 36,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 70,
+"n": 41,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 80,
+"n": 41,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 90,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 100,
+"n": 37,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 110,
+"n": 35,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 120,
+"n": 40,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 130,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 140,
+"n": 46,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 150,
+"n": 47,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 160,
+"n": 52,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 170,
+"n": 57,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 140,
+"upper": 180,
+"n": 68,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -180,
+"n": 59,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -170,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -160,
+"n": 47,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -150,
+"n": 43,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -140,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -130,
+"n": 42,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -120,
+"n": 41,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -110,
+"n": 43,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -100,
+"n": 43,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -90,
+"n": 50,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -80,
+"n": 42,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -70,
+"n": 41,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -60,
+"n": 37,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -50,
+"n": 32,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -40,
+"n": 32,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -30,
+"n": 32,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -20,
+"n": 34,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": -10,
+"n": 34,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 0,
+"n": 36,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 10,
+"n": 35,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 20,
+"n": 35,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 30,
+"n": 33,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 40,
+"n": 33,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 50,
+"n": 33,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 60,
+"n": 36,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 70,
+"n": 41,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 80,
+"n": 43,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 90,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 100,
+"n": 43,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 110,
+"n": 42,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 120,
+"n": 43,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 130,
+"n": 42,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 140,
+"n": 42,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 150,
+"n": 47,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 160,
+"n": 50,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 170,
+"n": 47,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 150,
+"upper": 180,
+"n": 59,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -180,
+"n": 66,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -170,
+"n": 59,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -160,
+"n": 57,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -150,
+"n": 56,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -140,
+"n": 58,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -130,
+"n": 55,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -120,
+"n": 54,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -110,
+"n": 59,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -100,
+"n": 53,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -90,
+"n": 58,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -80,
+"n": 51,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -70,
+"n": 50,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -60,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -50,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -40,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -30,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -20,
+"n": 46,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": -10,
+"n": 46,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 0,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 10,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 20,
+"n": 47,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 30,
+"n": 47,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 40,
+"n": 46,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 50,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 60,
+"n": 49,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 70,
+"n": 52,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 80,
+"n": 54,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 90,
+"n": 56,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 100,
+"n": 54,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 110,
+"n": 54,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 120,
+"n": 56,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 130,
+"n": 54,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 140,
+"n": 58,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 150,
+"n": 56,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 160,
+"n": 58,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 170,
+"n": 58,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 160,
+"upper": 180,
+"n": 66,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -180,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -170,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -160,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -150,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -140,
+"n": 46,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -130,
+"n": 49,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -120,
+"n": 53,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -110,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -100,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -90,
+"n": 49,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -80,
+"n": 42,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -70,
+"n": 42,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -60,
+"n": 41,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -50,
+"n": 38,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -40,
+"n": 36,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -30,
+"n": 36,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -20,
+"n": 39,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": -10,
+"n": 39,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 0,
+"n": 39,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 10,
+"n": 39,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 20,
+"n": 38,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 30,
+"n": 38,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 40,
+"n": 38,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 50,
+"n": 39,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 60,
+"n": 39,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 70,
+"n": 43,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 80,
+"n": 43,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 90,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 100,
+"n": 46,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 110,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 120,
+"n": 47,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 130,
+"n": 46,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 140,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 150,
+"n": 43,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 160,
+"n": 44,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 170,
+"n": 45,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 170,
+"upper": 180,
+"n": 48,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -180,
+"n": 86,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -170,
+"n": 82,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -160,
+"n": 83,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -150,
+"n": 84,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -140,
+"n": 86,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -130,
+"n": 87,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -120,
+"n": 92,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -110,
+"n": 95,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -100,
+"n": 100,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -90,
+"n": 101,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -80,
+"n": 91,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -70,
+"n": 86,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -60,
+"n": 83,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -50,
+"n": 76,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -40,
+"n": 65,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -30,
+"n": 63,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -20,
+"n": 62,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": -10,
+"n": 62,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 0,
+"n": 62,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 10,
+"n": 62,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 20,
+"n": 62,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 30,
+"n": 63,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 40,
+"n": 66,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 50,
+"n": 72,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 60,
+"n": 77,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 70,
+"n": 74,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 80,
+"n": 72,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 90,
+"n": 76,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 100,
+"n": 72,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 110,
+"n": 74,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 120,
+"n": 85,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 130,
+"n": 82,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 140,
+"n": 80,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 150,
+"n": 79,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 160,
+"n": 85,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 170,
+"n": 84,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+},
+{
+"lower": 180,
+"upper": 180,
+"n": 86,
+"pairs": [
+"chassis-arm",
+"chassis-mid_link",
+"mid_link-chassis"
+]
+}
+]
+}

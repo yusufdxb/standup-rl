@@ -1,0 +1,22 @@
+SUMMARY sp1.0 up=0,-1,0 q0=0 0: stood=y t_up=7.5 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -1.28] first_acts=[
+SUMMARY sp1.0 up=0,-1,0 q0=-1.51 1.55: stood=y t_up=12.94 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -1.28] fir
+SUMMARY sp1.0 up=-0.857,-0.029,-0.521 q0=0 0: stood=y t_up=10.58 final roll=-0.00 tilt=0deg act=[-1.0, 1.0] q=[-1.53, 1.
+SUMMARY sp1.0 up=-0.857,-0.029,-0.521 q0=1.4 1.55: stood=n t_up=None final roll=-0.66 tilt=41deg act=[-1.0, -1.0] q=[-1.
+SUMMARY sp1.0 up=0.960,0.029,0.254 q0=-1.51 1.55: stood=y t_up=11.18 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42,
+SUMMARY sp1.0 up=-1,0,0 q0=0.7 0.8: stood=y t_up=10.700000000000001 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, 
+SUMMARY sp1.0 up=0,0,-1 q0=0 0: stood=y t_up=10.84 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -1.28] first_acts
+SUMMARY sp1.0 up=0.5,0.5,-0.7 q0=0 0: stood=y t_up=15.9 final roll=+0.00 tilt=0deg act=[1.0, 1.0] q=[1.42, 1.56] first_a
+SUMMARY sp1.0 up=-0.5,0.6,0.2 q0=-0.8 -0.6: stood=y t_up=14.86 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -1.28
+SUMMARY sp1.0 up=0.3,-0.8,0.5 q0=-1.51 -1.27: stood=y t_up=7.5 final roll=-0.00 tilt=0deg act=[-1.0, 1.0] q=[-1.53, 1.56
+SUMMARY sp1.0 up=0.3,-0.8,0.5 q0=0.7 0.8: stood=y t_up=6.92 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -1.28] f
+SUMMARY sp0.5 up=0,-1,0 q0=-1.51 1.55: stood=y t_up=7.0 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -1.28] first
+SUMMARY sp0.5 up=0,-1,0 q0=0.7 0.8: stood=y t_up=10.1 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -1.28] first_a
+SUMMARY sp0.5 up=0,1,0 q0=1.4 -1.27: stood=y t_up=7.6000000000000005 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42,
+SUMMARY sp0.5 up=0.960,0.029,0.254 q0=-0.8 -0.6: stood=y t_up=6.42 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -
+SUMMARY sp0.5 up=1,0,0 q0=0 0: stood=y t_up=10.4 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -1.28] first_acts=[
+SUMMARY sp0.5 up=1,0,0 q0=1.4 1.55: stood=y t_up=9.32 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -1.28] first_a
+SUMMARY sp0.5 up=1,0,0 q0=-1.51 1.55: stood=y t_up=10.32 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -1.28] firs
+SUMMARY sp0.5 up=0.5,0.5,-0.7 q0=1.4 1.55: stood=y t_up=12.52 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -1.28]
+SUMMARY sp0.5 up=-0.5,0.6,0.2 q0=1.4 -1.27: stood=y t_up=6.44 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -1.28]
+SUMMARY sp0.5 up=0.3,-0.8,0.5 q0=1.4 1.55: stood=y t_up=11.32 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -1.28]
+SUMMARY sp0.5 up=0.3,-0.8,0.5 q0=-0.8 -0.6: stood=y t_up=8.78 final roll=+0.00 tilt=0deg act=[1.0, -1.0] q=[1.42, -1.28]

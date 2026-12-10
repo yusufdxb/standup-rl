@@ -1,0 +1,15 @@
+{
+ "set": "upside_down",
+ "seed": 10000,
+ "policy": "export/ft4_s0/actor_only.pt",
+ "times_s": [
+  0.0,
+  0.2,
+  0.4,
+  0.6,
+  1.0,
+  2.0
+ ],
+ "success": true,
+ "first_stable_s": 1.7
+}

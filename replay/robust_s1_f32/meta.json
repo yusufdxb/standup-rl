@@ -1,0 +1,15 @@
+{
+ "ckpt": "checkpoints/robust_s1/best.pt",
+ "ckpt_sha256": "bbac00d52eae67edb81672d14e34491af9755274b3c12ce4f00acbbfe60cd731",
+ "actor": "f32",
+ "ranges": "robust_no_push",
+ "steps": 999,
+ "control_hz": 50,
+ "success_at_end": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "semantics": "start target 0, travel +-90 deg, no slew limit, prev_cmd = processed target"
+}

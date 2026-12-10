@@ -1,0 +1,14 @@
+.pio/
+.venv/
+__pycache__/
+*.pyc
+firmware/.pio-install.log
+firmware/web/index.html.gz
+firmware-backup/*.bin
+*.spol
+robot/*.egg-info/
+.DS_Store
+export/*/test_policy
+wt/
+archive/
+MUJOCO_LOG.TXT

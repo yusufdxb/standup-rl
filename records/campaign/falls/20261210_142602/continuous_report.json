@@ -1,0 +1,212 @@
+{
+ "frames": 542,
+ "duration_s": 28.8,
+ "falls": 4,
+ "recovered": 4,
+ "standing_tilt_excursions_not_counted": [
+  {
+   "t": 5.92,
+   "dur_s": 0.06,
+   "max_tilt": 15.1
+  }
+ ],
+ "events": [
+  {
+   "kind": "initial",
+   "t_fall": 0.0,
+   "start_up_body": [
+    -0.008,
+    0.016,
+    1.0
+   ],
+   "start_tilt_deg": 1.1,
+   "start_q_cmd": [
+    0.4,
+    0.4
+   ],
+   "landed_up_body": [
+    0.129,
+    -0.085,
+    0.988
+   ],
+   "peak_tilt_deg": 8.9,
+   "attempts": 1,
+   "timeouts": 0,
+   "attempt_boundaries": [],
+   "t_to_upright_s": 0.16,
+   "t_to_standing_latch_s": 1.32,
+   "outcome": "stood",
+   "stand": {
+    "duration_s": 4.76,
+    "max_tilt_deg": 15.1,
+    "neutral_return_max_tilt_deg": 6.0,
+    "neutral_return_max_gyro": 0.41,
+    "held_neutral_s_before_next_fall": 3.94,
+    "tilt_std_deg": 2.19,
+    "final_q_cmd": [
+     0.0,
+     0.0
+    ],
+    "t_to_neutral_s": 0.76
+   }
+  },
+  {
+   "kind": "fall",
+   "t_fall": 6.12,
+   "start_up_body": [
+    -0.065,
+    -0.645,
+    0.761
+   ],
+   "start_tilt_deg": 40.4,
+   "start_q_cmd": [
+    0.0,
+    0.0
+   ],
+   "landed_up_body": [
+    -0.181,
+    -0.908,
+    0.377
+   ],
+   "peak_tilt_deg": 67.8,
+   "attempts": 1,
+   "timeouts": 0,
+   "attempt_boundaries": [],
+   "t_to_upright_s": 0.62,
+   "t_to_standing_latch_s": 2.22,
+   "outcome": "stood",
+   "stand": {
+    "duration_s": 1.92,
+    "max_tilt_deg": 6.6,
+    "neutral_return_max_tilt_deg": 6.6,
+    "neutral_return_max_gyro": 1.02,
+    "held_neutral_s_before_next_fall": 1.0,
+    "tilt_std_deg": 1.72,
+    "final_q_cmd": [
+     0.0,
+     0.0
+    ],
+    "t_to_neutral_s": 0.82
+   }
+  },
+  {
+   "kind": "fall",
+   "t_fall": 10.32,
+   "start_up_body": [
+    -0.799,
+    0.048,
+    0.599
+   ],
+   "start_tilt_deg": 53.2,
+   "start_q_cmd": [
+    0.0,
+    0.0
+   ],
+   "landed_up_body": [
+    -0.939,
+    -0.045,
+    -0.34
+   ],
+   "peak_tilt_deg": 109.9,
+   "attempts": 2,
+   "timeouts": 1,
+   "attempt_boundaries": [
+    "NEW movement (joint command span 2.00 rad)"
+   ],
+   "t_to_upright_s": 6.06,
+   "t_to_standing_latch_s": 7.62,
+   "outcome": "stood",
+   "stand": {
+    "duration_s": 2.72,
+    "max_tilt_deg": 9.3,
+    "neutral_return_max_tilt_deg": 9.3,
+    "neutral_return_max_gyro": 2.04,
+    "held_neutral_s_before_next_fall": 1.96,
+    "tilt_std_deg": 2.33,
+    "final_q_cmd": [
+     0.0,
+     0.0
+    ],
+    "t_to_neutral_s": 0.76
+   }
+  },
+  {
+   "kind": "fall",
+   "t_fall": 21.72,
+   "start_up_body": [
+    -0.814,
+    -0.573,
+    0.099
+   ],
+   "start_tilt_deg": 84.3,
+   "start_q_cmd": [
+    0.0,
+    0.0
+   ],
+   "landed_up_body": [
+    -0.814,
+    -0.573,
+    0.099
+   ],
+   "peak_tilt_deg": 84.3,
+   "attempts": 1,
+   "timeouts": 0,
+   "attempt_boundaries": [],
+   "t_to_upright_s": 0.44,
+   "t_to_standing_latch_s": 1.5,
+   "outcome": "stood",
+   "stand": {
+    "duration_s": 3.66,
+    "max_tilt_deg": 15.0,
+    "neutral_return_max_tilt_deg": 15.0,
+    "neutral_return_max_gyro": 0.78,
+    "held_neutral_s_before_next_fall": 2.82,
+    "tilt_std_deg": 2.49,
+    "final_q_cmd": [
+     0.0,
+     0.0
+    ],
+    "t_to_neutral_s": 0.8
+   }
+  },
+  {
+   "kind": "fall",
+   "t_fall": 26.94,
+   "start_up_body": [
+    -0.558,
+    0.1,
+    0.824
+   ],
+   "start_tilt_deg": 34.5,
+   "start_q_cmd": [
+    0.0,
+    0.0
+   ],
+   "landed_up_body": [
+    -0.294,
+    0.345,
+    -0.891
+   ],
+   "peak_tilt_deg": 153.0,
+   "attempts": 1,
+   "timeouts": 0,
+   "attempt_boundaries": [],
+   "t_to_upright_s": 0.6,
+   "t_to_standing_latch_s": 1.66,
+   "outcome": "stood",
+   "stand": {
+    "duration_s": 0.16,
+    "max_tilt_deg": 1.1,
+    "neutral_return_max_tilt_deg": null,
+    "neutral_return_max_gyro": null,
+    "held_neutral_s_before_next_fall": null,
+    "tilt_std_deg": 0.28,
+    "final_q_cmd": [
+     -1.19,
+     1.23
+    ],
+    "t_to_neutral_s": null
+   }
+  }
+ ]
+}

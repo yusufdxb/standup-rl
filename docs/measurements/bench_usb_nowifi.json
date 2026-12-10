@@ -1,0 +1,192 @@
+{
+  "iters": 500,
+  "cpu_mhz": 160,
+  "results": [
+    {
+      "arch": "10-32-32-2 tanh",
+      "q8": false,
+      "params": 1474,
+      "ram_bytes": 6444,
+      "flash_bytes_spol": 6056,
+      "us_min": 4367,
+      "us_med": 4462,
+      "us_p99": 5256,
+      "us_max": 8257,
+      "out0": 0.06442
+    },
+    {
+      "arch": "10-64-64-2 tanh",
+      "q8": false,
+      "params": 4994,
+      "ram_bytes": 21036,
+      "flash_bytes_spol": 20136,
+      "us_min": 14179,
+      "us_med": 14406,
+      "us_p99": 15853,
+      "us_max": 17865,
+      "out0": 0.109616
+    },
+    {
+      "arch": "10-64-64-2 relu",
+      "q8": false,
+      "params": 4994,
+      "ram_bytes": 21036,
+      "flash_bytes_spol": 20136,
+      "us_min": 11706,
+      "us_med": 11866,
+      "us_p99": 12977,
+      "us_max": 14484,
+      "out0": 0.079774
+    },
+    {
+      "arch": "10-128-128-2 tanh",
+      "q8": false,
+      "params": 18178,
+      "ram_bytes": 74828,
+      "flash_bytes_spol": 72872,
+      "us_min": 50480,
+      "us_med": 51279,
+      "us_p99": 54953,
+      "us_max": 55401,
+      "out0": 0.045045
+    },
+    {
+      "arch": "10-128-128-2 relu",
+      "q8": false,
+      "params": 18178,
+      "ram_bytes": 74828,
+      "flash_bytes_spol": 72872,
+      "us_min": 42044,
+      "us_med": 42578,
+      "us_p99": 44943,
+      "us_max": 45738,
+      "out0": -0.003534
+    },
+    {
+      "arch": "10-256-256-2 relu",
+      "q8": false,
+      "error": "oom"
+    },
+    {
+      "arch": "10-32-32-2 relu",
+      "q8": false,
+      "params": 1474,
+      "ram_bytes": 6444,
+      "flash_bytes_spol": 6056,
+      "us_min": 3545,
+      "us_med": 3607,
+      "us_p99": 4283,
+      "us_max": 5101,
+      "out0": 0.042901
+    },
+    {
+      "arch": "10-64-64-64-2 elu",
+      "q8": false,
+      "params": 9154,
+      "ram_bytes": 37420,
+      "flash_bytes_spol": 36776,
+      "us_min": 26664,
+      "us_med": 26957,
+      "us_p99": 28270,
+      "us_max": 31101,
+      "out0": -0.021088
+    },
+    {
+      "arch": "10-32-32-2 tanh",
+      "q8": true,
+      "params": 1474,
+      "ram_bytes": 2408,
+      "flash_bytes_spol": 2096,
+      "us_min": 1494,
+      "us_med": 1558,
+      "us_p99": 2128,
+      "us_max": 3094,
+      "out0": -0.091709
+    },
+    {
+      "arch": "10-64-64-2 tanh",
+      "q8": true,
+      "params": 4994,
+      "ram_bytes": 6916,
+      "flash_bytes_spol": 6064,
+      "us_min": 3148,
+      "us_med": 3249,
+      "us_p99": 3933,
+      "us_max": 5674,
+      "out0": -0.050345
+    },
+    {
+      "arch": "10-64-64-2 relu",
+      "q8": true,
+      "params": 4994,
+      "ram_bytes": 6916,
+      "flash_bytes_spol": 6064,
+      "us_min": 1840,
+      "us_med": 1861,
+      "us_p99": 2399,
+      "us_max": 2415,
+      "out0": -0.069941
+    },
+    {
+      "arch": "10-128-128-2 tanh",
+      "q8": true,
+      "params": 18178,
+      "ram_bytes": 21988,
+      "flash_bytes_spol": 20144,
+      "us_min": 7233,
+      "us_med": 7365,
+      "us_p99": 8276,
+      "us_max": 8435,
+      "out0": -0.286294
+    },
+    {
+      "arch": "10-128-128-2 relu",
+      "q8": true,
+      "params": 18178,
+      "ram_bytes": 21988,
+      "flash_bytes_spol": 20144,
+      "us_min": 4582,
+      "us_med": 4673,
+      "us_p99": 5705,
+      "us_max": 6871,
+      "out0": 0.023183
+    },
+    {
+      "arch": "10-256-256-2 relu",
+      "q8": true,
+      "params": 69122,
+      "ram_bytes": 76724,
+      "flash_bytes_spol": 72880,
+      "us_min": 12907,
+      "us_med": 13071,
+      "us_p99": 14121,
+      "us_max": 15714,
+      "out0": -0.273395
+    },
+    {
+      "arch": "10-32-32-2 relu",
+      "q8": true,
+      "params": 1474,
+      "ram_bytes": 2408,
+      "flash_bytes_spol": 2096,
+      "us_min": 857,
+      "us_med": 862,
+      "us_p99": 1293,
+      "us_max": 1463,
+      "out0": -0.003084
+    },
+    {
+      "arch": "10-64-64-64-2 elu",
+      "q8": true,
+      "params": 9154,
+      "ram_bytes": 11524,
+      "flash_bytes_spol": 10672,
+      "us_min": 5547,
+      "us_med": 5658,
+      "us_p99": 6569,
+      "us_max": 7068,
+      "out0": 0.073041
+    }
+  ],
+  "heap_free": 151048
+}

@@ -1,0 +1,110 @@
+"""Generate firmware/test/test_core/fixture_replay.h: one recorded MuJoCo episode plus the policy that
+produced it, for the host replay test (pio test -e native).
+
+Weights come from an .npz (keys W0,b0,W1,b1,... as [out,in], obs_mean, obs_std), e.g. written on a
+machine with torch by:
+    python3 -c "from pathlib import Path; import numpy as np; from standup_robot.export import layers_from_torch;
+                ws, bs, ex = layers_from_torch(Path('baseline/frozen_20261205/robust_s1_best.pt'), None);
+                np.savez('w.npz', **{f'W{i}': w for i, w in enumerate(ws)}, **{f'b{i}': b for i, b in enumerate(bs)}, **ex)"
+Without torch, --from-c parses the arrays of the already exported C policy
+(baseline/frozen_20261205/export_robust_s1/standup_policy.c; obs_std = 1 / OBS_INV_STD) and can save them
+with --save-weights.
+
+    robot/.venv/bin/python robot/scripts/make_replay_fixture.py --from-c \
+        baseline/frozen_20261205/export_robust_s1/standup_policy.c --save-weights replay/robust_s1_weights.npz \
+        --episode replay/robust_s1_f32/ep0.npz --steps 200
+"""
+from __future__ import annotations
+
+import argparse
+import re
+from pathlib import Path
+
+import numpy as np
+
+from standup_robot import contract
+from standup_robot.export import layers_from_npz
+from standup_robot.policy_format import MlpPolicy, read
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def weights_from_c(path: Path) -> dict:
+    src = path.read_text()
+    arr = {}
+    for m in re.finditer(r"static const float (\w+)\[(\d+)\]\s*=\s*\{(.*?)\};", src, re.S):
+        vals = np.array([float(v.strip().rstrip("f")) for v in m.group(3).split(",") if v.strip()], np.float32)
+        assert len(vals) == int(m.group(2)), m.group(1)
+        arr[m.group(1)] = vals
+    out = {"obs_mean": arr["OBS_MEAN"], "obs_std": (np.float32(1) / arr["OBS_INV_STD"]).astype(np.float32)}
+    # Layer shapes from dense() calls: dense(Wi, Bi, x, y, n_in, n_out, act)
+    i = 0
+    for m in re.finditer(r"dense\((W\d+), (B\d+), \w+, \w+, (\w+), (\w+), \d\)", src):
+        n_in = int(m.group(3)) if m.group(3).isdigit() else contract.OBS_DIM
+        n_out = int(m.group(4)) if m.group(4).isdigit() else contract.ACT_DIM
+        out[f"W{i}"] = arr[m.group(1)].reshape(n_out, n_in)
+        out[f"b{i}"] = arr[m.group(2)]
+        i += 1
+    assert i >= 2, "no dense() layers found"
+    return out
+
+
+def c_array(name: str, a: np.ndarray, ctype: str = "float") -> str:
+    flat = np.asarray(a).reshape(-1)
+    def lit(v):
+        t = f"{float(v):.9g}"
+        return (t if any(c in t for c in ".e") else t + ".0") + "f"
+
+    body = ",".join(lit(v) for v in flat) if ctype == "float" else ",".join(f"0x{int(v):02x}" for v in flat)
+    align = " __attribute__((aligned(4)))" if ctype != "float" else ""
+    return f"static const {ctype} {name}[{len(flat)}]{align} = {{{body}}};\n"
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    src = ap.add_mutually_exclusive_group(required=True)
+    src.add_argument("--weights", type=Path, help=".npz with W0,b0,...,obs_mean,obs_std")
+    src.add_argument("--from-c", type=Path, help="exported standup_policy.c to parse instead")
+    ap.add_argument("--save-weights", type=Path, help="write the parsed weights as .npz")
+    ap.add_argument("--episode", type=Path, default=ROOT / "replay/robust_s1_f32/ep0.npz")
+    ap.add_argument("--steps", type=int, default=200)
+    ap.add_argument("--spol-out", type=Path, help="also write the SPOL policy (float32) for upload to the robot")
+    ap.add_argument("-o", "--out", type=Path, default=ROOT / "firmware/test/test_core/fixture_replay.h")
+    a = ap.parse_args(argv)
+
+    if a.weights:
+        ws, bs, extra = layers_from_npz(a.weights)
+    else:
+        w = weights_from_c(a.from_c)
+        if a.save_weights:
+            np.savez(a.save_weights, **w)
+        n = sum(1 for k in w if k.startswith("W"))
+        ws, bs = [w[f"W{i}"] for i in range(n)], [w[f"b{i}"] for i in range(n)]
+        extra = {"obs_mean": w["obs_mean"], "obs_std": w["obs_std"]}
+
+    ep = np.load(a.episode)
+    T = min(a.steps, len(ep["imu"]))
+    imu, obs, act, q = (ep[k][:T].astype(np.float32) for k in ("imu", "obs", "act", "q_cmd"))
+    pol = MlpPolicy(ws, bs, extra["obs_mean"], extra["obs_std"], [contract.CMD_LIMIT] * 2, [0.0, 0.0],
+                    "tanh", "none", contract.OBS_CLIP, 50, 1, "robust_s1_best", created_unix=0)
+    blob = pol.to_bytes(test_obs=obs[:16])
+    read(blob)
+    if a.spol_out:
+        a.spol_out.write_bytes(blob)
+    # Python reference (fast_tanh LUT) against the recording: catches a wrong weight source early.
+    ref_err = float(max(np.abs(pol.infer(o) - x).max() for o, x in zip(obs, act)))
+    print(f"python reference vs recorded act over {T} steps: max {ref_err:.3g}")
+    if ref_err > 1e-4:
+        raise SystemExit("weights do not reproduce the recorded actions; wrong checkpoint?")
+    a.out.write_text(
+        f"// Generated by robot/scripts/make_replay_fixture.py from {a.episode.name} ({T} steps). Do not edit.\n"
+        "#pragma once\n#include <stdint.h>\n"
+        f"static const int kReplaySteps = {T};\n"
+        + c_array("kReplayPolicy", np.frombuffer(blob, np.uint8), "uint8_t")
+        + c_array("kReplayImu", imu) + c_array("kReplayObs", obs) + c_array("kReplayAct", act)
+        + c_array("kReplayQ", q))
+    print(a.out, f"policy {len(blob)} B")
+
+
+if __name__ == "__main__":
+    main()

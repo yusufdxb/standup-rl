@@ -1,0 +1,19 @@
+[project]
+name = "standup-robot"
+version = "0.1.0"
+description = "Workstation tools for the Standup C3 R3d robot: policy export, deployment, telemetry"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pyserial>=3.5", "websocket-client>=1.7"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+standup = "standup_robot.cli:main"
+
+[tool.setuptools]
+packages = ["standup_robot"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

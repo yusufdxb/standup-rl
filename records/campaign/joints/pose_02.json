@@ -1,0 +1,22 @@
+{
+ "_comment": "Continuous recovery: two-joint limits as two_joint.json. The supervisor stays in RUNNING; after the standing latch both joints return to q=0 at neutral_rate rad/s and hold, the policy resumes when tilt >= upright_deg for fall_confirm_s; F_SELFRIGHT after max_attempts consecutive attempts without standing. record_kb: on-board ring buffer.",
+ "servo": [
+  {
+   "min_rad": -1.51,
+   "max_rad": 1.4,
+   "hold_rad": 1.4
+  },
+  {
+   "min_rad": -1.27,
+   "max_rad": 1.55,
+   "hold_rad": 1.55
+  }
+ ],
+ "selfright": {
+  "max_attempts": 3,
+  "attempt_timeout_s": 6,
+  "fall_confirm_s": 0.1,
+  "neutral_rate": 0
+ },
+ "record_kb": 64
+}

@@ -1,0 +1,233 @@
+{
+ "load_rl": {
+  "ok": true,
+  "total_mass_g": 100.7,
+  "ngeom": 51,
+  "nmesh": 47,
+  "body_mass_g": [
+   72.6,
+   18.1,
+   10.0
+  ]
+ },
+ "load_train": {
+  "ok": true,
+  "total_mass_g": 100.7,
+  "ngeom": 13,
+  "nmesh": 10,
+  "body_mass_g": [
+   72.6,
+   18.1,
+   10.0
+  ]
+ },
+ "joint_axes": {
+  "ok": true,
+  "lower_axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "upper_axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "lower_anchor_mm": [
+   -19.2,
+   0.0,
+   55.1
+  ],
+  "upper_anchor_mm": [
+   -1.7999999999999996,
+   -17.4,
+   100.1
+  ],
+  "note": "CAD axes: lower X-parallel line at (Y=26,Z=54.1)mm, upper Y-parallel at (X=34.2,Z=99.1)mm assembly coords; world = assembly - (36,26,0) + 1 mm lift"
+ },
+ "joint_sign_convention": {
+  "ok": true,
+  "tip0_mm": [
+   -1.7999999999999996,
+   -20.4,
+   192.1
+  ],
+  "tip_lower_p03_mm": [
+   -1.800000000000003,
+   -59.975132690765875,
+   179.95248679431668
+  ],
+  "tip_upper_p03_mm": [
+   25.38785901284324,
+   -20.4,
+   187.99095699955572
+  ]
+ },
+ "standing_config_static_feasibility": {
+  "ok": true,
+  "com_ref_pose_mm": [
+   -1.17,
+   -1.81,
+   46.56
+  ],
+  "min_margin_mm": 11.494629393414547,
+  "worst_pose_deg": [
+   79.99999999999999,
+   0.0
+  ],
+  "worst_com_mm": [
+   -1.17,
+   -14.51,
+   33.01
+  ],
+  "note": "COM projection inside 72x52 mm base for every commanded pose in +-90 x +-90 deg (19x19 grid)"
+ },
+ "self_collision_sweep": {
+  "ok": true,
+  "free_lower_deg": [
+   -108,
+   104
+  ],
+  "free_upper_deg": [
+   -146,
+   144
+  ],
+  "note": "40 CoACD hulls + servo boxes, all body pairs; +-90x+-90 grid collision-free; hard limit +-100 deg"
+ },
+ "actuator_step_response_upper": {
+  "ok": true,
+  "time_to_90pct_s": 0.14,
+  "peak_speed_deg_s": 546.5105376833468,
+  "final_deg": 60.653630282654824,
+  "no_load_speed_deg_s": 550,
+  "expected": "~0.11 s per 60 deg at no load + 20 ms latency"
+ },
+ "actuator_step_response_lower": {
+  "ok": true,
+  "final_deg": 59.41104811790025,
+  "time_to_55deg_s": 0.14
+ },
+ "actuator_torque_bound": {
+  "ok": true,
+  "max_abs_tau": 0.06616227775145807
+ },
+ "lower_servo_gravity_margin_upright": {
+  "ok": true,
+  "worst_gravity_torque_Nm": 0.014259597194037287,
+  "peak_torque_range": [
+   0.12,
+   0.19
+  ],
+  "note": "static gravity load on the lower servo, robot upright, any arm pose"
+ },
+ "actuator_torque_limit_hold_vs_fail": {
+  "ok": true,
+  "predicted_100g_deg": 94.90098192168114,
+  "load_100g": {
+   "final_deg": 94.90567189348873,
+   "horizontal_demand_Nm": 0.09401742882139767
+  },
+  "load_200g": {
+   "final_deg": 100.03760907894839,
+   "horizontal_demand_Nm": 0.18426942882139768
+  },
+  "note": "chassis clamped; command 90 deg for 1 s; peak 0.17 N m; 200 g case must fall to the hard stop (100 deg)"
+ },
+ "imu_orientation": {
+  "ok": true,
+  "acc_upright_rest": [
+   0.0008152649970725179,
+   -0.0017902798717841506,
+   9.8100004196167
+  ],
+  "gyro_spin_z": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "gyro_spin_x": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "note": "IMU frame ASSUMED aligned with chassis frame (x long 72 mm side, z up through lid); upright rest reads +g on z"
+ },
+ "hold_upright_10s_nominal": {
+  "ok": true,
+  "stable_steps_of_500": [
+   497.0,
+   497.0,
+   498.0,
+   498.0,
+   496.0,
+   498.0,
+   496.0,
+   497.0
+  ],
+  "max_selfcol_steps": 0.0
+ },
+ "hold_upright_10s_robust_worst": {
+  "ok": true,
+  "stable_steps_of_500": [
+   497.0,
+   497.0,
+   498.0,
+   498.0,
+   496.0,
+   498.0,
+   496.0,
+   497.0
+  ],
+  "max_selfcol_steps": 0.0
+ },
+ "gpu_random_action_stability": {
+  "ok": true,
+  "steps": 1024000,
+  "nonfinite_or_blowup": 0,
+  "max_abs_qvel": 30.81229591369629,
+  "episodes_reset": 5120,
+  "min_clearance_after_reset_mm": 2.0016469061374664,
+  "wall_s": 5.790168762207031
+ },
+ "reset_clearance": {
+  "ok": true,
+  "min_lowest_point_mm": 2.0016469061374664
+ },
+ "passive_energy_non_increasing": {
+  "ok": true,
+  "max_energy_growth_J": 0.0
+ },
+ "cpu_vs_gpu_trajectory": {
+  "ok": true,
+  "joint_err_deg_median_at": [
+   0.0,
+   1.0245283192489296e-05,
+   3.329716855660081e-05,
+   4.670408452511765e-05,
+   0.05189919099211693
+  ],
+  "root_err_mm_median_at": [
+   9.199584383168258e-08,
+   6.009225398884155e-05,
+   0.0008797639166004956,
+   0.01284506544470787,
+   1.358863353729248
+  ],
+  "orient_err_deg_median_at": [
+   0.0,
+   0.013988226652145386,
+   0.0,
+   0.03956468030810356,
+   1.5353699922561646
+  ],
+  "at_steps": [
+   1,
+   10,
+   25,
+   50,
+   100
+  ],
+  "note": "contact-rich chaotic dynamics: divergence growth over seconds is expected; short-horizon agreement checked"
+ },
+ "ALL_PASS": true
+}

@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "note": "cable series S1 (S=supported, U=unsupported); lower-only baseline",
+    "fw": {
+      "label": "app0",
+      "version": "0.1.0+2e37921",
+      "date": "Dec 10 2026 12:14:16"
+    },
+    "policy": {
+      "loaded": true,
+      "name": "ft4_s0_q8",
+      "version": 1,
+      "sha256": "1b0f70aa4b4c5f9690e902c69e5a4a0ed751166ab5701ba55f591f0d100e2fcf",
+      "contract_id": 2,
+      "dims": [
+        24,
+        64,
+        64,
+        2
+      ],
+      "hidden_act": 2,
+      "output_act": 0,
+      "control_hz": 50,
+      "params": 5890,
+      "bytes": 13744,
+      "created_unix": 1796489571,
+      "selftest_n": 64,
+      "selftest_max_err": 0,
+      "selftest_ok": true,
+      "validated": true,
+      "act_scale": [
+        1.5708,
+        1.5708
+      ],
+      "act_offset": [
+        0.0,
+        0.0
+      ]
+    },
+    "config": {
+      "imu_backend": "mpu6050",
+      "servo_backend": "pwm",
+      "i2c_sda": 6,
+      "i2c_scl": 7,
+      "imu_addr": 104,
+      "i2c_hz": 400000,
+      "pwm_hz": 50,
+      "servo_vsense_pin": -1,
+      "servo": [
+        {
+          "pin": 4,
+          "neutral_us": 1500,
+          "us_per_rad": 662,
+          "dir": 1,
+          "min_us": 500,
+          "max_us": 2500,
+          "calibrated": true,
+          "min_rad": -1.51,
+          "max_rad": 1.4,
+          "max_rate": 20,
+          "hold_rad": 0
+        },
+        {
+          "pin": 3,
+          "neutral_us": 1350,
+          "us_per_rad": 640,
+          "dir": 1,
+          "min_us": 500,
+          "max_us": 2500,
+          "calibrated": true,
+          "min_rad": -0.01,
+          "max_rad": 0.01,
+          "max_rate": 20,
+          "hold_rad": 0
+        }
+      ],
+      "calib_min_us": 1300,
+      "calib_max_us": 1700,
+      "calib_rate_us_s": 200,
+      "imu": {
+        "gyro_bias": [
+          -0.1194,
+          0.0003,
+          -0.0047
+        ],
+        "acc_bias": [
+          0.328,
+          -0.095,
+          2.086
+        ],
+        "axis_map": [
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "calibrated": true,
+        "source": "mpu6050"
+      },
+      "imu_timeout_ms": 50,
+      "imu_frozen_n": 50,
+      "control_hz": 50,
+      "deadline_miss_limit": 5,
+      "comm_timeout_ms": 1000,
+      "comm_loss_action": "disarm",
+      "tilt_limit_deg": 0,
+      "fault_response": "limp",
+      "selfright": {
+        "upright_deg": 15,
+        "still_rad_s": 0.5,
+        "standing_hold_s": 1,
+        "attempt_timeout_s": 6,
+        "max_attempts": 1
+      },
+      "hw_checklist_ack": true,
+      "record_kb": 64,
+      "telemetry_hz": 20,
+      "hostname": "standup"
+    },
+    "boots": 31,
+    "pre_roll": -1.6288,
+    "pre_pitch": -0.0273
+  },
+  "summary": {
+    "end_reason": "standing held 5 s",
+    "frames": 172,
+    "duration_s": 8.7,
+    "stood": true,
+    "first_standing_s": 2.99,
+    "attempts": 1,
+    "faults_after": "",
+    "state_after": "DISARMED",
+    "boots_before": 31,
+    "boots_after": 31,
+    "min_loop_hz": 50.0,
+    "overruns": [
+      5,
+      5
+    ],
+    "imu_err": [
+      0,
+      0
+    ],
+    "max_abs_roll_pitch_rad": 1.6378,
+    "firmware_log": "run_0020.bin",
+    "pre_roll": -1.629,
+    "pre_pitch": -0.027,
+    "peak_roll_rate_rad_s": 5.0,
+    "peak_roll_rad": 0.014,
+    "hold_s": 5.71,
+    "hold_max_tilt_deg": 1.1,
+    "hold_tilt_std_deg": 0.04,
+    "hold_dropouts": 0
+  }
+}

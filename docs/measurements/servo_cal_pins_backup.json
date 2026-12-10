@@ -1,0 +1,20 @@
+{
+ "servo_pins": [
+  4,
+  3
+ ],
+ "neutral_us": [
+  1500,
+  1500
+ ],
+ "calib_window": [
+  1300,
+  1700
+ ],
+ "saved": "2026-12-10 00:27:06",
+ "as_built_note": "2026-12-10: servo connectors physically swapped vs design: GPIO4 drives the UPPER servo, GPIO3 the LOWER (verified by jog test). Restore target: servo[0](lower)=3, servo[1](upper)=4.",
+ "restore_pins": [
+  3,
+  4
+ ]
+}
