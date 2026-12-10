@@ -129,7 +129,7 @@ details: [docs/TRAINING.md](docs/TRAINING.md).
 ## Hardware
 
 <p align="center">
-<img src="docs/media/hero.png" alt="standup-rl robot" width="49%">
+<img src="docs/media/cad/teaser_render_standing.png" alt="CAD render of the assembled robot" width="49%">
 <img src="assets/photos/02-electronics-board-assembly.webp" alt="Electronics board" width="49%">
 </p>
 <p align="center"><sub><i>Right: the hand-soldered perfboard with the ESP32-C3 SuperMini (top left), MPU-6050 (lower left) and USB-C power breakout (right edge), unedited photograph. Build photographs: <a href="docs/BUILD.md#assembly">BUILD</a>.</i></sub></p>

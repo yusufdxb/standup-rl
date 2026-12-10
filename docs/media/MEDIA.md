@@ -13,7 +13,6 @@ Style: white or light neutral backgrounds, Helvetica/DejaVu Sans. One resolution
 | `teaser_720p_silent.mp4` | Teaser, 60 s, 1280x720 H.264, no audio | owner presentation video `SELF_STANDING_RL_teaser_backup.mp4` (1920x1080, 74 MB, sha256 of the original not published; audio track of unknown origin removed) | `ffmpeg -i SELF_STANDING_RL_teaser_backup.mp4 -an -map_metadata -1 -vf scale=1280:720 -c:v libx264 -preset slow -crf 26 -pix_fmt yuv420p -movflags +faststart docs/media/teaser_720p_silent.mp4` |
 | `teaser_preview.gif` | Looping preview, first 6 s, 960 px, 12 fps | same video | `ffmpeg -t 6 -i SELF_STANDING_RL_teaser_backup.mp4 -an -vf "fps=12,scale=960:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=128:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=4" -loop 0 docs/media/teaser_preview.gif` |
 | `cad/teaser_render_standing.png`, `teaser_render_assembly.png`, `teaser_render_exploded.png` | CAD render stills (presentation renders, not photographs) | teaser video at 2.5 s, 20.5 s, 53.5 s | `ffmpeg -ss 2.5 -i <teaser> -frames:v 1 docs/media/cad/teaser_render_standing.png` (20.5 s assembly, 53.5 s exploded) |
-| `hero.png` | presentation image of the assembled robot; not used as experimental evidence. sha256 `3448f1c584c647eccec664f3734589778485403266e59b29b140880cc9913725`, copied unchanged | owner-supplied | none |
 | `twin/C2_fall.png`, `C2_recovery.png`, `C2_standing.png` | Twin UI, trial replay of session C2, fall 7 of 15, at trial times 33.25 s, 33.55 s, 35.66 s | `records/trials/20261210_140128` | `twin/.venv/bin/python tools/media/capture_twin.py C2 docs/media/twin --fall 7 --fall-offset 0.05 --recovery-offset 0.35` |
 | `twin/J1_standing.png` | Twin UI, trial J1 standing, trial time 3.36 s (joints at commanded limits) | `records/trials/20261210_130839` | `twin/.venv/bin/python tools/media/capture_twin.py J1 docs/media/twin` (keep `J1_standing.png`) |
 | `twin_replay_C2_session_x10.mp4` | **Twin replay** of C2, 300 s at 10x (not camera footage) | `records/trials/20261210_140128` | `twin/.venv/bin/python twin/export_video.py C2 docs/media/twin_replay_C2_session_x10.mp4 --speed 10 --win 30` |
@@ -32,4 +31,4 @@ Notes:
   training-workspace copy; the only videos there are the teaser and simulation renders).
 - Figures `docs/figures/fig1` to `fig8`: `analysis/make_figures.py` (see `docs/figures/FIGURES.md`).
 - Photographs, drawings and slicer screenshots in `assets/` are the owner's original files (`assets/SHA256SUMS`).
-  Evidence figures and the build guide use only these original photographs; `hero.png` is a presentation image.
+  No AI-generated imagery is included; the CAD stills are Blender renders of the repository meshes from the teaser build.
