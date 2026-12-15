@@ -41,23 +41,22 @@ is assumed.
 | Servo vendor | MG90S-class metal-gear micro servos, recorded in the design notes as "Miuzei MS60, MG90S class" | `docs/ASSUMPTIONS.md` | unconfirmed (the "MS60" model name could not be found in the vendor's listings) |
 | USB-C cable | a flexible USB-C cable was used for all reported results; a stiffer one failed | cable series in `docs/EXPERIMENTS.md` | product and length unconfirmed |
 | 5 V supply rating | "5 V 3 A" as stated by the builder | builder statement only; no label photo or measurement | unconfirmed |
-| 3MF is the exact printed revision | `hardware/print/Standup_C3_R3d_X2D_Black_PLA.3mf` is the latest print project in the builder's files; its sliced weight is 56.71 g, and the printed parts weighed on 2026-12-05 total about 55.9 g (29.0 + 12.6 + 4.7 + 9.6 g); the weighing predates the file date, so it may refer to an earlier print of the same parts | 3MF metadata, `docs/ASSUMPTIONS.md` | unconfirmed (weights consistent) |
+| Print file is the exact printed revision | `hardware/print/standup_c3_r3d_all_parts.stl` comes from the latest print project in the builder's files; its sliced weight is 56.71 g, and the printed parts weighed on 2026-12-05 total about 55.9 g (29.0 + 12.6 + 4.7 + 9.6 g); the weighing predates the file date, so it may refer to an earlier print of the same parts | print project metadata, `docs/ASSUMPTIONS.md` | unconfirmed (weights consistent) |
 
 ## Printed parts
 
-| Part | Print file (mm) | Weighed printed mass | Implied fill vs solid PLA |
+| Part | Plate position in the print STL | Weighed printed mass | Implied fill vs solid PLA |
 |---|---|---|---|
-| Body (base) | `hardware/print/stl/Standup_C3_R3_body.stl` | 29.0 g | about 95% |
-| Lid (carries the lower servo) | `hardware/print/stl/Standup_C3_R3_lid.stl` | 12.6 g (26 g with lower servo) | about 83% |
-| Middle link, revision R3d | `hardware/print/stl/Standup_C3_R3d_mid_link.stl` | about 4.7 g | about 72% |
-| Arm | `hardware/print/stl/Standup_C3_R3_arm.stl` | 9.6 g (23 g with upper servo) | about 81% |
+| Body (base) | back left | 29.0 g | about 95% |
+| Lid (carries the lower servo) | centre left | 12.6 g (26 g with lower servo) | about 83% |
+| Middle link, revision R3d | front left (supports) | about 4.7 g | about 72% |
+| Arm | right | 9.6 g (23 g with upper servo) | about 81% |
 
-Masses are from `docs/ASSUMPTIONS.md` (owner weighing). All four parts, with their print settings, are in the
-Bambu Studio project `hardware/print/Standup_C3_R3d_X2D_Black_PLA.3mf`; the STL files above are exported from it
-in millimeters and print orientation ([hardware/README.md](../hardware/README.md)). The meshes in
+Masses are from `docs/ASSUMPTIONS.md` (owner weighing). All four parts are in one file,
+`hardware/print/standup_c3_r3d_all_parts.stl`, in millimeters, print orientation and plate layout ([hardware/README.md](../hardware/README.md)). The meshes in
 `model/source_r3d/meshes/` are the same parts for simulation (meters, body frames); do not print those.
 
-**Print settings** (from the 3MF project; see [hardware/README.md](../hardware/README.md) for the full list):
+**Print settings** (from the owner's print project; see [hardware/README.md](../hardware/README.md) for the full list):
 Bambu Lab X2D, 0.4 mm nozzle, Generic PLA, "0.16mm Standard @BBL X2D" with 5 walls, 25% gyroid infill, top/bottom
 6/4 layers, first layer 0.2 mm, supports on the build plate for the middle link only, no prime tower. Slicer
 estimate 56.71 g and 2 h 40 min for all four parts. The owner has not confirmed that this exact project printed the

@@ -134,7 +134,7 @@ details: [docs/TRAINING.md](docs/TRAINING.md).
 </p>
 <p align="center"><sub><i>Right: the hand-soldered perfboard with the ESP32-C3 SuperMini (top left), MPU-6050 (lower left) and USB-C power breakout (right edge), unedited photograph. Build photographs: <a href="docs/BUILD.md#assembly">BUILD</a>.</i></sub></p>
 
-- **Parts:** four PLA parts (print project and STL in [hardware/](hardware/README.md)), two MG90S-class servos,
+- **Parts:** four PLA parts (one print-ready STL in [hardware/](hardware/README.md)), two MG90S-class servos,
   an ESP32-C3 SuperMini, an MPU-6050 breakout, a USB-C power breakout on a perfboard. Bill of materials, assembly
   photographs and unconfirmed specifications: [BUILD](docs/BUILD.md).
 - **Wiring:** lower servo GPIO4, upper servo GPIO3, MPU-6050 on I2C (SDA GPIO6, SCL GPIO7, 0x68, 3.3 V). Servos and
@@ -179,7 +179,7 @@ stochastic; the exact artifacts are verified by checksum and by re-export.
 
 | Path | Contents |
 |---|---|
-| [`hardware/`](hardware/README.md) | Print project (Bambu Studio 3MF with settings) and print STL of all four parts |
+| [`hardware/`](hardware/README.md) | One print-ready STL with all four parts, and print settings |
 | [`model/`](model/README.md) | CAD-derived MuJoCo model, collision hulls, generated training and evaluation models |
 | [`src/`](src/) | Simulation and RL: environment, CPU and GPU backends, PPO, evaluation, export |
 | [`export/ft4_s0/`](export/ft4_s0/), [`baseline/frozen_20261205/`](baseline/frozen_20261205/) | Deployed policy (actor, SPOL files, C export, test vectors); frozen first-generation policy |
