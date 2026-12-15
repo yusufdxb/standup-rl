@@ -114,6 +114,9 @@ model with 40 convex hulls.
 <img src="docs/media/sim/training_milestones.png" alt="Training milestones" width="100%">
 <p align="center"><sub><i>Environment steps at which training success first reached 50, 80, 90 and 95% in the first training campaign (recorded summaries; full learning curves are not available).</i></sub></p>
 
+<p align="center"><a href="docs/media/twin_vs_sim_J1.mp4"><img src="docs/media/twin_vs_sim_J1.gif" alt="Twin replay of trial J1 next to the simulation from the same start pose" width="100%"></a></p>
+<p align="center"><sub><i>Trial J1, real time. Left: twin replay of the recorded telemetry (not camera footage). Right: closed-loop MuJoCo simulation of the same policy from the same measured start pose (on its side) and joint limits. The robot is upright at 0.4 s in one throw; the simulation falls back several times and is upright at 3.8 s. The joint angles at policy start were commanded, not measured, and the simulated outcome is sensitive to them.</i></sub></p>
+
 Simulated versus real recovery times for the fixed poses: [fig6](docs/figures/fig6_sim_vs_real.png). Training
 details: [docs/TRAINING.md](docs/TRAINING.md).
 
