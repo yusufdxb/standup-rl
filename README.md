@@ -15,15 +15,18 @@ inference). It reads only the IMU; the hobby servos have no position feedback, a
 cloud service is in the control loop. This repository holds everything needed to build the robot, run the
 simulation, deploy the pretrained policy, retrain it and repeat the physical experiments.
 
-All physical results were obtained with one validated system: firmware 0.1.0+d3eb2bd, policy ft4_s0_q8
-(sha256 1b0f70aa...) and the calibration in `releases/v1.0-continuous-recovery/`.
+All physical results are from 2026-12-10 with one policy, ft4_s0_q8 (sha256 1b0f70aa...), on two firmware builds: the
+fixed-pose and earlier trials ran 0.1.0+2e37921; session C2 and the campaign ran 0.1.0+d3eb2bd, the build archived in
+`releases/v1.0-continuous-recovery/`. Between them only the supervisor and the on-board log changed, not the policy or
+its inputs ([details](docs/EXPERIMENTS.md#firmware-used)). The fixed-pose series was not repeated on d3eb2bd.
 
 ## Key results
 
 | Experiment (physical robot, 2026-12-10) | Result |
 |---|---|
 | Continuous session C2: armed once, 15 falls by hand in 300 s | 15/15 recovered on the first attempt; median time to upright 0.50 s, to standing latch 1.66 s |
-| Fixed start poses (side-on, lower horn up, lower horn down) | 5/5 each (two discarded L trials with recorded reasons) |
+| Fixed start poses (side-on, lower horn up, lower horn down) | 5/5 each; lower horn up excludes two discarded trials, one of them a failure |
+| Trials before those series: stiff cable, or start pose not gated | 5/10 stood ([table](#earlier-and-failed-trials)) |
 | Campaign: random-direction falls by hand | 49/50 stood; 1 interrupted by a power reset |
 | Campaign: hand-placed "inverted" starts | 10/10 stood (only 2 actually landed inverted) |
 | Campaign: non-neutral initial joints | 6/6 valid starts stood, 2/6 sustained a 5 s hold |
@@ -57,7 +60,22 @@ and returned both joints to neutral.
 0.38 to 0.40 s); lower horn up 5/5 valid (post-arm orientation gated; L2 and L3 discarded with recorded reasons);
 lower horn down D1 to D5 5/5 (0.44 to 0.48 s); lower joint only with a flexible cable F1 to F5 5/5.
 
-**Validation campaign** on the same frozen baseline ([docs/CAMPAIGN_RESULTS.md](docs/CAMPAIGN_RESULTS.md), raw
+<a id="earlier-and-failed-trials"></a>**Earlier and failed trials** (firmware 2e37921, same policy; counts from the trial records, listed in
+[FIGURES.md](docs/figures/FIGURES.md) under fig2):
+
+| Trials | Condition | Stood |
+|---|---|---|
+| T1 to T4 | first attempts, side-on, stiff cable; limits changed between trials | 1/4 |
+| S1, S2 | side-on, stiff cable supported by hand | 2/2 |
+| U1, U2 | side-on, stiff cable unsupported | 1/2 |
+| H1, H2 | lower horn up, start pose not gated after arming | 1/2 |
+| L2 | lower horn up; recorded as stood, then discarded because the robot fell off the table | not counted |
+| L3 | lower horn up; stalled about 66 deg from upright and timed out; discarded because the operator reported causing it | not counted |
+
+L3 stalled in the same way as H1, and the log cannot confirm the operator's explanation. Counting L3 as a failure, the
+gated lower-horn-up result is 5/6.
+
+**Validation campaign** on firmware d3eb2bd ([docs/CAMPAIGN_RESULTS.md](docs/CAMPAIGN_RESULTS.md), raw
 data in `records/campaign/`): random-direction falls 49/50 stood (39 on the first attempt, 10 on the second; 23 of
 the 50 landed inverted, peak tilt 172 deg; time to upright median 0.80 s, standing latch median 2.3 s, max 10.0 s);
 hand-placed "inverted" starts 10/10 stood, but only 2 landed inverted; non-neutral initial joints 6/6 valid

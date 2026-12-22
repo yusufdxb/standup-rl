@@ -8,7 +8,9 @@ fails if a tracked file is not listed. Regenerate it after any change with:
 git ls-files | grep -v '^RELEASE_MANIFEST.sha256$' | tr '\n' '\0' | xargs -0 shasum -a 256 > RELEASE_MANIFEST.sha256
 ```
 
-## Validated system (what the physical results were obtained with)
+## Validated system (session C2 and the validation campaign)
+
+The earlier fixed-pose trials used the same policy on firmware 0.1.0+2e37921 ([EXPERIMENTS](EXPERIMENTS.md#firmware-used)).
 
 Tag `v1.0-continuous-recovery` in the private repository (commit a0fca47). Files and sha256 in
 `releases/v1.0-continuous-recovery/manifest.json`:

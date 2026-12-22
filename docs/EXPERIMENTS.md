@@ -6,12 +6,31 @@ are regenerated from the raw files by `analysis/make_figures.py` (output: `docs/
 
 ## Setup
 
-- One robot (as in [BUILD](BUILD.md)), firmware 0.1.0+d3eb2bd, policy ft4_s0_q8 (sha256 1b0f70aa...),
-  configuration `releases/v1.0-continuous-recovery/robot_config_live.json`.
+- One robot (as in [BUILD](BUILD.md)), policy ft4_s0_q8 (sha256 1b0f70aa...) in every trial, two firmware builds
+  ([below](#firmware-used)). Each `summary.json` records the firmware, policy and full configuration of its trial;
+  `releases/v1.0-continuous-recovery/robot_config_live.json` is the configuration archived after C2.
 - Flat table surface; surface material not recorded.
 - Tethered by a flexible USB-C cable from a 5 V 3 A supply (except the cable series, which compares cables).
 - Host: a laptop on the same Wi-Fi network running `robot/scripts/trial.py` (heartbeat, telemetry capture).
   The policy runs on the robot; the host does not compute any control output.
+
+## Firmware used
+
+| Firmware (`meta.fw.version`) | Trials |
+|---|---|
+| 0.1.0+2e37921 | T1 to T4, S, U, F, J, H, L, D and the probes |
+| 0.1.0+d3eb2bd | C2 and the validation campaign |
+
+Two firmware commits separate them (private history; the d3eb2bd sources are in `firmware/`):
+
+- be57aa7: the supervisor judges "upright" from the measured gravity vector instead of the roll/pitch filter, which
+  lags about 1 s; the on-board log keeps the most recent samples instead of stopping when full.
+- d3eb2bd: a fall must last `fall_confirm_s` (0.1 s) before standing ends, and while standing the joints can return to
+  neutral at `neutral_rate` (off by default, 2 rad/s in `continuous.json`).
+
+The policy, its observations and the mapping from action to joint target did not change. The firmware latch that ended
+the 2e37921 trials used the lagging filter; the reported times are recomputed from the gravity vector for all trials.
+The J, L and D series were not repeated on d3eb2bd.
 
 ## Trial types
 
@@ -51,7 +70,9 @@ it always disarms.
 
 **Discarded trials** keep their data and carry a `discarded` reason in the index: L2 (robot fell off the
 table), L3 (operator error, reported by the operator). Validity was decided by the operator at the time and
-recorded before analysis.
+recorded before analysis. L3 is also a recorded failure: tilt stayed near 66 deg from about 1 to 4.5 s with both joint
+commands at their limits, as in H1, and the 6 s attempt timed out. "Discarded" states the operator's cause, "stalled"
+what the log shows; the log cannot confirm the cause. Counting L3, the gated lower-horn-up result is 5/6.
 
 ## Success criteria and metrics
 
