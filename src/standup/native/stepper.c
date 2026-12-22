@@ -6,7 +6,11 @@
  * The backlash dead-time model is the one in backend_gpu.py servo_kernel (off when beta = 0). */
 #include <math.h>
 #include <string.h>
+#ifdef _OPENMP
 #include <omp.h>
+#else /* compiler without OpenMP (Apple clang): one thread */
+static int omp_get_thread_num(void) { return 0; }
+#endif
 #include <mujoco/mujoco.h>
 
 #define NQ 9

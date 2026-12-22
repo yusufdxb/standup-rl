@@ -114,8 +114,8 @@ Follow-up idea, not tested: [a hybrid of both controllers](HYBRID_PROPOSAL.md).
 
 ## Reproduce
 
-Linux, Python 3.12 environment from [QUICKSTART](QUICKSTART.md), and gcc with OpenMP: the native stepper
-(`src/standup/backend_native.py`) is compiled on first use and is bit-identical to the Python reference backend
+Linux, Python 3.12 environment from [QUICKSTART](QUICKSTART.md), and gcc: the native stepper
+(`src/standup/backend_native.py`) is compiled on first use (single-threaded if the compiler has no OpenMP; not tested on macOS) and is bit-identical to the Python reference backend
 (`tests/test_native_backend.py`). Results are deterministic for a given platform and library versions.
 
 ```sh

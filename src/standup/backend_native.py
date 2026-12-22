@@ -1,6 +1,6 @@
 """Multithreaded C version of CpuBackend (same models, same servo law, bit-identical; about 10x faster per thread).
 
-Needs gcc with OpenMP; the shared library is compiled on first use against the MuJoCo headers and library of the
+Needs a C compiler, with OpenMP for more than one thread (tested with gcc on Linux only); the shared library is compiled on first use against the MuJoCo headers and library of the
 installed `mujoco` wheel. Two extras that are off by default and only used by the controller comparison:
 `cal_gain` / `cal_off` map the commanded joint angle to the angle the servo is really driven to (calibration error),
 and `com_shift` displaces the chassis centre of mass.
@@ -34,8 +34,10 @@ def _build():
     if not out.exists():
         tmp = cache / f"{out.name}.{os.getpid()}"
         # -ffp-contract=off: no fused multiply-add, so the servo law rounds exactly like numpy
-        subprocess.run([os.environ.get("CC", "gcc"), "-O2", "-ffp-contract=off", "-fopenmp", "-fPIC", "-shared",
-                        f"-I{mj / 'include'}", str(SRC), "-o", str(tmp), lib, f"-Wl,-rpath,{mj}", "-lm"], check=True)
+        cmd = [os.environ.get("CC", "gcc"), "-O2", "-ffp-contract=off", "-fPIC", "-shared", f"-I{mj / 'include'}",
+               str(SRC), "-o", str(tmp), lib, f"-Wl,-rpath,{mj}", "-lm"]
+        if subprocess.run(cmd + ["-fopenmp"], capture_output=True).returncode != 0:
+            subprocess.run(cmd, check=True)      # no OpenMP: same results, single thread
         os.replace(tmp, out)
     return ctypes.CDLL(str(out))
 
