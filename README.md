@@ -27,7 +27,7 @@ All physical results were obtained with one validated system: firmware 0.1.0+d3e
 | Campaign: random-direction falls by hand | 49/50 stood; 1 interrupted by a power reset |
 | Campaign: hand-placed "inverted" starts | 10/10 stood (only 2 actually landed inverted) |
 | Campaign: non-neutral initial joints | 6/6 valid starts stood, 2/6 sustained a 5 s hold |
-| Simulation, held-out sets (200 episodes each) | 99 to 100% on all ten sets |
+| Simulation only, held-out sets (200 episodes each, full +-90 deg joint travel) | 99 to 100% on all ten sets; lower with the robot's calibrated joint limits ([comparison](docs/BASELINE_COMPARISON.md)) |
 
 "Stood" means the firmware standing latch was reached (gravity-vector tilt below 15 deg and still for 1 s);
 "sustained" means standing was then held for 5 s. These are results from one robot, one operator and one
@@ -75,7 +75,8 @@ unpowered). The suspected cause is an intermittent USB-C power connection at the
 changes the outcome, and battery operation was not tested. No joint position feedback: joint angles are commands.
 Falls were produced by hand, so their direction and speed are not controlled, and sample sizes are small. The
 firmware's roll/pitch estimate lags about 1 s, so all metrics use the gravity vector (fig7). The simulation's
-nominal servo constants are assumed, not identified, and do not reproduce every physical stand timing (fig6).
+servo constants are assumed, not identified, and the simulator is not a validated model of this robot
+([known gaps](#simulation-and-known-gaps-to-the-robot)).
 
 ## Digital Twin
 
@@ -95,7 +96,7 @@ sideways while the chassis is upright ([J1 screenshot](docs/media/twin/J1_standi
 [C2 at 10x](docs/media/twin_replay_C2_session_x10.mp4), [J1 in real time](docs/media/twin_replay_J1_recovery_realtime.mp4).
 Details: [docs/TWIN.md](docs/TWIN.md).
 
-## Sim-to-Real
+## Simulation and known gaps to the robot
 
 The policy was trained with PPO on MuJoCo Warp (GPU) with domain randomization of servo strength, speed and
 latency, friction, masses, sensor noise, joint travel, backlash and cable force, and is evaluated on a CPU reference
@@ -114,11 +115,27 @@ model with 40 convex hulls.
 <img src="docs/media/sim/training_milestones.png" alt="Training milestones" width="100%">
 <p align="center"><sub><i>Environment steps at which training success first reached 50, 80, 90 and 95% in the first training campaign (recorded summaries; full learning curves are not available).</i></sub></p>
 
-<p align="center"><a href="docs/media/twin_vs_sim_J1.mp4"><img src="docs/media/twin_vs_sim_J1.gif" alt="Twin replay of trial J1 next to the simulation from the same start pose" width="100%"></a></p>
-<p align="center"><sub><i>Trial J1, real time. Left: twin replay of the recorded telemetry (not camera footage). Right: closed-loop MuJoCo simulation of the same policy from the same measured start pose (on its side) and joint limits. The robot is upright at 0.4 s in one throw; the simulation falls back several times and is upright at 3.8 s. The joint angles at policy start were commanded, not measured, and the simulated outcome is sensitive to them.</i></sub></p>
+<p align="center"><a href="docs/media/twin_vs_sim_J1.mp4"><img src="docs/media/twin_vs_sim_J1.gif" alt="Twin replay of trial J1 next to a simulation from the same start attitude" width="100%"></a></p>
+<p align="center"><sub><i>Trial J1, real time. Left: twin replay of the recorded telemetry (not camera footage). Right: closed-loop MuJoCo simulation of the same policy from the same measured start attitude (on its side) and joint limits, with the joints assumed at neutral. The robot is upright at 0.4 s in one throw; the simulation falls back several times and is upright at 3.8 s. This is not the same start state: the servos were armed less than 0.1 s before the policy started, so the real joint angles are unknown, and the simulated outcome depends strongly on them.</i></sub></p>
 
-Simulated versus real recovery times for the fixed poses: [fig6](docs/figures/fig6_sim_vs_real.png). Training
-details: [docs/TRAINING.md](docs/TRAINING.md).
+**The simulator does not reproduce the robot in at least three known ways:** the start joint angles of the side-on
+trials are unknown; the simulated robot rests 20 to 24 deg away from the attitudes recorded in the other two start poses;
+and the robot starts to move later than the simulation does at its nominal 20 ms latency (the recordings fit a
+delay above 35 ms, upper end untested). Simulated and recorded recovery times also differ ([fig6](docs/figures/fig6_sim_vs_real.png)). Simulated results
+in this repository are therefore not predictions for the robot. Planned experiments to close the gaps:
+[servo identification](docs/SERVO_SYSID.md), [independent validation](docs/MODEL_VALIDATION.md). Training details:
+[docs/TRAINING.md](docs/TRAINING.md).
+
+## Was reinforcement learning needed? (simulation only)
+
+A scripted controller with the same sensors, rate and joint limits was tuned on about 1.1 million simulated episodes and compared
+with the exact deployed policy on held-out seeds. In this unvalidated simulator, over its registered mix of randomized starts, the deployed policy recovers more
+often than this one tuned script (92.3% against 84.5%, paired difference 7.8 points [5.3, 10.2]), entirely because of
+-Y-up starts. From the other simulated resting
+faces the script is level or better, but not from the recorded lower-horn-up attitude, nor with calibration errors, and a
+different start mix or actuator delay can change the ranking. The protocol was registered in local git before scoring (private
+history, no outside timestamp). The script has not run on the robot, and these numbers do not predict what would happen
+there. Details, model gaps and the robot experiment needed: [BASELINE_COMPARISON](docs/BASELINE_COMPARISON.md).
 
 ## CAD renders
 
@@ -190,6 +207,7 @@ stochastic; the exact artifacts are verified by checksum and by re-export.
 | [`robot/`](robot/) | Host tools: `standup` CLI, deployment, calibration, trial and campaign runners, reports, tests |
 | [`twin/`](twin/README.md) | Read-only digital twin: live view, trial replay, video export |
 | [`records/`](records/) | Raw experimental data, campaign records, simulation sweep logs |
+| [`tests/`](tests/), [`results/`](results/) | Tests of the simulator code and tools; result files of the controller comparison and ablation |
 | [`analysis/`](analysis/make_figures.py) | Regenerates every figure in `docs/figures/` from the raw records |
 | [`assets/`](assets/) | Photographs, perfboard drawings, schematic, slicer screenshots |
 | [`releases/v1.0-continuous-recovery/`](releases/v1.0-continuous-recovery/) | Policy, live configuration and manifest of the validated system; public firmware rebuild |
@@ -200,7 +218,7 @@ stochastic; the exact artifacts are verified by checksum and by re-export.
 
 [QUICKSTART](docs/QUICKSTART.md) · [BUILD](docs/BUILD.md) · [ELECTRONICS](docs/ELECTRONICS.md) ·
 [FIRMWARE](docs/FIRMWARE.md) · [TRAINING](docs/TRAINING.md) · [EXPERIMENTS](docs/EXPERIMENTS.md) ·
-[CAMPAIGN_RESULTS](docs/CAMPAIGN_RESULTS.md) · [TWIN](docs/TWIN.md) · [TROUBLESHOOTING](docs/TROUBLESHOOTING.md) ·
+[CAMPAIGN_RESULTS](docs/CAMPAIGN_RESULTS.md) · [BASELINE_COMPARISON](docs/BASELINE_COMPARISON.md) · [TWIN](docs/TWIN.md) · [TROUBLESHOOTING](docs/TROUBLESHOOTING.md) ·
 [REPRODUCIBILITY_CHECK](docs/REPRODUCIBILITY_CHECK.md) · [RELEASE_MANIFEST](docs/RELEASE_MANIFEST.md) ·
 [media sources](docs/media/MEDIA.md)
 

@@ -1,0 +1,383 @@
+{
+ "kind": "simulated",
+ "arm": "half",
+ "seed": 2,
+ "steps": 30031872,
+ "n_envs": 2048,
+ "wall_s": 1168,
+ "nonfinite_resets": 0,
+ "curve": [
+  {
+   "steps": 491520,
+   "train_success": 0.0,
+   "step_reward": 0.5523,
+   "wall_s": 20
+  },
+  {
+   "steps": 983040,
+   "train_success": 0.0,
+   "step_reward": 1.0887,
+   "wall_s": 43
+  },
+  {
+   "steps": 1474560,
+   "train_success": 0.0,
+   "step_reward": 1.4164,
+   "wall_s": 65
+  },
+  {
+   "steps": 1966080,
+   "train_success": 0.0,
+   "step_reward": 1.8526,
+   "wall_s": 89
+  },
+  {
+   "steps": 2457600,
+   "train_success": 0.0,
+   "step_reward": 2.2879,
+   "wall_s": 111
+  },
+  {
+   "steps": 2949120,
+   "train_success": 0.0,
+   "step_reward": 2.8966,
+   "wall_s": 133
+  },
+  {
+   "steps": 3440640,
+   "train_success": 0.001,
+   "step_reward": 3.1595,
+   "wall_s": 156
+  },
+  {
+   "steps": 3932160,
+   "train_success": 0.063,
+   "step_reward": 3.218,
+   "wall_s": 176
+  },
+  {
+   "steps": 4423680,
+   "train_success": 0.2785,
+   "step_reward": 3.2847,
+   "wall_s": 196
+  },
+  {
+   "steps": 4915200,
+   "train_success": 0.504,
+   "step_reward": 3.2415,
+   "wall_s": 215
+  },
+  {
+   "steps": 5406720,
+   "train_success": 0.6665,
+   "step_reward": 3.1795,
+   "wall_s": 234
+  },
+  {
+   "steps": 5898240,
+   "train_success": 0.7045,
+   "step_reward": 3.2265,
+   "wall_s": 254
+  },
+  {
+   "steps": 6389760,
+   "train_success": 0.7135,
+   "step_reward": 3.2492,
+   "wall_s": 274
+  },
+  {
+   "steps": 6881280,
+   "train_success": 0.7065,
+   "step_reward": 3.4792,
+   "wall_s": 294
+  },
+  {
+   "steps": 7372800,
+   "train_success": 0.7065,
+   "step_reward": 3.3991,
+   "wall_s": 314
+  },
+  {
+   "steps": 7864320,
+   "train_success": 0.702,
+   "step_reward": 3.5028,
+   "wall_s": 334
+  },
+  {
+   "steps": 8355840,
+   "train_success": 0.7325,
+   "step_reward": 3.4946,
+   "wall_s": 354
+  },
+  {
+   "steps": 8847360,
+   "train_success": 0.7475,
+   "step_reward": 3.5664,
+   "wall_s": 374
+  },
+  {
+   "steps": 9338880,
+   "train_success": 0.7545,
+   "step_reward": 3.5832,
+   "wall_s": 393
+  },
+  {
+   "steps": 9830400,
+   "train_success": 0.759,
+   "step_reward": 3.6848,
+   "wall_s": 414
+  },
+  {
+   "steps": 10321920,
+   "train_success": 0.7705,
+   "step_reward": 3.7981,
+   "wall_s": 434
+  },
+  {
+   "steps": 10813440,
+   "train_success": 0.7865,
+   "step_reward": 3.9299,
+   "wall_s": 455
+  },
+  {
+   "steps": 11304960,
+   "train_success": 0.802,
+   "step_reward": 3.773,
+   "wall_s": 474
+  },
+  {
+   "steps": 11796480,
+   "train_success": 0.8185,
+   "step_reward": 3.7922,
+   "wall_s": 493
+  },
+  {
+   "steps": 12288000,
+   "train_success": 0.8395,
+   "step_reward": 3.8444,
+   "wall_s": 512
+  },
+  {
+   "steps": 12779520,
+   "train_success": 0.837,
+   "step_reward": 3.8489,
+   "wall_s": 532
+  },
+  {
+   "steps": 13271040,
+   "train_success": 0.827,
+   "step_reward": 3.8779,
+   "wall_s": 551
+  },
+  {
+   "steps": 13762560,
+   "train_success": 0.83,
+   "step_reward": 3.875,
+   "wall_s": 570
+  },
+  {
+   "steps": 14254080,
+   "train_success": 0.834,
+   "step_reward": 3.9689,
+   "wall_s": 589
+  },
+  {
+   "steps": 14745600,
+   "train_success": 0.8525,
+   "step_reward": 3.9351,
+   "wall_s": 609
+  },
+  {
+   "steps": 15237120,
+   "train_success": 0.853,
+   "step_reward": 3.9948,
+   "wall_s": 628
+  },
+  {
+   "steps": 15728640,
+   "train_success": 0.862,
+   "step_reward": 3.9155,
+   "wall_s": 646
+  },
+  {
+   "steps": 16220160,
+   "train_success": 0.861,
+   "step_reward": 4.0486,
+   "wall_s": 663
+  },
+  {
+   "steps": 16711680,
+   "train_success": 0.868,
+   "step_reward": 4.0207,
+   "wall_s": 682
+  },
+  {
+   "steps": 17203200,
+   "train_success": 0.878,
+   "step_reward": 3.9801,
+   "wall_s": 700
+  },
+  {
+   "steps": 17694720,
+   "train_success": 0.8905,
+   "step_reward": 4.0323,
+   "wall_s": 718
+  },
+  {
+   "steps": 18186240,
+   "train_success": 0.9015,
+   "step_reward": 4.0373,
+   "wall_s": 736
+  },
+  {
+   "steps": 18677760,
+   "train_success": 0.9095,
+   "step_reward": 4.0722,
+   "wall_s": 754
+  },
+  {
+   "steps": 19169280,
+   "train_success": 0.9195,
+   "step_reward": 4.3112,
+   "wall_s": 772
+  },
+  {
+   "steps": 19660800,
+   "train_success": 0.9245,
+   "step_reward": 4.1709,
+   "wall_s": 790
+  },
+  {
+   "steps": 20152320,
+   "train_success": 0.933,
+   "step_reward": 4.2034,
+   "wall_s": 808
+  },
+  {
+   "steps": 20643840,
+   "train_success": 0.936,
+   "step_reward": 4.1745,
+   "wall_s": 827
+  },
+  {
+   "steps": 21135360,
+   "train_success": 0.9555,
+   "step_reward": 4.1709,
+   "wall_s": 845
+  },
+  {
+   "steps": 21626880,
+   "train_success": 0.966,
+   "step_reward": 4.1621,
+   "wall_s": 863
+  },
+  {
+   "steps": 22118400,
+   "train_success": 0.9805,
+   "step_reward": 4.2493,
+   "wall_s": 881
+  },
+  {
+   "steps": 22609920,
+   "train_success": 0.9845,
+   "step_reward": 4.2802,
+   "wall_s": 900
+  },
+  {
+   "steps": 23101440,
+   "train_success": 0.987,
+   "step_reward": 4.3457,
+   "wall_s": 917
+  },
+  {
+   "steps": 23592960,
+   "train_success": 0.9865,
+   "step_reward": 4.1684,
+   "wall_s": 935
+  },
+  {
+   "steps": 24084480,
+   "train_success": 0.989,
+   "step_reward": 4.2764,
+   "wall_s": 952
+  },
+  {
+   "steps": 24576000,
+   "train_success": 0.991,
+   "step_reward": 4.2284,
+   "wall_s": 970
+  },
+  {
+   "steps": 25067520,
+   "train_success": 0.992,
+   "step_reward": 4.2353,
+   "wall_s": 988
+  },
+  {
+   "steps": 25559040,
+   "train_success": 0.992,
+   "step_reward": 4.2146,
+   "wall_s": 1006
+  },
+  {
+   "steps": 26050560,
+   "train_success": 0.994,
+   "step_reward": 4.1796,
+   "wall_s": 1024
+  },
+  {
+   "steps": 26542080,
+   "train_success": 0.995,
+   "step_reward": 4.2543,
+   "wall_s": 1041
+  },
+  {
+   "steps": 27033600,
+   "train_success": 0.996,
+   "step_reward": 4.2537,
+   "wall_s": 1059
+  },
+  {
+   "steps": 27525120,
+   "train_success": 0.9945,
+   "step_reward": 4.2779,
+   "wall_s": 1077
+  },
+  {
+   "steps": 28016640,
+   "train_success": 0.9965,
+   "step_reward": 4.182,
+   "wall_s": 1094
+  },
+  {
+   "steps": 28508160,
+   "train_success": 0.9955,
+   "step_reward": 4.2805,
+   "wall_s": 1112
+  },
+  {
+   "steps": 28999680,
+   "train_success": 0.9945,
+   "step_reward": 4.2149,
+   "wall_s": 1129
+  },
+  {
+   "steps": 29491200,
+   "train_success": 0.994,
+   "step_reward": 4.1718,
+   "wall_s": 1148
+  },
+  {
+   "steps": 29982720,
+   "train_success": 0.9945,
+   "step_reward": 4.1679,
+   "wall_s": 1166
+  },
+  {
+   "steps": 30031872,
+   "train_success": 0.995,
+   "step_reward": 4.3213,
+   "wall_s": 1168
+  }
+ ]
+}

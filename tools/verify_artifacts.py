@@ -7,7 +7,8 @@
 Checks:
   1. every file listed in releases/v1.0-continuous-recovery/manifest.json (firmware, policy, torch checkpoint,
      robot config, calibration records, CAD files, sim model files) and in records.sha256;
-  2. RELEASE_MANIFEST.sha256 at the repo root (public candidate file list), if present;
+  2. RELEASE_MANIFEST.sha256 at the repo root (public candidate file list), if present: every hash matches and
+     every tracked file is listed;
   3. model/rl/* equals baseline/frozen_20261205/model_rl/* and the deployed policy equals export/ft4_s0/ft4_s0_q8.spol;
   4. --export: export/ft4_s0/actor_only.pt -> Q8 SPOL with robot/standup_robot/export.py, then compare every
      policy field (weights, biases, observation normalization, action scale/offset, activations, clip, rate,
@@ -88,10 +89,17 @@ def check_public_manifest(c: Checker):
     if not p.exists():
         print("note: RELEASE_MANIFEST.sha256 not present, skipped")
         return
+    listed = set()
     for line in p.read_text().splitlines():
         if line.strip() and not line.startswith("#"):
             h, rel = line.split(None, 1)
             c.file(rel.strip(), h)
+            listed.add(rel.strip())
+    # the manifest must also cover every tracked file (skipped outside a git checkout)
+    r = subprocess.run(["git", "ls-files", "-z"], cwd=ROOT, capture_output=True, text=True)
+    if r.returncode == 0:
+        for rel in sorted(set(r.stdout.split("\0")) - listed - {"", p.name}):
+            c.bad.append(f"unlisted {rel}")
 
 
 def check_copies(c: Checker):

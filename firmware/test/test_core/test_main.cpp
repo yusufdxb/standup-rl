@@ -42,7 +42,8 @@ void test_policy_loads_and_selftest_matches_python() {
   size_t n;
   Policy p;
   char err[96] = "";
-  TEST_ASSERT_TRUE_MESSAGE(p.load(copy_fixture(&n), n, kContractId, kObsDim, kActDim, err, sizeof err), err);
+  uint8_t* raw = copy_fixture(&n);  // before the call: argument evaluation order is unspecified
+  TEST_ASSERT_TRUE_MESSAGE(p.load(raw, n, kContractId, kObsDim, kActDim, err, sizeof err), err);
   int nt;
   float e = p.selftest(&nt);
   TEST_ASSERT_EQUAL(8, nt);
@@ -102,7 +103,8 @@ void test_policy_output_clipped_and_finite() {
   size_t n;
   Policy p;
   char err[96];
-  TEST_ASSERT_TRUE(p.load(copy_fixture(&n), n, kContractId, kObsDim, kActDim, err, sizeof err));
+  uint8_t* raw = copy_fixture(&n);  // before the call: argument evaluation order is unspecified
+  TEST_ASSERT_TRUE(p.load(raw, n, kContractId, kObsDim, kActDim, err, sizeof err));
   float obs[kObsDim], out[kActDim];
   for (int i = 0; i < kObsDim; ++i) obs[i] = 1e6f;  // clipped by obs_clip
   TEST_ASSERT_TRUE(p.infer(obs, out));
@@ -318,7 +320,8 @@ void test_full_pipeline_obs_infer_action() {
   size_t n;
   Policy p;
   char err[96];
-  TEST_ASSERT_TRUE(p.load(copy_fixture(&n), n, kContractId, kObsDim, kActDim, err, sizeof err));
+  uint8_t* raw = copy_fixture(&n);  // before the call: argument evaluation order is unspecified
+  TEST_ASSERT_TRUE(p.load(raw, n, kContractId, kObsDim, kActDim, err, sizeof err));
   JointLimit lim[2] = {{-0.6f, 0.6f, 3.f}, {-0.6f, 0.6f, 3.f}};
   float q[2] = {0, 0}, f[kFrame], obs[kObsDim], act[2];
   ImuCal cal;
@@ -393,7 +396,8 @@ void test_shadow_never_drives_pwm() {
   size_t n;
   Policy p;
   char err[96];
-  TEST_ASSERT_TRUE(p.load(copy_fixture(&n), n, kContractId, kObsDim, kActDim, err, sizeof err));
+  uint8_t* raw = copy_fixture(&n);  // before the call: argument evaluation order is unspecified
+  TEST_ASSERT_TRUE(p.load(raw, n, kContractId, kObsDim, kActDim, err, sizeof err));
   FakePwm pwm;
   OutputStage out;
   out.response = FaultResponse::HOLD;
