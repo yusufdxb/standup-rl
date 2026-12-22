@@ -10,6 +10,7 @@ Style: white or light neutral backgrounds, Helvetica/DejaVu Sans. One resolution
 
 | File | What | Source record | Command |
 |---|---|---|---|
+| `hardware_demo_thumb.jpg` | Two frames (robot down, then standing) of the 28 s phone video of the physical robot, with a play button drawn on top; links to the video | [owner's video on YouTube](https://youtube.com/shorts/btpTydog7Jg), not in the repository; not tied to a trial record | cropped and composed from the video's YouTube still images |
 | `teaser_720p_silent.mp4` | Teaser, 60 s, 1280x720 H.264, no audio | owner presentation video `SELF_STANDING_RL_teaser_backup.mp4` (1920x1080, 74 MB, sha256 of the original not published; audio track of unknown origin removed) | `ffmpeg -i SELF_STANDING_RL_teaser_backup.mp4 -an -map_metadata -1 -vf scale=1280:720 -c:v libx264 -preset slow -crf 26 -pix_fmt yuv420p -movflags +faststart docs/media/teaser_720p_silent.mp4` |
 | `teaser_preview.gif` | Looping preview, first 6 s, 960 px, 12 fps | same video | `ffmpeg -t 6 -i SELF_STANDING_RL_teaser_backup.mp4 -an -vf "fps=12,scale=960:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=128:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=4" -loop 0 docs/media/teaser_preview.gif` |
 | `cad/teaser_render_standing.png`, `teaser_render_assembly.png`, `teaser_render_exploded.png` | CAD render stills (presentation renders, not photographs) | teaser video at 2.5 s, 20.5 s, 53.5 s | `ffmpeg -ss 2.5 -i <teaser> -frames:v 1 docs/media/cad/teaser_render_standing.png` (20.5 s assembly, 53.5 s exploded) |
@@ -29,8 +30,8 @@ Notes:
   the model files are unchanged.
 - Training curves: only the milestone summaries exist in the repository; the TensorBoard logs of the training
   runs are not available, so no curves are shown.
-- Physical recovery footage: none exists in the project files (searched `records/`, `presentation/` and the
-  training-workspace copy; the only videos there are the teaser and simulation renders).
+- Physical recovery footage: only the linked phone video above, which is a demonstration. No footage of the recorded
+  trials is in the project files, and no measured result is taken from the video.
 - Figures `docs/figures/fig1` to `fig8`: `analysis/make_figures.py` (see `docs/figures/FIGURES.md`).
 - Photographs, drawings and slicer screenshots in `assets/` are the owner's original files (`assets/SHA256SUMS`).
   Evidence figures and the build guide use only these original photographs; `hero.png` is a presentation image.

@@ -39,7 +39,8 @@ repeated recovery under these conditions; they do not establish a general reliab
   max 10.0 s.
 - 23 of 50 falls landed with the body inverted (body +Z pointing down by more than 60 deg); peak tilt 172 deg.
 - All 10 second-attempt recoveries landed in the same region: lower horn up, rolled toward inverted (the
-  region where the earlier fixed-start trials H1 and L3 stalled). In 6 of them the policy kept the same
+  region where the earlier fixed-start trials H1 and L3 stalled; L3 was discarded as an operator error, see
+  [EXPERIMENTS](EXPERIMENTS.md#trial-types)). In 6 of them the policy kept the same
   saturated command across the attempt boundary; in 4 it produced a new movement. All stood within 10.1 s.
 - 1 fall (session 141955, t = 255.6 s) was interrupted by a power-on reset of the robot during recovery and
   is counted as not stood. 18 brief tilt excursions >= 15 deg while standing (each <= 0.1 s) were filtered
@@ -91,9 +92,9 @@ diagnosis: there is no supply-voltage sensing, and simultaneous servo load may c
 occurred during a recovery). The reset that occurred with the servos unpowered is not explained by servo
 load. No hardware change was made.
 
-## Earlier results on the same baseline
+## Earlier results with the same policy
 
-- Session C2 (`records/trials/20261210_140128`): 300 s, armed once, 15/15 operator tip-overs stood on the
+- Session C2 (`records/trials/20261210_140128`, same firmware): 300 s, armed once, 15/15 operator tip-overs stood on the
   first attempt; median time to upright 0.50 s; standing latch 1.42-3.76 s; peak tilt 134 deg.
-- Fixed-start trials: side-on 5/5 (J1-J5), lower horn up 5/5 valid (post-arm gated), lower horn down 5/5;
+- Fixed-start trials (firmware 0.1.0+2e37921, see [EXPERIMENTS](EXPERIMENTS.md#firmware-used)): side-on 5/5 (J1-J5), lower horn up 5/5 valid (post-arm gated), lower horn down 5/5;
   lower-joint-only 5/5 (F1-F5). Index: `records/trials/series.jsonl`.

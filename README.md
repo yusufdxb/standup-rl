@@ -6,34 +6,37 @@
 [![Hardware: CERN-OHL-P-2.0](https://img.shields.io/badge/hardware-CERN--OHL--P--2.0-lightgrey)](LICENSE-HARDWARE)
 [![Data and media: CC BY 4.0](https://img.shields.io/badge/data%20%26%20media-CC%20BY%204.0-lightgrey)](LICENSE-DATA)
 
-<p align="center"><a href="docs/media/teaser_720p_silent.mp4"><img src="docs/media/teaser_preview.gif" alt="Teaser, opening seconds" width="100%"></a></p>
-<!-- After publication, upload docs/media/teaser_720p_silent.mp4 as a GitHub attachment and embed that URL here for inline playback. -->
-<p align="center"><sub><i>Opening seconds of the 60 s teaser (rendered CAD and simulation animation, not experimental footage). Click for the full silent video.</i></sub></p>
+## Physical demonstration (video)
+
+<p align="center"><a href="https://youtube.com/shorts/btpTydog7Jg"><img src="docs/media/hardware_demo_thumb.jpg" alt="Phone video of the physical robot: lying down after a push, then standing. Opens on YouTube." width="100%"></a></p>
+<p align="center"><sub><i>Physical robot, phone video, 28 s: tipped over by hand, it stands up on its own. The measured results below come from the on-board logs, not from this video.</i></sub></p>
 
 The policy is a 24-64-64-2 MLP, quantized to 8 bits, that runs at 50 Hz on the microcontroller (about 2 ms per
 inference). It reads only the IMU; the hobby servos have no position feedback, and no host computer, network or
 cloud service is in the control loop. This repository holds everything needed to build the robot, run the
 simulation, deploy the pretrained policy, retrain it and repeat the physical experiments.
 
-All physical results were obtained with one validated system: firmware 0.1.0+d3eb2bd, policy ft4_s0_q8
-(sha256 1b0f70aa...) and the calibration in `releases/v1.0-continuous-recovery/`.
+All physical results are from 2026-12-10 with one policy, ft4_s0_q8 (sha256 1b0f70aa...), on two firmware builds: the
+fixed-pose and earlier trials ran 0.1.0+2e37921; session C2 and the campaign ran 0.1.0+d3eb2bd, the build archived in
+`releases/v1.0-continuous-recovery/`. Between them only the supervisor and the on-board log changed, not the policy or
+its inputs ([details](docs/EXPERIMENTS.md#firmware-used)). The fixed-pose series was not repeated on d3eb2bd.
 
-## Key results
+## Measured hardware results (logs)
 
 | Experiment (physical robot, 2026-12-10) | Result |
 |---|---|
 | Continuous session C2: armed once, 15 falls by hand in 300 s | 15/15 recovered on the first attempt; median time to upright 0.50 s, to standing latch 1.66 s |
-| Fixed start poses (side-on, lower horn up, lower horn down) | 5/5 each (two discarded L trials with recorded reasons) |
+| Fixed start poses (side-on, lower horn up, lower horn down) | 5/5 each; lower horn up excludes two discarded trials, one of them a failure |
+| Earlier trials with a stiff cable, or with the start pose not gated | 5/10 stood ([table](#earlier-and-failed-trials)) |
 | Campaign: random-direction falls by hand | 49/50 stood; 1 interrupted by a power reset |
 | Campaign: hand-placed "inverted" starts | 10/10 stood (only 2 actually landed inverted) |
 | Campaign: non-neutral initial joints | 6/6 valid starts stood, 2/6 sustained a 5 s hold |
-| Simulation only, held-out sets (200 episodes each, full +-90 deg joint travel) | 99 to 100% on all ten sets; lower with the robot's calibrated joint limits ([comparison](docs/BASELINE_COMPARISON.md)) |
 
-"Stood" means the firmware standing latch was reached (gravity-vector tilt below 15 deg and still for 1 s);
-"sustained" means standing was then held for 5 s. These are results from one robot, one operator and one
+"Stood" means the firmware standing latch was reached (tilt below 15 deg and still for 1 s; d3eb2bd takes the tilt from
+the gravity vector, 2e37921 from the slower roll/pitch filter); "sustained" means standing was then held for 5 s. These are results from one robot, one operator and one
 surface; they show repeated recovery, not a general reliability figure.
 
-## Results
+### Details
 
 All numbers are recomputed from the raw records by `analysis/make_figures.py`
 ([docs/figures/FIGURES.md](docs/figures/FIGURES.md)); definitions are in [EXPERIMENTS](docs/EXPERIMENTS.md).
@@ -57,7 +60,22 @@ and returned both joints to neutral.
 0.38 to 0.40 s); lower horn up 5/5 valid (post-arm orientation gated; L2 and L3 discarded with recorded reasons);
 lower horn down D1 to D5 5/5 (0.44 to 0.48 s); lower joint only with a flexible cable F1 to F5 5/5.
 
-**Validation campaign** on the same frozen baseline ([docs/CAMPAIGN_RESULTS.md](docs/CAMPAIGN_RESULTS.md), raw
+<a id="earlier-and-failed-trials"></a>**Earlier and failed trials** (firmware 2e37921, same policy; counts from the trial records, listed in
+[FIGURES.md](docs/figures/FIGURES.md) under fig2):
+
+| Trials | Condition | Stood |
+|---|---|---|
+| T1 to T4 | first attempts, side-on, stiff cable; limits changed between trials | 1/4 |
+| S1, S2 | side-on, stiff cable supported by hand | 2/2 |
+| U1, U2 | side-on, stiff cable unsupported | 1/2 |
+| H1, H2 | lower horn up, start pose not gated after arming | 1/2 |
+| L2 | lower horn up; recorded as stood, then discarded because the robot fell off the table | not counted |
+| L3 | lower horn up; stalled about 66 deg from upright and timed out; discarded because the operator reported causing it | not counted |
+
+L3 stalled in the same way as H1, and the log cannot confirm the operator's explanation. Counting L3 as a failure, the
+gated lower-horn-up result is 5/6.
+
+**Validation campaign** on firmware d3eb2bd ([docs/CAMPAIGN_RESULTS.md](docs/CAMPAIGN_RESULTS.md), raw
 data in `records/campaign/`): random-direction falls 49/50 stood (39 on the first attempt, 10 on the second; 23 of
 the 50 landed inverted, peak tilt 172 deg; time to upright median 0.80 s, standing latch median 2.3 s, max 10.0 s);
 hand-placed "inverted" starts 10/10 stood, but only 2 landed inverted; non-neutral initial joints 6/6 valid
@@ -78,7 +96,7 @@ firmware's roll/pitch estimate lags about 1 s, so all metrics use the gravity ve
 servo constants are assumed, not identified, and the simulator is not a validated model of this robot
 ([known gaps](#simulation-and-known-gaps-to-the-robot)).
 
-## Digital Twin
+## Digital twin (replays of the logs)
 
 A read-only web twin replays recorded telemetry or follows the live robot. The chassis pose comes from the
 **measured** gravity vector and gyro, the joints from the **commanded** angles (there is no joint feedback), next to
@@ -96,7 +114,17 @@ sideways while the chassis is upright ([J1 screenshot](docs/media/twin/J1_standi
 [C2 at 10x](docs/media/twin_replay_C2_session_x10.mp4), [J1 in real time](docs/media/twin_replay_J1_recovery_realtime.mp4).
 Details: [docs/TWIN.md](docs/TWIN.md).
 
-## Simulation and known gaps to the robot
+## Simulation
+
+Everything in this section is simulated or rendered, except the panes and curves marked as recorded.
+
+<p align="center"><a href="docs/media/teaser_720p_silent.mp4"><img src="docs/media/teaser_preview.gif" alt="Teaser, opening seconds" width="100%"></a></p>
+<p align="center"><sub><i>Opening seconds of the 60 s teaser (rendered CAD and simulation animation, not experimental footage). Click for the full silent video.</i></sub></p>
+
+**Held-out sets.** With the full +-90 deg joint travel, the policy recovers in 99 to 100% of 200 episodes on each of ten
+held-out sets; the rate is lower with the robot's calibrated joint limits ([comparison](docs/BASELINE_COMPARISON.md)).
+
+### Simulation and known gaps to the robot
 
 The policy was trained with PPO on MuJoCo Warp (GPU) with domain randomization of servo strength, speed and
 latency, friction, masses, sensor noise, joint travel, backlash and cable force, and is evaluated on a CPU reference
@@ -126,7 +154,7 @@ in this repository are therefore not predictions for the robot. Planned experime
 [servo identification](docs/SERVO_SYSID.md), [independent validation](docs/MODEL_VALIDATION.md). Training details:
 [docs/TRAINING.md](docs/TRAINING.md).
 
-## Was reinforcement learning needed? (simulation only)
+### Was reinforcement learning needed? (simulation only)
 
 A scripted controller with the same sensors, rate and joint limits was tuned on about 1.1 million simulated episodes and compared
 with the exact deployed policy on held-out seeds. In this unvalidated simulator, over its registered mix of randomized starts, the deployed policy recovers more
@@ -136,6 +164,13 @@ faces the script is level or better, but not from the recorded lower-horn-up att
 different start mix or actuator delay can change the ranking. The protocol was registered in local git before scoring (private
 history, no outside timestamp). The script has not run on the robot, and these numbers do not predict what would happen
 there. Details, model gaps and the robot experiment needed: [BASELINE_COMPARISON](docs/BASELINE_COMPARISON.md).
+
+### Randomization ablation (simulation only)
+
+Policies trained with no, half and full domain randomization (three seeds each) recover in 88.1, 91.4 and 97.7% of episodes
+when many parameters vary together. Full randomization also has costs: 91.3% against 100% without randomization at
+friction 0.3, and 87.5% against 100% at 10 ms latency (a cell added after the registered list). This says nothing about
+transfer to the robot ([details](docs/BASELINE_COMPARISON.md#does-domain-randomization-matter)).
 
 ## CAD renders
 
@@ -167,12 +202,6 @@ there. Details, model gaps and the robot experiment needed: [BASELINE_COMPARISON
   latches faults.
 - **Assembly mirror:** the built robot is the mirror image (in y) of the CAD, handled by an improper IMU axis map in
   firmware ([FIRMWARE](docs/FIRMWARE.md#assembly-mirror)).
-
-## Physical recovery footage
-
-Physical recovery footage is not included in this release. The recoveries are documented by the on-board logs and
-telemetry in `records/` and shown in the twin replays of
-[C2](docs/media/twin_replay_C2_session_x10.mp4) and [J1](docs/media/twin_replay_J1_recovery_realtime.mp4).
 
 ## Reproducing
 

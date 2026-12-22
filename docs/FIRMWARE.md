@@ -45,7 +45,7 @@ additions without changing the partition table.
 
 | Binary | sha256 | Status |
 |---|---|---|
-| validated `firmware_0.1.0+d3eb2bd.bin` | `a8e770ed632f024f560ecea85f12ace5b99f4d80baac626220061be0e7260ebd` | ran during all physical results; **not distributed** (it embeds build-machine paths) |
+| validated `firmware_0.1.0+d3eb2bd.bin` | `a8e770ed632f024f560ecea85f12ace5b99f4d80baac626220061be0e7260ebd` | ran during session C2 and the campaign (earlier trials: [0.1.0+2e37921](EXPERIMENTS.md#firmware-used)); **not distributed** (it embeds build-machine paths) |
 | `releases/v1.0-continuous-recovery/public_rebuild/firmware_0.1.0+d3eb2bd.pub.bin` | `b71131b979062544501849784c65a19567e7dd31c0664c4a96bff08536a11326` | rebuilt from the validated source with path prefix maps (`tools/build_public_firmware.sh`); **not independently hardware-tested** |
 
 Recommended: build from source (above); the source is the validated d3eb2bd tree. To use the public binary, flash
