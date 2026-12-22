@@ -45,4 +45,4 @@ Tag `v1.0-continuous-recovery` in the private repository (commit a0fca47). Files
 Files changed for privacy relative to the tags are listed with old and new sha256 in
 `releases/v1.0-continuous-recovery/PUBLIC_REDACTIONS.md`. Not included (by design): the connection-modes
 firmware on branch `conn-modes` (not physically verified), twin live recordings, presentation material,
-camera footage (not yet supplied).
+camera footage of the recorded trials (the README links one phone video as a demonstration).

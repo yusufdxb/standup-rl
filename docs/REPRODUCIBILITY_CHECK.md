@@ -67,8 +67,8 @@ Public firmware rebuild (`tools/build_public_firmware.sh` equivalent): PASS, no 
 
 ## Missing assets
 
-- Camera footage of the physical recoveries is not included in this release (the demo videos are twin replays
-  from telemetry).
+- Camera footage of the recorded trials is not included. The README links one phone video of the robot, which is a
+  demonstration and not tied to a trial record; the other demo videos are twin replays from telemetry.
 - Editable CAD (STEP or native parametric source); the print project and print STL are included.
 - Unconfirmed specifications listed in [BUILD](BUILD.md#unconfirmed-specifications): fasteners, USB-C breakout,
   MPU-6050 board variant, servo vendor, cable, supply.
