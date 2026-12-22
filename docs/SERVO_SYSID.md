@@ -71,7 +71,7 @@ block in random order, 1 s rest between segments. 5.0 V is the robot's supply.
 
 | Test | Identifies | Cannot separate |
 |---|---|---|
-| Large steps, no load | latency (fitted from 0 to 100 ms, so well beyond the simulator's 40 ms), no-load speed | torque, inertia and friction: only their ratios appear |
+| Large steps, no load | latency (the fitter searches 0 to 100 ms but was validated from 12 to 60 ms only; the simulator stops at 40 ms), no-load speed | torque, inertia and friction: only their ratios appear |
 | Large steps with known loads | peak torque, then inertia and friction | inherent viscous loss and the simulator's `extra_damp`: only the total slope, reported as effective no-load speed |
 | Droop under known loads, small staircases | gain times torque; with torque known, gain | |
 | Small staircase with reversal | deadband plus friction hysteresis; friction comes from the loaded steps | |
@@ -119,6 +119,9 @@ units whose reported 95% interval contains the true value (`results/exploratory/
 | frictionloss | 84% | 98% | 95% | 83% | refused |
 | latency_ms | 70% | 98% | 100% | 83% | 85% |
 
+- **Coverage with the protocol's data is about 95%, lowest for inertia and friction.** The table shows one run of 60 units. An
+  independent run on 60 fresh units per case gave 91 to 100% (inertia 91%, friction 92%); pooled, those two are at about 94 to 95%.
+- **Latency was validated from 12 to 60 ms only.** A fitted value above 60 ms needs a new validation first.
 - **The first version's intervals were too narrow** (`fitter_validation_first.json`, 100 units). They are now widened by a factor of 1.3 and by the spread between equally good fits, with floors of 1 ms for latency
   and 1e-5 kg m^2 for inertia, and an interval that reaches a limit of the plausible range is refused. Checked again on new units.
 - **Without loads** torque, inertia and friction cannot be separated and are refused in all units. Gain, speed and deadband are refused in most; where a poorly
