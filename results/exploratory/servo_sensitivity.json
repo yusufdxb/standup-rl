@@ -1,0 +1,407 @@
+{
+ "kind": "simulated, tuning seeds, exploratory",
+ "seed": 281000,
+ "n_per_value": 300,
+ "sweep": {
+  "kp_duty": [
+   {
+    "value": 4.0,
+    "upright_by_0p6s": 0.3566666543483734,
+    "standing_at_4s": 0.70333331823349,
+    "peak_roll_rate": 7.804020881652832
+   },
+   {
+    "value": 5.5,
+    "upright_by_0p6s": 0.6733333468437195,
+    "standing_at_4s": 0.8866666555404663,
+    "peak_roll_rate": 8.080859184265137
+   },
+   {
+    "value": 6.5,
+    "upright_by_0p6s": 0.8033333420753479,
+    "standing_at_4s": 0.9133333563804626,
+    "peak_roll_rate": 8.14452838897705
+   },
+   {
+    "value": 7.2,
+    "upright_by_0p6s": 0.8399999737739563,
+    "standing_at_4s": 0.9399999976158142,
+    "peak_roll_rate": 8.243325233459473
+   },
+   {
+    "value": 8.0,
+    "upright_by_0p6s": 0.903333306312561,
+    "standing_at_4s": 0.9566666483879089,
+    "peak_roll_rate": 8.323616027832031
+   },
+   {
+    "value": 9.5,
+    "upright_by_0p6s": 0.9133333563804626,
+    "standing_at_4s": 0.9633333086967468,
+    "peak_roll_rate": 8.339519500732422
+   },
+   {
+    "value": 12.0,
+    "upright_by_0p6s": 0.9333333373069763,
+    "standing_at_4s": 0.9700000286102295,
+    "peak_roll_rate": 8.368147850036621
+   }
+  ],
+  "deadband_deg": [
+   {
+    "value": 0.0,
+    "upright_by_0p6s": 0.8666666746139526,
+    "standing_at_4s": 0.9733333587646484,
+    "peak_roll_rate": 8.28126049041748
+   },
+   {
+    "value": 0.25,
+    "upright_by_0p6s": 0.8799999952316284,
+    "standing_at_4s": 0.9466666579246521,
+    "peak_roll_rate": 8.38293743133545
+   },
+   {
+    "value": 0.5,
+    "upright_by_0p6s": 0.8399999737739563,
+    "standing_at_4s": 0.9399999976158142,
+    "peak_roll_rate": 8.243325233459473
+   },
+   {
+    "value": 0.75,
+    "upright_by_0p6s": 0.7799999713897705,
+    "standing_at_4s": 0.9200000166893005,
+    "peak_roll_rate": 8.193812370300293
+   },
+   {
+    "value": 1.0,
+    "upright_by_0p6s": 0.75,
+    "standing_at_4s": 0.8833333253860474,
+    "peak_roll_rate": 8.070704460144043
+   },
+   {
+    "value": 1.5,
+    "upright_by_0p6s": 0.653333306312561,
+    "standing_at_4s": 0.8866666555404663,
+    "peak_roll_rate": 7.830844879150391
+   }
+  ],
+  "armature": [
+   {
+    "value": 1.5e-05,
+    "upright_by_0p6s": 0.6499999761581421,
+    "standing_at_4s": 0.8633333444595337,
+    "peak_roll_rate": 8.374458312988281
+   },
+   {
+    "value": 3e-05,
+    "upright_by_0p6s": 0.8399999737739563,
+    "standing_at_4s": 0.9399999976158142,
+    "peak_roll_rate": 8.243325233459473
+   },
+   {
+    "value": 4.5e-05,
+    "upright_by_0p6s": 0.6433333158493042,
+    "standing_at_4s": 0.8999999761581421,
+    "peak_roll_rate": 8.079692840576172
+   },
+   {
+    "value": 6e-05,
+    "upright_by_0p6s": 0.550000011920929,
+    "standing_at_4s": 0.8633333444595337,
+    "peak_roll_rate": 8.066559791564941
+   },
+   {
+    "value": 8e-05,
+    "upright_by_0p6s": 0.550000011920929,
+    "standing_at_4s": 0.8799999952316284,
+    "peak_roll_rate": 8.043326377868652
+   }
+  ],
+  "frictionloss": [
+   {
+    "value": 0.001,
+    "upright_by_0p6s": 0.8333333134651184,
+    "standing_at_4s": 0.9200000166893005,
+    "peak_roll_rate": 8.2845458984375
+   },
+   {
+    "value": 0.004,
+    "upright_by_0p6s": 0.8399999737739563,
+    "standing_at_4s": 0.9399999976158142,
+    "peak_roll_rate": 8.243325233459473
+   },
+   {
+    "value": 0.008,
+    "upright_by_0p6s": 0.8799999952316284,
+    "standing_at_4s": 0.9433333277702332,
+    "peak_roll_rate": 8.072107315063477
+   },
+   {
+    "value": 0.012,
+    "upright_by_0p6s": 0.75,
+    "standing_at_4s": 0.8999999761581421,
+    "peak_roll_rate": 7.971033573150635
+   },
+   {
+    "value": 0.02,
+    "upright_by_0p6s": 0.33666667342185974,
+    "standing_at_4s": 0.8533333539962769,
+    "peak_roll_rate": 7.376765727996826
+   },
+   {
+    "value": 0.04,
+    "upright_by_0p6s": 0.0,
+    "standing_at_4s": 0.4399999976158142,
+    "peak_roll_rate": 6.138976097106934
+   }
+  ],
+  "extra_damp": [
+   {
+    "value": 0.0,
+    "upright_by_0p6s": 0.8399999737739563,
+    "standing_at_4s": 0.9399999976158142,
+    "peak_roll_rate": 8.243325233459473
+   },
+   {
+    "value": 0.002,
+    "upright_by_0p6s": 0.39666667580604553,
+    "standing_at_4s": 0.7566666603088379,
+    "peak_roll_rate": 7.473010063171387
+   },
+   {
+    "value": 0.005,
+    "upright_by_0p6s": 0.0,
+    "standing_at_4s": 0.4166666567325592,
+    "peak_roll_rate": 6.150604248046875
+   },
+   {
+    "value": 0.01,
+    "upright_by_0p6s": 0.013333333656191826,
+    "standing_at_4s": 0.6899999976158142,
+    "peak_roll_rate": 5.864708423614502
+   },
+   {
+    "value": 0.02,
+    "upright_by_0p6s": 0.0,
+    "standing_at_4s": 0.6600000262260437,
+    "peak_roll_rate": 4.888759136199951
+   }
+  ],
+  "peak_torque": [
+   {
+    "value": 0.12,
+    "upright_by_0p6s": 0.4333333373069763,
+    "standing_at_4s": 0.7833333611488342,
+    "peak_roll_rate": 7.718266487121582
+   },
+   {
+    "value": 0.14,
+    "upright_by_0p6s": 0.7933333516120911,
+    "standing_at_4s": 0.903333306312561,
+    "peak_roll_rate": 8.136629104614258
+   },
+   {
+    "value": 0.155,
+    "upright_by_0p6s": 0.8299999833106995,
+    "standing_at_4s": 0.9266666769981384,
+    "peak_roll_rate": 8.1354341506958
+   },
+   {
+    "value": 0.17,
+    "upright_by_0p6s": 0.8399999737739563,
+    "standing_at_4s": 0.9399999976158142,
+    "peak_roll_rate": 8.243325233459473
+   },
+   {
+    "value": 0.185,
+    "upright_by_0p6s": 0.746666669845581,
+    "standing_at_4s": 0.8899999856948853,
+    "peak_roll_rate": 8.410724639892578
+   },
+   {
+    "value": 0.21,
+    "upright_by_0p6s": 0.6499999761581421,
+    "standing_at_4s": 0.8700000047683716,
+    "peak_roll_rate": 8.533222198486328
+   }
+  ],
+  "no_load_speed_deg": [
+   {
+    "value": 400.0,
+    "upright_by_0p6s": 0.0,
+    "standing_at_4s": 0.5266666412353516,
+    "peak_roll_rate": 6.01823091506958
+   },
+   {
+    "value": 475.0,
+    "upright_by_0p6s": 0.2866666615009308,
+    "standing_at_4s": 0.7599999904632568,
+    "peak_roll_rate": 7.196413516998291
+   },
+   {
+    "value": 550.0,
+    "upright_by_0p6s": 0.8399999737739563,
+    "standing_at_4s": 0.9399999976158142,
+    "peak_roll_rate": 8.243325233459473
+   },
+   {
+    "value": 625.0,
+    "upright_by_0p6s": 0.5699999928474426,
+    "standing_at_4s": 0.8133333325386047,
+    "peak_roll_rate": 8.228262901306152
+   },
+   {
+    "value": 700.0,
+    "upright_by_0p6s": 0.6366666555404663,
+    "standing_at_4s": 0.8799999952316284,
+    "peak_roll_rate": 8.964934349060059
+   }
+  ],
+  "latency_ms": [
+   {
+    "value": 10.0,
+    "upright_by_0p6s": 0.15666666626930237,
+    "standing_at_4s": 0.5166666507720947,
+    "peak_roll_rate": 7.459454536437988
+   },
+   {
+    "value": 15.0,
+    "upright_by_0p6s": 0.7733333110809326,
+    "standing_at_4s": 0.8799999952316284,
+    "peak_roll_rate": 8.068134307861328
+   },
+   {
+    "value": 20.0,
+    "upright_by_0p6s": 0.8399999737739563,
+    "standing_at_4s": 0.9399999976158142,
+    "peak_roll_rate": 8.243325233459473
+   },
+   {
+    "value": 25.0,
+    "upright_by_0p6s": 0.79666668176651,
+    "standing_at_4s": 0.9433333277702332,
+    "peak_roll_rate": 8.37792682647705
+   },
+   {
+    "value": 30.0,
+    "upright_by_0p6s": 0.5600000023841858,
+    "standing_at_4s": 0.9433333277702332,
+    "peak_roll_rate": 8.254026412963867
+   },
+   {
+    "value": 40.0,
+    "upright_by_0p6s": 0.6066666841506958,
+    "standing_at_4s": 0.9766666889190674,
+    "peak_roll_rate": 7.551219940185547
+   }
+  ],
+  "backlash_deg": [
+   {
+    "value": 0.0,
+    "upright_by_0p6s": 0.8399999737739563,
+    "standing_at_4s": 0.9399999976158142,
+    "peak_roll_rate": 8.243325233459473
+   },
+   {
+    "value": 0.5,
+    "upright_by_0p6s": 0.6299999952316284,
+    "standing_at_4s": 0.8366666436195374,
+    "peak_roll_rate": 8.212882041931152
+   },
+   {
+    "value": 1.0,
+    "upright_by_0p6s": 0.6466666460037231,
+    "standing_at_4s": 0.8600000143051147,
+    "peak_roll_rate": 8.2444429397583
+   },
+   {
+    "value": 2.0,
+    "upright_by_0p6s": 0.8899999856948853,
+    "standing_at_4s": 0.95333331823349,
+    "peak_roll_rate": 8.515817642211914
+   },
+   {
+    "value": 3.0,
+    "upright_by_0p6s": 0.7933333516120911,
+    "standing_at_4s": 0.9233333468437195,
+    "peak_roll_rate": 8.439008712768555
+   }
+  ],
+  "map_offset_deg": [
+   {
+    "value": -8.0,
+    "upright_by_0p6s": 0.9833333492279053,
+    "standing_at_4s": 1.0,
+    "peak_roll_rate": 7.444675445556641
+   },
+   {
+    "value": -4.0,
+    "upright_by_0p6s": 0.7766666412353516,
+    "standing_at_4s": 0.9866666793823242,
+    "peak_roll_rate": 7.889525413513184
+   },
+   {
+    "value": -2.0,
+    "upright_by_0p6s": 0.8033333420753479,
+    "standing_at_4s": 0.9066666960716248,
+    "peak_roll_rate": 8.156258583068848
+   },
+   {
+    "value": 0.0,
+    "upright_by_0p6s": 0.8399999737739563,
+    "standing_at_4s": 0.9399999976158142,
+    "peak_roll_rate": 8.243325233459473
+   },
+   {
+    "value": 2.0,
+    "upright_by_0p6s": 0.5066666603088379,
+    "standing_at_4s": 0.8600000143051147,
+    "peak_roll_rate": 8.258329391479492
+   },
+   {
+    "value": 4.0,
+    "upright_by_0p6s": 0.08666666597127914,
+    "standing_at_4s": 0.653333306312561,
+    "peak_roll_rate": 8.034059524536133
+   },
+   {
+    "value": 8.0,
+    "upright_by_0p6s": 0.0033333334140479565,
+    "standing_at_4s": 0.3466666638851166,
+    "peak_roll_rate": 6.677981376647949
+   }
+  ],
+  "map_gain": [
+   {
+    "value": 0.93,
+    "upright_by_0p6s": 0.029999999329447746,
+    "standing_at_4s": 0.4633333384990692,
+    "peak_roll_rate": 7.881975173950195
+   },
+   {
+    "value": 0.97,
+    "upright_by_0p6s": 0.5633333325386047,
+    "standing_at_4s": 0.8100000023841858,
+    "peak_roll_rate": 8.183405876159668
+   },
+   {
+    "value": 1.0,
+    "upright_by_0p6s": 0.8399999737739563,
+    "standing_at_4s": 0.9399999976158142,
+    "peak_roll_rate": 8.243325233459473
+   },
+   {
+    "value": 1.03,
+    "upright_by_0p6s": 0.9399999976158142,
+    "standing_at_4s": 0.9900000095367432,
+    "peak_roll_rate": 8.358725547790527
+   },
+   {
+    "value": 1.07,
+    "upright_by_0p6s": 0.9466666579246521,
+    "standing_at_4s": 1.0,
+    "peak_roll_rate": 8.890654563903809
+   }
+  ]
+ }
+}

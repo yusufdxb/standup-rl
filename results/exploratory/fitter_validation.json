@@ -1,0 +1,386 @@
+{
+ "kind": "simulated",
+ "command": "python src/sysid/validate_fitter.py",
+ "cases": {
+  "protocol": {
+   "units": 60,
+   "median_rms_residual_deg": 0.19701114375919881,
+   "parameters": {
+    "us_per_rad": {
+     "refused": 0.0,
+     "median_error": -0.09173062890698702,
+     "rms_error": 0.6790941731413825,
+     "median_halfwidth": 1.9276664680062368,
+     "coverage95": 1.0,
+     "n_reported": 60
+    },
+    "neutral_us": {
+     "refused": 0.0,
+     "median_error": -0.06671456595256586,
+     "rms_error": 0.5068163411361921,
+     "median_halfwidth": 1.1472031934480356,
+     "coverage95": 0.95,
+     "n_reported": 60
+    },
+    "kp_duty": {
+     "refused": 0.0,
+     "median_error": -0.05247903093989681,
+     "rms_error": 0.2513659498930907,
+     "median_halfwidth": 0.5894982436871463,
+     "coverage95": 1.0,
+     "n_reported": 60
+    },
+    "deadband_deg": {
+     "refused": 0.0,
+     "median_error": 0.0020180903752237134,
+     "rms_error": 0.0428209893717908,
+     "median_halfwidth": 0.10597862010208789,
+     "coverage95": 0.9833333333333333,
+     "n_reported": 60
+    },
+    "peak_torque": {
+     "refused": 0.0,
+     "median_error": -5.8311817351747175e-05,
+     "rms_error": 0.0008664440314520529,
+     "median_halfwidth": 0.0017158021299543552,
+     "coverage95": 0.9666666666666667,
+     "n_reported": 60
+    },
+    "no_load_speed_deg": {
+     "refused": 0.0,
+     "median_error": 0.11670633821034926,
+     "rms_error": 2.7439326190171913,
+     "median_halfwidth": 6.1232726255715875,
+     "coverage95": 1.0,
+     "n_reported": 60
+    },
+    "armature": {
+     "refused": 0.01666666666666672,
+     "median_error": -3.7255186585730897e-07,
+     "rms_error": 7.113299945377713e-06,
+     "median_halfwidth": 9.999999999999999e-06,
+     "coverage95": 0.9491525423728814,
+     "n_reported": 59
+    },
+    "frictionloss": {
+     "refused": 0.0,
+     "median_error": -5.709776040412062e-06,
+     "rms_error": 0.0006513993613229036,
+     "median_halfwidth": 0.0013663054137526608,
+     "coverage95": 0.9833333333333333,
+     "n_reported": 60
+    },
+    "latency_ms": {
+     "refused": 0.0,
+     "median_error": 0.0014117858910331904,
+     "rms_error": 0.3949332475697073,
+     "median_halfwidth": 1.0,
+     "coverage95": 0.9833333333333333,
+     "n_reported": 60
+    }
+   }
+  },
+  "poor_sensor": {
+   "units": 60,
+   "median_rms_residual_deg": 0.36857068258609554,
+   "parameters": {
+    "us_per_rad": {
+     "refused": 0.0,
+     "median_error": -0.0821762566491202,
+     "rms_error": 0.9416702010046483,
+     "median_halfwidth": 2.0156272092395398,
+     "coverage95": 0.9666666666666667,
+     "n_reported": 60
+    },
+    "neutral_us": {
+     "refused": 0.0,
+     "median_error": 0.105731434163431,
+     "rms_error": 0.5139846137975351,
+     "median_halfwidth": 1.2157400420937847,
+     "coverage95": 0.9666666666666667,
+     "n_reported": 60
+    },
+    "kp_duty": {
+     "refused": 0.0,
+     "median_error": 0.06351536829673687,
+     "rms_error": 0.4146470267226845,
+     "median_halfwidth": 0.7771258174193427,
+     "coverage95": 0.9833333333333333,
+     "n_reported": 60
+    },
+    "deadband_deg": {
+     "refused": 0.0,
+     "median_error": 0.008445742425331582,
+     "rms_error": 0.0417581296543355,
+     "median_halfwidth": 0.1077341844097256,
+     "coverage95": 1.0,
+     "n_reported": 60
+    },
+    "peak_torque": {
+     "refused": 0.0,
+     "median_error": -0.00011967763715652058,
+     "rms_error": 0.001213758582832413,
+     "median_halfwidth": 0.0022580296482841364,
+     "coverage95": 0.9,
+     "n_reported": 60
+    },
+    "no_load_speed_deg": {
+     "refused": 0.0,
+     "median_error": 0.8695072007281226,
+     "rms_error": 3.625984750909137,
+     "median_halfwidth": 6.088268775223497,
+     "coverage95": 0.9166666666666666,
+     "n_reported": 60
+    },
+    "armature": {
+     "refused": 0.0,
+     "median_error": -1.6841424790482463e-06,
+     "rms_error": 6.103377232133898e-06,
+     "median_halfwidth": 9.999999999999999e-06,
+     "coverage95": 0.9166666666666666,
+     "n_reported": 60
+    },
+    "frictionloss": {
+     "refused": 0.0,
+     "median_error": -6.17757845901637e-06,
+     "rms_error": 0.0007908767427976832,
+     "median_halfwidth": 0.0014925208086093858,
+     "coverage95": 0.9333333333333333,
+     "n_reported": 60
+    },
+    "latency_ms": {
+     "refused": 0.0,
+     "median_error": 0.09098485887693464,
+     "rms_error": 0.3558352634642626,
+     "median_halfwidth": 1.0,
+     "coverage95": 0.9833333333333333,
+     "n_reported": 60
+    }
+   }
+  },
+  "no_load": {
+   "units": 60,
+   "median_rms_residual_deg": 0.20118958294719708,
+   "parameters": {
+    "us_per_rad": {
+     "refused": 0.0,
+     "median_error": -0.23653842034434547,
+     "rms_error": 1.0761512596836489,
+     "median_halfwidth": 3.6826368983084876,
+     "coverage95": 1.0,
+     "n_reported": 60
+    },
+    "neutral_us": {
+     "refused": 0.0,
+     "median_error": -0.10792800258661828,
+     "rms_error": 0.4238254570293669,
+     "median_halfwidth": 1.1978220480033315,
+     "coverage95": 1.0,
+     "n_reported": 60
+    },
+    "kp_duty": {
+     "refused": 0.6333333333333333,
+     "median_error": 0.15271863955852227,
+     "rms_error": 0.7880380403177599,
+     "median_halfwidth": 1.3747663791669122,
+     "coverage95": 0.9090909090909091,
+     "n_reported": 22
+    },
+    "deadband_deg": {
+     "refused": 0.9333333333333333,
+     "median_error": 0.26435129397773705,
+     "rms_error": 0.5478787729131347,
+     "median_halfwidth": 0.36321663694321393,
+     "coverage95": 0.5,
+     "n_reported": 4
+    },
+    "peak_torque": {
+     "refused": 1.0
+    },
+    "no_load_speed_deg": {
+     "refused": 0.75,
+     "median_error": 3.693860261140344,
+     "rms_error": 37.19786948638126,
+     "median_halfwidth": 53.886221676946434,
+     "coverage95": 0.8666666666666667,
+     "n_reported": 15
+    },
+    "armature": {
+     "refused": 1.0
+    },
+    "frictionloss": {
+     "refused": 0.9833333333333333,
+     "median_error": -0.017423012691678712,
+     "rms_error": 0.017423012691678712,
+     "median_halfwidth": 0.007131469695935939,
+     "coverage95": 0.0,
+     "n_reported": 1
+    },
+    "latency_ms": {
+     "refused": 0.0,
+     "median_error": 0.446843244419755,
+     "rms_error": 0.704781598169033,
+     "median_halfwidth": 1.0,
+     "coverage95": 0.8833333333333333,
+     "n_reported": 60
+    }
+   }
+  },
+  "gear_play": {
+   "units": 30,
+   "median_rms_residual_deg": 0.20916739167714526,
+   "parameters": {
+    "us_per_rad": {
+     "refused": 0.0,
+     "median_error": 0.45299841399571505,
+     "rms_error": 0.803789233945246,
+     "median_halfwidth": 2.0567146577961353,
+     "coverage95": 1.0,
+     "n_reported": 30
+    },
+    "neutral_us": {
+     "refused": 0.0,
+     "median_error": -0.31509950927761565,
+     "rms_error": 0.6005252126507403,
+     "median_halfwidth": 1.238149189607043,
+     "coverage95": 0.9333333333333333,
+     "n_reported": 30
+    },
+    "kp_duty": {
+     "refused": 0.0,
+     "median_error": 0.32773037592281407,
+     "rms_error": 0.5126386845189174,
+     "median_halfwidth": 0.7407677545602427,
+     "coverage95": 0.9,
+     "n_reported": 30
+    },
+    "deadband_deg": {
+     "refused": 0.0,
+     "median_error": 0.09047088242572099,
+     "rms_error": 0.10570413163382938,
+     "median_halfwidth": 0.11749824070060566,
+     "coverage95": 0.6666666666666666,
+     "n_reported": 30
+    },
+    "peak_torque": {
+     "refused": 0.0,
+     "median_error": -0.00017601890981894242,
+     "rms_error": 0.0014339294032751713,
+     "median_halfwidth": 0.002550803018299755,
+     "coverage95": 0.9666666666666667,
+     "n_reported": 30
+    },
+    "no_load_speed_deg": {
+     "refused": 0.0,
+     "median_error": 4.152612848038984,
+     "rms_error": 6.181897356947435,
+     "median_halfwidth": 7.458551335200127,
+     "coverage95": 0.7666666666666667,
+     "n_reported": 30
+    },
+    "armature": {
+     "refused": 0.0,
+     "median_error": -9.960127335509476e-06,
+     "rms_error": 1.6332316775448248e-05,
+     "median_halfwidth": 9.999999999999999e-06,
+     "coverage95": 0.5333333333333333,
+     "n_reported": 30
+    },
+    "frictionloss": {
+     "refused": 0.0,
+     "median_error": 0.0004938083253675602,
+     "rms_error": 0.0013595252461626069,
+     "median_halfwidth": 0.001456235705848406,
+     "coverage95": 0.9,
+     "n_reported": 30
+    },
+    "latency_ms": {
+     "refused": 0.0,
+     "median_error": 0.6031580712007703,
+     "rms_error": 0.8317645684951562,
+     "median_halfwidth": 1.0,
+     "coverage95": 0.7333333333333333,
+     "n_reported": 30
+    }
+   }
+  },
+  "nonlinear_map": {
+   "units": 30,
+   "median_rms_residual_deg": 1.128143672433367,
+   "parameters": {
+    "us_per_rad": {
+     "refused": 0.1333333333333333,
+     "median_error": 89.04091519131816,
+     "rms_error": 89.256039848825,
+     "median_halfwidth": 20.51577631722455,
+     "coverage95": 0.0,
+     "n_reported": 26
+    },
+    "neutral_us": {
+     "refused": 0.0,
+     "median_error": 0.7560626921175526,
+     "rms_error": 2.319253084605158,
+     "median_halfwidth": 6.980777608888275,
+     "coverage95": 1.0,
+     "n_reported": 30
+    },
+    "kp_duty": {
+     "refused": 0.5666666666666667,
+     "median_error": -0.36417536096298075,
+     "rms_error": 0.9760007018757647,
+     "median_halfwidth": 1.6513938967616264,
+     "coverage95": 0.9230769230769231,
+     "n_reported": 13
+    },
+    "deadband_deg": {
+     "refused": 0.9666666666666667,
+     "median_error": 0.4131552254834946,
+     "rms_error": 0.4131552254834946,
+     "median_halfwidth": 0.4458638944549489,
+     "coverage95": 1.0,
+     "n_reported": 1
+    },
+    "peak_torque": {
+     "refused": 0.0,
+     "median_error": 0.0017797221328644808,
+     "rms_error": 0.00722881357310032,
+     "median_halfwidth": 0.011920905980702556,
+     "coverage95": 0.9666666666666667,
+     "n_reported": 30
+    },
+    "no_load_speed_deg": {
+     "refused": 0.033333333333333326,
+     "median_error": -9.603957251386191,
+     "rms_error": 19.70057312137979,
+     "median_halfwidth": 36.190891851017454,
+     "coverage95": 0.8620689655172413,
+     "n_reported": 29
+    },
+    "armature": {
+     "refused": 0.9333333333333333,
+     "median_error": -2.756868734772031e-05,
+     "rms_error": 2.839703241158933e-05,
+     "median_halfwidth": 1.7018691580058427e-05,
+     "coverage95": 0.0,
+     "n_reported": 2
+    },
+    "frictionloss": {
+     "refused": 0.5333333333333333,
+     "median_error": -0.0008110878481040265,
+     "rms_error": 0.005729987131926277,
+     "median_halfwidth": 0.002415362489704585,
+     "coverage95": 0.6428571428571429,
+     "n_reported": 14
+    },
+    "latency_ms": {
+     "refused": 0.0,
+     "median_error": -0.4829278398820538,
+     "rms_error": 2.2851402374108063,
+     "median_halfwidth": 2.933948937447603,
+     "coverage95": 0.7666666666666667,
+     "n_reported": 30
+    }
+   }
+  }
+ }
+}

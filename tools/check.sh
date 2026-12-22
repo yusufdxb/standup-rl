@@ -53,7 +53,10 @@ if [ -x "$SIM" ]; then
       --episodes 10 --sets nominal,on_side,upside_down --workers 3 --out '$TMP/eval' && \
       '$SIM' -I -c \"import json,sys; s=json.load(open('$TMP/eval/heldout_cpu.json'))['summary']; \
 r={k: v['success_rate'] for k, v in s.items()}; print(r); sys.exit(0 if min(r.values()) >= 0.9 else 1)\""
-  # 6. Figures regenerate from the raw records and the generated text/data checks match the committed ones.
+  # 6. Native stepper parity, scripted baseline, hardware start faces, servo identification tools; result tables.
+  step sim_tests "$SIM" -m pytest -q tests
+  step result_tables "$SIM" -I src/baseline/report.py --check
+  # 7. Figures regenerate from the raw records and the generated text/data checks match the committed ones.
   step figures bash -c "'$SIM' -I analysis/make_figures.py --root . --out '$TMP/fig' && \
       cmp docs/figures/FIGURES.md '$TMP/fig/FIGURES.md' && cmp docs/figures/data_checks.json '$TMP/fig/data_checks.json'"
 else

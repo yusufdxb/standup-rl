@@ -6,6 +6,13 @@ An independent run of the documentation as an outsider would follow it: a fresh 
 used. Machine: Apple Silicon Mac (arm64), macOS 27.2, 10 cores; uv 0.13.0, PlatformIO Core 6.2.0, Python 3.12.15
 (provided by uv).
 
+**Update 2026-12-22 (Linux x86-64, CPU only).** The published repository did not contain the policy files
+(`export/ft4_s0/*.spol`, `releases/v1.0-continuous-recovery/ft4_s0_q8.spol`): `.gitignore` excluded `*.spol`, so the checksum and export
+steps failed in a fresh clone. The files are now included, with the sha256 recorded in the trials (1b0f70aa... for the
+deployed policy). Four firmware host tests also failed with g++ on x86-64 because of an argument-order error in the test
+code; the firmware itself was not changed. All steps of `tools/check.sh` now run in CI on Linux. The rest of this page is
+the original check of 2026-12-10.
+
 ## Summary
 
 | Scope | Status |

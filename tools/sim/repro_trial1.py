@@ -1,4 +1,4 @@
-"""Reproduce physical trial 1 (20261210_122340) in the CPU sim: lying with body -Y up, joints 0, hold-pose arm.
+"""Simulate the start attitude of physical trial 1 (20261210_122340): lying with body -Y up, joints ASSUMED at 0, hold-pose arm.
 Usage: .venv-sim/bin/python tools/sim/repro_trial1.py [--lo l0 l1] [--hi h0 h1] [--rate 20] [--torque_scale 1] [--speed_scale 1] [--secs 10] [--fwobs 1]
 """
 import argparse, math, sys, os, json

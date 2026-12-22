@@ -1,8 +1,8 @@
 # Release manifest: public candidate
 
 `RELEASE_MANIFEST.sha256` (repository root) lists the sha256 of every tracked file of the public candidate
-except itself; `python3 tools/verify_artifacts.py` checks it together with the v1.0 manifest. Regenerate it
-after any change with:
+except itself; `python3 tools/verify_artifacts.py` checks it together with the v1.0 manifest. It also
+fails if a tracked file is not listed. Regenerate it after any change with:
 
 ```sh
 git ls-files | grep -v '^RELEASE_MANIFEST.sha256$' | tr '\n' '\0' | xargs -0 shasum -a 256 > RELEASE_MANIFEST.sha256
@@ -37,6 +37,7 @@ Tag `v1.0-continuous-recovery` in the private repository (commit a0fca47). Files
 | `releases/v1.0-continuous-recovery/public_rebuild/` | public firmware rebuilt from d3eb2bd with path prefix maps (sha256 b71131b9...), third-party licence texts |
 | `hardware/` | owner print project (3MF) and middle-link source STL, copied byte-identical; STL exported from the 3MF |
 | `docs/media/` | see `docs/media/MEDIA.md` |
+| `src/baseline/`, `src/sysid/`, `src/standup/scripted.py`, `src/standup/backend_native.py`, `src/standup/native/`, `tests/`, `tools/servo_bench/`, `results/`, `docs/BASELINE_*.md`, `docs/HYBRID_PROPOSAL.md`, `docs/SERVO_SYSID.md`, `docs/MODEL_VALIDATION.md` | controller comparison, randomization ablation and servo identification tools, December 2026; simulation only, plus analysis of the existing records. Nothing here changes the firmware or the policy |
 | `env/`, `tools/`, `docs/*` release docs, `LICENSE*`, `LICENSING.md`, `CITATION.cff`, `THIRD_PARTY_NOTICES.md` | written for this release (licence texts are the official ones) |
 
 Files changed for privacy relative to the tags are listed with old and new sha256 in
