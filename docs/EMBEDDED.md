@@ -34,6 +34,9 @@
 
 ## Performance on the chip (ft4_s0, 24-64-64-2 tanh, 5,890 parameters)
 
+Bench figures with mock IMU and servos. On the assembled robot a control tick took 3.5 ms (17.5% of the period) in
+session C2: [PERFORMANCE](robot/PERFORMANCE.md#physical-session-c2).
+
 | Metric | float32 | Q8 |
 |---|---|---|
 | Inference mean / p99 / max (replay, 1,600 ticks) | 9.11 / 9.21 / 9.23 ms | 1.96 / 1.98 / 1.99 ms |

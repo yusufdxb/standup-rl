@@ -2,7 +2,9 @@
 
 Hardware: ESP32-C3 (QFN32) rev v0.4, 160 MHz single-core RV32IMC (**no FPU**), 4 MB embedded flash, Wi-Fi
 STA on 2.4 GHz (RSSI -38 to -63 dBm). Firmware 0.1.0+1c7edd6 / +9665186, Arduino-ESP32 3.3.13, -O2.
-All numbers were measured on the chip; nothing below is a theoretical estimate. Raw data:
+All numbers were measured on the chip; nothing below is a theoretical estimate. **The tables in sections 1 and 2 are bench
+runs with mock IMU and servo backends on that earlier firmware, not runs of the assembled robot**; the timing of the
+physical robot is under [Physical session C2](#physical-session-c2). Raw data:
 `docs/measurements/bench_usb_nowifi.json`, `stress_90s.json`, `stress_100hz_q8_comm3s.json`.
 
 ## 1. Inference benchmark (isolated, `bench 500`, 500 runs, Wi-Fi idle)
@@ -46,12 +48,34 @@ Policy shape = the training Actor, 24-64-64-2 tanh. Mock IMU/servo backends. 90 
 Jitter is the deviation of each control-loop start from the nominal period (`vTaskDelayUntil` on the 1 kHz
 tick, highest priority). "Heap min" is the minimum since boot, which includes policy upload and HTTP buffers.
 
+### Physical session C2
+
+The assembled robot (real IMU and servos, firmware 0.1.0+d3eb2bd, deployed Q8 policy, 50 Hz) in the 300 s session C2,
+computed from its telemetry:
+
+```sh
+python3 -I analysis/loop_timing.py records/trials/20261210_140128
+```
+
+| Quantity | C2 | Mock stress run, 50 Hz Q8 |
+|---|---|---|
+| Control tick, running average | 3.50 ms (3.49 to 3.52), **17.5%** of the period | 2.69 ms, 13% |
+| Inference | 1.97 ms, max 1.99 | 1.98 ms |
+| Ticks longer than 20 ms | 0 of 15,001 | 0 |
+
+The tick is about 0.8 ms longer than in the mock run; the firmware and backends both differ, so the cause is not
+separated. The firmware reports a running average, not each tick, so no percentile is available. Its maximum (122.6 ms)
+counts from boot and is unchanged through C2; it comes from before the policy started ([EMBEDDED](../EMBEDDED.md)
+describes the policy self-test that takes this long while disarmed). The percentage is the control tick only, without
+Wi-Fi and telemetry.
+
 ### Conclusions
 
 - **50 Hz (the training rate) works with either format.** Float32 uses half the CPU but reproduces the
   PyTorch actor to 2.4e-5. Q8 uses 13 % but deviates from PyTorch by up to 0.09 (normalized action) on a
   saturated test actor, so check Q8 per trained policy with `robot/scripts/check_export_vs_torch.py --ckpt`.
-- **100 Hz needs Q8.** Float32 leaves no CPU for Wi-Fi. With Q8 the loop itself is fine; the failure at
+- **100 Hz needs Q8, and it was only run with mock hardware.** At the 1 s comm timeout the Q8 run faulted after about
+  12 s. Float32 leaves no CPU for Wi-Fi. With Q8 the loop itself is fine; the failure at
   100 Hz with a 1 s comm timeout was a single heartbeat gap over 1 s on Wi-Fi, not CPU starvation (the same
   run with a 3 s timeout was clean). Choose `comm_timeout_ms` of 2-3 s, or send heartbeats over the
   WebSocket, which the dashboard does every 250 ms.
