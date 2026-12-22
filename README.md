@@ -11,8 +11,9 @@
 <p align="center"><a href="https://youtube.com/shorts/btpTydog7Jg"><img src="docs/media/hardware_demo_thumb.jpg" alt="Phone video of the physical robot: lying down after a push, then standing. Opens on YouTube." width="100%"></a></p>
 <p align="center"><sub><i>Physical robot, phone video, 28 s: tipped over by hand, it stands up on its own. The measured results below come from the on-board logs, not from this video.</i></sub></p>
 
-The policy is a 24-64-64-2 MLP, quantized to 8 bits, that runs at 50 Hz on the microcontroller (about 2 ms per
-inference). It reads only the IMU; the hobby servos have no position feedback, and no host computer, network or
+The policy is a 24-64-64-2 MLP, quantized to 8 bits, that runs at 50 Hz on the microcontroller. In the
+physical session C2 one inference took 2.0 ms and a whole control tick 3.5 ms, 17.5% of the 20 ms period, with no late
+tick ([how it is computed](docs/robot/PERFORMANCE.md#physical-session-c2)). It reads only the IMU; the hobby servos have no position feedback, and no host computer, network or
 cloud service is in the control loop. This repository holds everything needed to build the robot, run the
 simulation, deploy the pretrained policy, retrain it and repeat the physical experiments.
 
