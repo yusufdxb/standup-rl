@@ -8,6 +8,7 @@
 # Expects the environments from docs/QUICKSTART.md: .venv-sim (env/requirements-sim.txt) and
 # robot/.venv (robot/requirements.lock). Each step prints PASS/FAIL/SKIP; exit status 1 if any step failed.
 set -u
+unset PYTHONPATH   # a sourced ROS environment would add its own Python packages to the tests
 cd "$(dirname "$0")/.."
 ROOT=$PWD
 SIM=${SIM_PY:-$ROOT/.venv-sim/bin/python}

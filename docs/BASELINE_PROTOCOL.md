@@ -1,6 +1,7 @@
 # Protocol: was reinforcement learning needed?
 
-Written and committed before any held-out episode was run. Everything here is **simulation** on the CPU reference
+Written and committed to local git before any held-out episode was run (private history; GitHub first received it after
+scoring, so there is no outside timestamp). Everything here is **simulation** on the CPU reference
 model (`model/rl/standup_c3_r3d_rl.xml`, 40 hulls). The scripted controller has never run on the robot.
 
 ## Controllers
@@ -99,3 +100,10 @@ are unchanged.
    started (L and D: 0.5 to 0.8 s, at rest). Before arming the servos are limp, so the joint angles at the start of the
    J trials are unknown, and it is wrong to say that the robot had settled at neutral. Neither `pose_J_*` nor
    `pose_J_settled_*` reproduces the J start; both stay as declared, and neither is presented as a replica of the trials.
+
+## Added after scoring (2026-12-22)
+
+The registered analysis above is reported unchanged. These were added after the results had been seen and are labelled so
+wherever they appear: the balanced average over faces; the comparison of the retrained ablation policies with the script and
+the deployed policy; and the ablation cell `latency_10ms`, which the registered list omitted and which was run after an
+independent review of the results.

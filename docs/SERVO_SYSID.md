@@ -18,14 +18,14 @@ monotonic, so this is a local figure. Fitter columns: see "Validation".
 
 | Parameter | Shift that matters | Fitter: 95% half-width per session (synthetic) |
 |---|---|---|
-| Speed (`no_load_speed_deg`, includes `extra_damp`) | -20 / +42 deg/s | 6.1 deg/s |
+| Speed (`no_load_speed_deg`, includes `extra_damp`) | -20 / +42 deg/s | 6.8 deg/s |
 | Latency | -5.7 / +7.3 ms | 1 ms |
 | Pulse map gain | -1.6% | 0.29% |
-| Pulse map offset | +0.9 deg | 0.1 deg |
-| Gear friction | +0.009 N m | 0.0014 N m |
+| Pulse map offset | +0.9 deg | 0.11 deg |
+| Gear friction | +0.009 N m | 0.0018 N m |
 | Reflected inertia (`armature`) | -1.2e-5 / +1.1e-5 kg m^2 | 1e-05 kg m^2 (**no margin**) |
-| Gain (`kp_duty`) | -1.6 /rad | 0.59 /rad |
-| Peak torque | -0.036 / +0.030 N m | 0.0017 N m |
+| Gain (`kp_duty`) | -1.6 /rad | 0.79 /rad |
+| Peak torque | -0.036 / +0.030 N m | 0.0021 N m |
 | Backlash | +0.36 deg | not fitted; rocking test |
 | Deadband | +0.8 deg | 0.11 deg |
 
@@ -37,8 +37,8 @@ monotonic, so this is a local figure. Fitter columns: see "Validation".
   A straight line misses by up to 4.8 and 6.7 deg. The map looks flatter near the centre (12.8 and 13.2 us/deg against
   10.2 and 10.8 outside), but there is a single point in the centre, so this needs denser data.
 - **Response delay:** in all 10 L and D trials, which started at rest, the first gyro motion appears on the third control
-  step after the first command. The simulator shows it on the second step for 20 to 35 ms latency and on the third only
-  at 40 ms, the upper end of the range used in training. The robot's delay includes the PWM frame and the IMU filter. The
+  step after the first command. The simulator shows it on the second step for 20 to 35 ms latency and on the third at
+  40 ms, where it clamps latency (`src/standup/env.py`). So the logs fit a delay above 35 ms, upper end untested. The robot's delay includes the PWM frame and the IMU filter. The
   nominal 20 ms therefore looks too low; this is evidence against "all ranges are too wide".
 - **Rest attitude:** the simulated robot rests 20 deg (L) and 24 deg (D) away from the recorded attitude, and no joint
   offset within +-24 deg brings it closer than 12 and 18 deg (`results/exploratory/start_states.json`). That is not a servo
@@ -71,7 +71,7 @@ block in random order, 1 s rest between segments. 5.0 V is the robot's supply.
 
 | Test | Identifies | Cannot separate |
 |---|---|---|
-| Large steps, no load | latency, no-load speed | torque, inertia and friction: only their ratios appear |
+| Large steps, no load | latency (fitted from 0 to 100 ms, so well beyond the simulator's 40 ms), no-load speed | torque, inertia and friction: only their ratios appear |
 | Large steps with known loads | peak torque, then inertia and friction | inherent viscous loss and the simulator's `extra_damp`: only the total slope, reported as effective no-load speed |
 | Droop under known loads, small staircases | gain times torque; with torque known, gain | |
 | Small staircase with reversal | deadband plus friction hysteresis; friction comes from the loaded steps | |
@@ -104,25 +104,25 @@ with the lever horizontal), `encoder_sign`, `lever_m`, `lever_inertia_kgm2`, `le
 
 ## Validation of the fitter (synthetic data only)
 
-Synthetic units with random known parameters, 0.2 deg repeatability error per segment, encoder quantization and noise. Share of
+Synthetic units with random known parameters, 0.2 deg repeatability error per segment, encoder quantization and noise; true latencies from 12 to 60 ms. Share of
 units whose reported 95% interval contains the true value (`results/exploratory/fitter_validation.json`, 60 units per case, 30 for gear play):
 
 | Parameter | First version, protocol data | Final: protocol data | 10-bit noisy sensor | gear play not modelled | No added load, negligible lever |
 |---|---|---|---|---|---|
-| us_per_rad | 93% | 100% | 97% | 100% | 100% |
-| neutral_us | 93% | 95% | 97% | 93% | 100% |
-| kp_duty | 95% | 100% | 98% | 90% | 91% (63% refused) |
-| deadband_deg | 93% | 98% | 100% | 67% | 50% (93% refused) |
-| peak_torque | 86% | 97% | 90% | 97% | refused |
-| no_load_speed_deg | 93% | 100% | 92% | 77% | 87% (75% refused) |
-| armature | 79% | 95% (2% refused) | 92% | 53% | refused |
-| frictionloss | 84% | 98% | 93% | 90% | 0% (98% refused) |
-| latency_ms | 70% | 98% | 98% | 73% | 88% |
+| us_per_rad | 93% | 97% | 98% | 100% | 98% |
+| neutral_us | 93% | 98% | 97% | 100% | 97% |
+| kp_duty | 95% | 98% | 97% | 93% | 90% (83% refused) |
+| deadband_deg | 93% | 100% | 95% | 60% | 100% (98% refused) |
+| peak_torque | 86% | 97% | 95% | 100% | refused |
+| no_load_speed_deg | 93% | 100% | 100% | 83% | 89% (85% refused) |
+| armature | 79% | 98% (13% refused) | 98% (12% refused) | 44% (10% refused) | refused |
+| frictionloss | 84% | 98% | 95% | 83% | refused |
+| latency_ms | 70% | 98% | 100% | 83% | 85% |
 
-- **The first version's intervals were too narrow** (`fitter_validation_first.json`, 100 units). They are now widened by a factor of 1.3, with floors of 1 ms for latency
-  and 1e-5 kg m^2 for inertia, and were checked again on new units.
-- **Without loads** torque, inertia and friction cannot be separated and are refused in nearly all units. The few units in which a poorly
-  determined parameter is still reported are less reliable: do not use fits without loads.
+- **The first version's intervals were too narrow** (`fitter_validation_first.json`, 100 units). They are now widened by a factor of 1.3 and by the spread between equally good fits, with floors of 1 ms for latency
+  and 1e-5 kg m^2 for inertia, and an interval that reaches a limit of the plausible range is refused. Checked again on new units.
+- **Without loads** torque, inertia and friction cannot be separated and are refused in all units. Gain, speed and deadband are refused in most; where a poorly
+  determined parameter is still reported it is less reliable: do not use fits without loads.
 - **Unmodelled gear play** biases deadband, inertia and latency without raising the residual (0.21 deg against 0.20), so the fitter
   cannot notice it. The rocking test is therefore mandatory.
 - **A pulse map with a flat centre**, as the recordings suggest, makes the slope wrong by about 90 us/rad. The residual rises to 1.1 deg, so the
@@ -133,7 +133,8 @@ units whose reported 95% interval contains the true value (`results/exploratory/
 1. Per voltage, take each unit's fitted values. New nominal: mean over units at 5.0 V. New range: mean +-(2 x between-unit
    standard deviation, widened by its uncertainty), extended to cover the warm session and 4.8 to 5.5 V.
 2. Put them into `NOMINAL` and a new range set in `src/standup/config.py`. `latency_ms` gets the fitted latency plus the
-   0 to 20 ms PWM frame delay of the robot. `extra_damp` becomes zero with the effective no-load speed as measured.
+   0 to 20 ms PWM frame delay of the robot. If that exceeds 40 ms, the simulator's command buffer and clamp must be extended first;
+   otherwise the value would be cut silently. `extra_damp` becomes zero with the effective no-load speed as measured.
 3. Repeat `diagnose_side_on.py` and the comparison under the new ranges, with a new protocol committed first.
 
 **The current ranges are too wide** for a parameter if the measured range, including its uncertainty, lies strictly

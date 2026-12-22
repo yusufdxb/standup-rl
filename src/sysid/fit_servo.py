@@ -5,7 +5,8 @@
 Nonlinear least squares on the horn angle of all segments together (Levenberg-Marquardt, several starts). Intervals use
 the larger of the residual-variance covariance and a segment-clustered sandwich covariance: samples within a segment are
 not independent, so treating them as such would give intervals that are far too narrow. A parameter is REFUSED, and no
-value is reported, when its 95% half-width exceeds 15% of its plausible range or the estimate sits on a range limit.
+value is reported, when its 95% half-width exceeds 15% of its plausible range (6 ms for latency) or when the interval
+reaches a limit of that range. The half-width includes the spread between equally good fits from different starting points.
 """
 import argparse
 import csv
@@ -17,6 +18,7 @@ import numpy as np
 from bench import HI, LO, NAMES, PARAMS, Segments, simulate
 
 REFUSE = 0.15
+REFUSE_ABS = {"latency_ms": 6.0}   # tighter: a shift of about 6 ms already matters (docs/SERVO_SYSID.md)
 # The first validation (results/exploratory/fitter_validation_first.json) showed intervals that were too narrow: 70% real
 # coverage for latency and about 81% for armature. The fit is not smooth in these (1 ms samples, 20 ms frames), so the
 # half-widths are widened by a factor and get a floor. Re-validated on new synthetic units.
@@ -34,7 +36,7 @@ def fit(seg, angle, starts=4, iters=40, seed=0):
     slope, icpt = np.linalg.lstsq(A, seg.cmd_us[:, -1], rcond=None)[0]
     z = rng.uniform(0.15, 0.6, (starts, P))
     z[:, 0], z[:, 1] = np.clip((slope - LO[0]) / (HI - LO)[0], 0.02, 0.98), np.clip((icpt - LO[1]) / (HI - LO)[1], 0.02, 0.98)
-    best = None
+    best, sols = None, []
     for z0 in z:
         lam, z0 = 1e-2, z0.copy()
         for it in range(iters):
@@ -55,6 +57,7 @@ def fit(seg, angle, starts=4, iters=40, seed=0):
             if done:
                 break
         cost = float((res(z0[None])[0] ** 2).sum())
+        sols.append((cost, z0))
         if best is None or cost < best[0]:
             best = (cost, z0)
     cost, z0 = best
@@ -69,13 +72,15 @@ def fit(seg, angle, starts=4, iters=40, seed=0):
     cov = inv @ (score.T @ score) @ inv * S / max(S - P, 1)
     half = 2.0 * np.sqrt(np.maximum(np.diag(cov), s2 * np.diag(inv)))
     half = np.maximum(WIDEN * half, [FLOOR.get(n, 0.0) / (hi - lo) for n, _, lo, hi in PARAMS])
+    half = np.maximum(half, np.max([np.abs(z1 - z0) for c1, z1 in sols if c1 <= 1.02 * cost], 0))
     out = {}
     for k, (name, unit, lo, hi) in enumerate(PARAMS):
-        edge = z0[k] < 0.005 and name not in ("deadband_deg", "frictionloss") or z0[k] > 0.995
-        ok = half[k] <= REFUSE and not edge
+        # zero is a legitimate value of these two; elsewhere an interval that reaches the limit is not bounded by the data
+        edge = (z0[k] - half[k] <= 0 and name not in ("deadband_deg", "frictionloss")) or z0[k] + half[k] >= 1
+        ok = half[k] <= min(REFUSE, REFUSE_ABS.get(name, np.inf) / (hi - lo)) and not edge
         v, hw = float(lo + z0[k] * (hi - lo)), float(half[k] * (hi - lo))
         out[name] = dict(unit=unit, identified=True, value=v, ci95=[v - hw, v + hw]) if ok else dict(
-            unit=unit, identified=False, reason="estimate at the edge of the plausible range" if edge
+            unit=unit, identified=False, reason="interval reaches the limit of the plausible range" if edge
             else f"95% half-width is {100 * min(half[k], 9.99):.0f}% of the plausible range")
     return dict(parameters=out, rms_residual_deg=float(np.degrees(np.sqrt(cost / r0.size))), segments=S)
 

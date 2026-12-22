@@ -42,7 +42,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--out", required=True); ap.add_argument("--units", type=int, default=100)
     ap.add_argument("--workers", type=int, default=3); a = ap.parse_args()
     kinds = ("protocol", "poor_sensor", "no_load", "gear_play", "nonlinear_map")
-    jobs = [(k, 100_000 + 1000 * i + s) for i, k in enumerate(kinds) for s in range(a.units if i < 3 else a.units // 2)]
+    jobs = [(k, 300_000 + 1000 * i + s) for i, k in enumerate(kinds) for s in range(a.units if i < 3 else a.units // 2)]
     with mp.Pool(a.workers) as pool:
         recs = pool.map(case, jobs, chunksize=4)
     out = {}

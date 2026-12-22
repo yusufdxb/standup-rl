@@ -2,8 +2,9 @@
 
 Runs the deployed policy from the measured J1-J5 body-up vectors (joints at neutral) with nominal parameters, with one
 parameter group randomized at a time, and with all of them, and compares with the J1-J5 on-board logs. Tuning seeds.
-Each configuration is run twice: settled for 1.5 s with the joints held at neutral (what the robot does between arming
-and start), and started at the instant of placement.
+Each configuration is run twice: settled for 1.5 s with the joints held at neutral, and started at the instant of
+placement. NEITHER is the start state of J1-J5: those trials were armed only 0.04 to 0.10 s before the policy started, with
+unknown joint angles (docs/BASELINE_PROTOCOL.md, amendment 6).
 
     python src/baseline/diagnose_side_on.py --out results/exploratory/side_on_diagnostic.json
 """

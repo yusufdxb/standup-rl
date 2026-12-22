@@ -10,7 +10,7 @@ validated model of this robot.
 |---|---|---|
 | Start joint angles of J1-J5 unknown | servos armed 0.04 to 0.10 s before the policy started, limp before that | new side-on trials with measured joint angles (part B) |
 | Resting attitude 20 deg (L) and 24 deg (D) off | recorded accelerometer against the settled simulation; no joint offset within +-24 deg gets closer than 12 and 18 deg | part A |
-| Actuator delay | first motion on the third control step in 10/10 L and D trials; simulated at 40 ms latency, not at the nominal 20 ms | servo bench, then the first-motion check in part B |
+| Actuator delay | first motion on the third control step in 10/10 L and D trials; reproduced in simulation only above 35 ms, upper end untested because latency is clamped at 40 ms; nominal is 20 ms | servo bench, then the first-motion check in part B |
 
 ## Part A: resting attitude
 

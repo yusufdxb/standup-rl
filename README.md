@@ -120,8 +120,8 @@ model with 40 convex hulls.
 
 **The simulator does not reproduce the robot in at least three known ways:** the start joint angles of the side-on
 trials are unknown; the simulated robot rests 20 to 24 deg away from the attitudes recorded in the other two start poses;
-and the robot starts to move later than the simulation does at its nominal 20 ms latency (the recordings fit about
-40 ms). Simulated and recorded recovery times also differ ([fig6](docs/figures/fig6_sim_vs_real.png)). Simulated results
+and the robot starts to move later than the simulation does at its nominal 20 ms latency (the recordings fit a
+delay above 35 ms, upper end untested). Simulated and recorded recovery times also differ ([fig6](docs/figures/fig6_sim_vs_real.png)). Simulated results
 in this repository are therefore not predictions for the robot. Planned experiments to close the gaps:
 [servo identification](docs/SERVO_SYSID.md), [independent validation](docs/MODEL_VALIDATION.md). Training details:
 [docs/TRAINING.md](docs/TRAINING.md).
@@ -129,12 +129,13 @@ in this repository are therefore not predictions for the robot. Planned experime
 ## Was reinforcement learning needed? (simulation only)
 
 A scripted controller with the same sensors, rate and joint limits was tuned on about 1.1 million simulated episodes and compared
-with the exact deployed policy on held-out seeds, under a protocol committed beforehand. The policy recovered in 92.3%
-of episodes and the script in 84.5%: -7.8 points [-10.2, -5.3], n = 1000 paired. From rest, the difference comes from one of
-the four faces the robot can lie on; on the other three the script was level or better, but it lost that lead with
-calibration errors. The ranking also depends on the actuator delay, which has not been measured directly. The script has
-not run on the robot, and these numbers do not predict what would happen there. Details, model gaps and the robot
-experiment needed: [BASELINE_COMPARISON](docs/BASELINE_COMPARISON.md).
+with the exact deployed policy on held-out seeds. In this unvalidated simulator, over its registered mix of randomized starts, the deployed policy recovers more
+often than this one tuned script (92.3% against 84.5%, paired difference 7.8 points [5.3, 10.2]), entirely because of
+-Y-up starts. From the other simulated resting
+faces the script is level or better, but not from the recorded lower-horn-up attitude, nor with calibration errors, and a
+different start mix or actuator delay can change the ranking. The protocol was registered in local git before scoring (private
+history, no outside timestamp). The script has not run on the robot, and these numbers do not predict what would happen
+there. Details, model gaps and the robot experiment needed: [BASELINE_COMPARISON](docs/BASELINE_COMPARISON.md).
 
 ## CAD renders
 

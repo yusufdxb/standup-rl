@@ -13,7 +13,7 @@ G = 9.81
 #        name             unit     low    high   (plausible range; a parameter whose interval is wide against it is refused)
 PARAMS = (("us_per_rad", "us", 560.0, 760.0), ("neutral_us", "us", 1300.0, 1700.0), ("kp_duty", "1/rad", 3.0, 20.0),
           ("deadband_deg", "deg", 0.0, 3.0), ("peak_torque", "N m", 0.08, 0.30), ("no_load_speed_deg", "deg/s", 300.0, 900.0),
-          ("armature", "kg m^2", 5e-6, 1.5e-4), ("frictionloss", "N m", 0.0, 0.05), ("latency_ms", "ms", 0.0, 45.0))
+          ("armature", "kg m^2", 5e-6, 1.5e-4), ("frictionloss", "N m", 0.0, 0.05), ("latency_ms", "ms", 0.0, 100.0))   # well beyond the simulator, which clamps latency at 40 ms
 NAMES = [p[0] for p in PARAMS]
 LO, HI = np.array([p[2] for p in PARAMS]), np.array([p[3] for p in PARAMS])
 DT, SUB = 1e-3, 2      # logger period and integration steps per sample

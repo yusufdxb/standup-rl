@@ -10,7 +10,6 @@ date-released: "2026-12-10"
 license: MIT   # software; hardware CERN-OHL-P-2.0, data and media CC-BY-4.0 (see LICENSING.md)
 keywords:
   - reinforcement learning
-  - sim-to-real
   - self-righting robot
   - MuJoCo
   - ESP32-C3

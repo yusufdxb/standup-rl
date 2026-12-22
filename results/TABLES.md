@@ -117,7 +117,7 @@ Differences are scripted minus policy with paired 95% intervals. Verdicts apply 
 
 ## Sensitivity to actuator delay
 
-Nominal parameters except the command latency. The robot's logs indicate about 40 ms (first motion on the third control step in 10 of 10 trials).
+Nominal parameters except the command latency. The robot's logs fit more than 35 ms (first motion on the third control step in 10 of 10 trials); the simulator clamps latency at 40 ms, so the upper end is untested.
 
 | Latency | policy recovered % | scripted % | difference, points | stood within 6 s, difference | mean latch time difference, s |
 |---|---|---|---|---|---|
@@ -155,18 +155,84 @@ Recovered %, mean over training seeds (each seed in brackets):
 | sensor_noise | 100.0 (100.0, 100.0, 100.0) | 99.9 (100.0, 99.6, 100.0) | 99.5 (98.8, 99.6, 100.0) |
 | calibration_error | 96.7 (97.4, 95.4, 97.4) | 96.3 (98.2, 93.4, 97.2) | 97.7 (96.0, 97.6, 99.4) |
 
-## Retrained policies against the deployed policy and the script (exploratory, not pre-registered)
+## Post hoc ablation cell: 10 ms latency
 
-`varied`, the 500 worlds common to both runs. Recovered, retrained minus the other controller, paired 95% intervals.
+Run after the independent review of these results asked for it; not in the registered list. n = 500 held-out episodes per policy.
 
-| Retrained policy | recovered % | minus deployed policy, points | minus script, points |
+| Arm | recovered %, mean (seeds) |
+|---|---|
+| none | 100.0 (100.0, 100.0, 100.0) |
+| half | 99.7 (99.8, 99.6, 99.6) |
+| full | 87.5 (74.8, 88.0, 99.8) |
+
+## Retrained policies against the script and the deployed policy (exploratory, not pre-registered)
+
+Recovered, retrained minus the other controller, points, paired 95% intervals, on the 500 worlds common to both runs. `latency_10ms` is post hoc.
+
+**Arm `full` minus script:**
+
+| Condition | seed 1 | seed 2 | seed 3 |
 |---|---|---|---|
-| none, seed 1 | 92.4 | +0.0 [-3.0, +3.0] | +8.2 [+4.6, +11.7] |
-| none, seed 2 | 81.2 | -11.2 [-14.8, -7.5] | -3.0 [-6.7, +0.7] |
-| none, seed 3 | 90.6 | -1.8 [-4.9, +1.3] | +6.4 [+2.9, +9.8] |
-| half, seed 1 | 95.4 | +3.0 [+0.2, +5.8] | +11.2 [+8.0, +14.3] |
-| half, seed 2 | 88.0 | -4.4 [-7.7, -1.0] | +3.8 [+0.2, +7.4] |
-| half, seed 3 | 90.8 | -1.6 [-4.7, +1.5] | +6.6 [+2.9, +10.3] |
-| full, seed 1 | 95.8 | +3.4 [+0.7, +6.1] | +11.6 [+8.1, +15.0] |
-| full, seed 2 | 97.8 | +5.4 [+2.9, +7.9] | +13.6 [+10.3, +16.8] |
-| full, seed 3 | 99.6 | +7.2 [+4.8, +9.6] | +15.4 [+12.1, +18.6] |
+| varied | +11.6 [+8.1, +15.0] | +13.6 [+10.3, +16.8] | +15.4 [+12.1, +18.6] |
+| varied_calib_com | +15.2 [+11.0, +19.3] | +14.6 [+10.5, +18.6] | +18.8 [+14.7, +22.7] |
+| varied_dropped | +14.0 [+10.3, +17.6] | +15.8 [+12.2, +19.3] | +16.6 [+13.1, +20.0] |
+| nominal | +14.0 [+10.5, +17.4] | +16.4 [+13.1, +19.6] | +16.4 [+13.1, +19.6] |
+| friction_0.3 | +7.4 [+2.9, +11.9] | +27.6 [+23.4, +31.6] | +27.6 [+23.4, +31.6] |
+| mass_+15pct | +15.4 [+11.8, +18.9] | +16.6 [+13.2, +19.8] | +16.6 [+13.2, +19.9] |
+| torque_0.12 | +9.8 [+6.7, +12.8] | +11.8 [+8.9, +14.6] | +11.8 [+8.9, +14.6] |
+| speed_400 | +4.2 [+1.8, +6.5] | +5.6 [+3.5, +7.7] | +5.6 [+3.5, +7.7] |
+| latency_40ms | +20.2 [+16.6, +23.7] | +20.0 [+16.4, +23.5] | +20.2 [+16.6, +23.7] |
+| sensor_noise | +18.4 [+14.7, +22.0] | +19.2 [+15.6, +22.7] | +19.6 [+16.0, +23.0] |
+| calibration_error | +15.8 [+11.9, +19.5] | +17.4 [+13.7, +20.9] | +19.2 [+15.5, +22.7] |
+| latency_10ms | -14.4 [-18.9, -9.8] | -1.2 [-4.9, +2.5] | +10.6 [+7.8, +13.4] |
+
+**Arm `full` minus deployed policy:**
+
+| Condition | seed 1 | seed 2 | seed 3 |
+|---|---|---|---|
+| varied | +3.4 [+0.7, +6.1] | +5.4 [+2.9, +7.9] | +7.2 [+4.8, +9.6] |
+| varied_calib_com | +1.4 [-1.9, +4.7] | +0.8 [-2.7, +4.2] | +5.0 [+1.7, +8.2] |
+| varied_dropped | +4.6 [+1.7, +7.5] | +6.4 [+3.7, +9.0] | +7.2 [+4.5, +9.8] |
+| nominal | -0.2 [-2.2, +1.8] | +2.2 [+0.8, +3.6] | +2.2 [+0.8, +3.6] |
+| friction_0.3 | +7.4 [+2.5, +12.3] | +27.6 [+23.4, +31.6] | +27.6 [+23.3, +31.7] |
+| mass_+15pct | +1.2 [-0.5, +2.9] | +2.4 [+0.8, +3.9] | +2.4 [+0.8, +3.9] |
+| torque_0.12 | +3.6 [+1.1, +6.0] | +5.6 [+3.5, +7.7] | +5.6 [+3.5, +7.7] |
+| speed_400 | +11.0 [+7.9, +14.1] | +12.4 [+9.4, +15.3] | +12.4 [+9.4, +15.3] |
+| latency_40ms | +0.0 [-0.6, +0.6] | -0.2 [-0.9, +0.5] | +0.0 [-0.6, +0.6] |
+| sensor_noise | +0.2 [-1.3, +1.7] | +1.0 [-0.3, +2.3] | +1.4 [+0.2, +2.6] |
+| calibration_error | +0.4 [-1.9, +2.7] | +2.0 [-0.3, +4.3] | +3.8 [+1.8, +5.8] |
+| latency_10ms | -6.0 [-10.9, -1.0] | +7.2 [+2.7, +11.6] | +19.0 [+15.4, +22.4] |
+
+**Arm `none` minus script:**
+
+| Condition | seed 1 | seed 2 | seed 3 |
+|---|---|---|---|
+| varied | +8.2 [+4.6, +11.7] | -3.0 [-6.7, +0.7] | +6.4 [+2.9, +9.8] |
+| varied_calib_com | +8.4 [+5.0, +11.8] | -1.8 [-5.6, +2.0] | +8.6 [+4.9, +12.2] |
+| varied_dropped | +10.0 [+6.2, +13.7] | +2.2 [-1.8, +6.1] | +8.4 [+4.5, +12.2] |
+| nominal | +16.4 [+13.1, +19.6] | +16.4 [+13.1, +19.6] | +16.4 [+13.1, +19.6] |
+| friction_0.3 | +29.6 [+25.5, +33.5] | +29.6 [+25.5, +33.5] | +29.6 [+25.5, +33.5] |
+| mass_+15pct | +16.8 [+13.4, +20.0] | +16.8 [+13.4, +20.0] | +16.8 [+13.4, +20.0] |
+| torque_0.12 | +11.8 [+8.9, +14.6] | +11.8 [+8.9, +14.6] | +11.8 [+8.9, +14.6] |
+| speed_400 | +5.6 [+3.5, +7.7] | +5.6 [+3.5, +7.7] | +5.6 [+3.5, +7.7] |
+| latency_40ms | +20.2 [+16.6, +23.7] | +20.2 [+16.6, +23.7] | +20.2 [+16.6, +23.7] |
+| sensor_noise | +19.6 [+16.0, +23.0] | +19.6 [+16.0, +23.0] | +19.6 [+16.0, +23.0] |
+| calibration_error | +17.2 [+13.7, +20.5] | +15.2 [+11.7, +18.6] | +17.2 [+13.7, +20.5] |
+| latency_10ms | +10.8 [+8.0, +13.5] | +10.8 [+8.0, +13.5] | +10.8 [+8.0, +13.5] |
+
+**Arm `none` minus deployed policy:**
+
+| Condition | seed 1 | seed 2 | seed 3 |
+|---|---|---|---|
+| varied | +0.0 [-3.0, +3.0] | -11.2 [-14.8, -7.5] | -1.8 [-4.9, +1.3] |
+| varied_calib_com | -5.4 [-8.9, -1.9] | -15.6 [-19.6, -11.5] | -5.2 [-9.0, -1.3] |
+| varied_dropped | +0.6 [-2.5, +3.7] | -7.2 [-10.7, -3.6] | -1.0 [-4.1, +2.2] |
+| nominal | +2.2 [+0.8, +3.6] | +2.2 [+0.8, +3.6] | +2.2 [+0.8, +3.6] |
+| friction_0.3 | +29.6 [+25.5, +33.5] | +29.6 [+25.5, +33.5] | +29.6 [+25.5, +33.5] |
+| mass_+15pct | +2.6 [+1.1, +4.1] | +2.6 [+1.1, +4.1] | +2.6 [+1.1, +4.1] |
+| torque_0.12 | +5.6 [+3.5, +7.7] | +5.6 [+3.5, +7.7] | +5.6 [+3.5, +7.7] |
+| speed_400 | +12.4 [+9.4, +15.3] | +12.4 [+9.4, +15.3] | +12.4 [+9.4, +15.3] |
+| latency_40ms | +0.0 [-0.6, +0.6] | +0.0 [-0.6, +0.6] | +0.0 [-0.6, +0.6] |
+| sensor_noise | +1.4 [+0.2, +2.6] | +1.4 [+0.2, +2.6] | +1.4 [+0.2, +2.6] |
+| calibration_error | +1.8 [-0.4, +4.0] | -0.2 [-2.6, +2.2] | +1.8 [-0.4, +4.0] |
+| latency_10ms | +19.2 [+15.6, +22.6] | +19.2 [+15.6, +22.6] | +19.2 [+15.6, +22.6] |
