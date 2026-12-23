@@ -113,3 +113,31 @@ Read [FIRMWARE](FIRMWARE.md) first; it covers safety, calibration and arming in 
    For hands-off continuous recovery use `--profile robot/profiles/continuous.json --continuous` (see
    [EXPERIMENTS](EXPERIMENTS.md)). Once armed, the policy runs on the chip; the host only keeps a heartbeat
    for the comm-loss watchdog and records telemetry.
+
+## Reproducing, in brief
+
+**Software (verified from a clean checkout; see [REPRODUCIBILITY_CHECK](REPRODUCIBILITY_CHECK.md)).** On macOS
+arm64 with Python 3.12 and uv:
+
+```sh
+uv venv --python 3.12 .venv-sim && uv pip install --python .venv-sim/bin/python -r env/requirements-sim.txt
+uv venv --python 3.12 robot/.venv && uv pip install --python robot/.venv/bin/python -r robot/requirements.lock \
+    && uv pip install --python robot/.venv/bin/python --no-deps -e robot
+make check-full   # checksums, firmware host tests and build, host-tool tests, policy export check,
+                  # pretrained-policy evaluation on the CPU, figure regeneration from the raw records
+```
+
+Pretrained policy in simulation, firmware build and deployment, and retraining on a GPU:
+[QUICKSTART](QUICKSTART.md), [FIRMWARE](FIRMWARE.md), [TRAINING](TRAINING.md). Retraining is
+stochastic; the exact artifacts are verified by checksum and by re-export.
+
+**Hardware (not independently verified).** No third party has rebuilt the robot. Follow [BUILD](BUILD.md),
+[ELECTRONICS](ELECTRONICS.md) and [FIRMWARE](FIRMWARE.md), then the trial protocol in
+[EXPERIMENTS](EXPERIMENTS.md). Some part specifications are unconfirmed; they are listed in BUILD.
+
+## Safety
+
+The robot boots disarmed; arming needs an authenticated two-step command, completed calibration, a physical IMU and
+an operator-validated policy. DISARM, comm-loss and fault responses are software stops; the only independent stop
+is removing power (unplug the USB-C cable). Keep fingers clear of the arm while armed: the servos move at up to
+20 rad/s.

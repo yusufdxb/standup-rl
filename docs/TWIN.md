@@ -70,3 +70,21 @@ Videos produced this way (`twin/export_video.py`):
 
 Twin recordings of live sessions (`twin/records/`, host clock) are not included in this release; they contain
 local network data.
+
+## Replays of the logs
+
+A read-only web twin replays recorded telemetry or follows the live robot. The chassis pose comes from the
+**measured** gravity vector and gyro, the joints from the **commanded** angles (there is no joint feedback), next to
+an independent MuJoCo simulation driven by the same commands.
+
+<p align="center">
+<img src="media/twin/C2_fall.png" alt="Twin replay, mid-fall" width="49%">
+<img src="media/twin/C2_recovery.png" alt="Twin replay, mid-recovery" width="49%">
+</p>
+<img src="media/twin/C2_standing.png" alt="Twin replay, standing" width="100%">
+<p align="center"><sub><i>Twin replay of session C2, fall 7 of 15: mid-fall (top left), mid-recovery (top right) and standing. Each view shows the twin and simulation panes, telemetry tiles, tilt and angular-rate plots, commanded joint angles, the supervisor lane and the replay controls.</i></sub></p>
+
+In single fixed-pose trials such as J1 the joints stay at their commanded limits after standing, so the arm appears
+sideways while the chassis is upright ([J1 screenshot](media/twin/J1_standing.png)). Twin replay videos:
+[C2 at 10x](media/twin_replay_C2_session_x10.mp4), [J1 in real time](media/twin_replay_J1_recovery_realtime.mp4).
+Details: [docs/TWIN.md](TWIN.md).

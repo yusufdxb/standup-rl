@@ -124,3 +124,32 @@ behind the robot.
 Peak current of both servos stalling together was not measured. MG90S-class servos draw on the order of
 0.7 A each at stall; a 3 A supply leaves margin for the ESP32-C3. If the ESP32 resets during fast motion
 (the firmware then latches the RESET fault), suspect supply sag and add bulk capacitance.
+
+## Renders and hardware summary
+
+<p align="center">
+<img src="media/cad/teaser_render_standing.png" alt="CAD render, assembled" width="32%">
+<img src="media/cad/teaser_render_assembly.png" alt="CAD render, electronics in the chassis" width="32%">
+<img src="media/cad/teaser_render_exploded.png" alt="CAD render, exploded view" width="32%">
+</p>
+<p align="center"><sub><i>Rendered stills from the teaser: assembled robot, electronics in the chassis, exploded view.</i></sub></p>
+
+<p align="center">
+<img src="media/hero.png" alt="standup-rl robot" width="49%">
+<img src="../assets/photos/02-electronics-board-assembly.webp" alt="Electronics board" width="49%">
+</p>
+<p align="center"><sub><i>Right: the hand-soldered perfboard with the ESP32-C3 SuperMini (top left), MPU-6050 (lower left) and USB-C power breakout (right edge), unedited photograph. Build photographs: <a href="BUILD.md#assembly">BUILD</a>.</i></sub></p>
+
+- **Parts:** four PLA parts (one print-ready STL in [hardware/](../hardware/README.md)), two MG90S-class servos,
+  an ESP32-C3 SuperMini, an MPU-6050 breakout, a USB-C power breakout on a perfboard. Bill of materials, assembly
+  photographs and unconfirmed specifications: [BUILD](BUILD.md).
+- **Wiring:** lower servo GPIO4, upper servo GPIO3, MPU-6050 on I2C (SDA GPIO6, SCL GPIO7, 0x68, 3.3 V). Servos and
+  ESP32-C3 share a 5 V rail fed through the USB-C breakout. Schematic and perfboard drawings:
+  [ELECTRONICS](ELECTRONICS.md).
+- **Power:** tethered to a 5 V 3 A USB-C supply. A flexible cable is required: a stiff one held the robot about
+  25 deg short of upright.
+- **Control:** 50 Hz loop on the ESP32-C3: IMU, observation history (3 frames x 8), MLP, clamped and rate-limited
+  joint targets, PWM. A supervisor detects falls and standing, returns the joints to neutral while standing and
+  latches faults.
+- **Assembly mirror:** the built robot is the mirror image (in y) of the CAD, handled by an improper IMU axis map in
+  firmware ([FIRMWARE](FIRMWARE.md#assembly-mirror)).
