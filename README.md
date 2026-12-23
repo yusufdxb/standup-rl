@@ -36,6 +36,8 @@ Check the files, then let the deployed policy stand up in simulation, on the CPU
 git clone https://github.com/yusufdxb/standup-rl.git && cd standup-rl
 python3 tools/verify_artifacts.py
 uv venv --python 3.12 .venv-sim
+uv pip install --python .venv-sim/bin/python torch==2.15.0 \
+    --index-url https://download.pytorch.org/whl/cpu
 uv pip install --python .venv-sim/bin/python -r env/requirements-sim.txt
 .venv-sim/bin/python -I src/evaluate.py --root "$PWD" \
     --ckpt export/ft4_s0/actor_only.pt --episodes 10 \
